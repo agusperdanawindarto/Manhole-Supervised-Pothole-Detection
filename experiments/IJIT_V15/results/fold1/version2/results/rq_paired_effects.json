@@ -1,0 +1,92 @@
+[
+  {
+    "fold": 1,
+    "seed": 42,
+    "scale": 1.0,
+    "delta_mcr": -0.10086455331412103,
+    "baseline_recall": 0.06697819314641744,
+    "proposed_recall": 0.11370716510903427,
+    "both_validation_target_reached": false,
+    "gamma": 0.0
+  },
+  {
+    "fold": 1,
+    "seed": 42,
+    "scale": 0.5,
+    "delta_mcr": -0.05187319884726224,
+    "baseline_recall": 0.048286604361370715,
+    "proposed_recall": 0.08099688473520249,
+    "both_validation_target_reached": false,
+    "gamma": 0.04899135446685879
+  },
+  {
+    "fold": 1,
+    "seed": 42,
+    "scale": 0.25,
+    "delta_mcr": -0.020172910662824207,
+    "baseline_recall": 0.03894080996884735,
+    "proposed_recall": 0.056074766355140186,
+    "both_validation_target_reached": false,
+    "gamma": 0.08069164265129683
+  },
+  {
+    "fold": 1,
+    "seed": 123,
+    "scale": 1.0,
+    "delta_mcr": 0.06051873198847263,
+    "baseline_recall": 0.1526479750778816,
+    "proposed_recall": 0.09657320872274143,
+    "both_validation_target_reached": false,
+    "gamma": 0.0
+  },
+  {
+    "fold": 1,
+    "seed": 123,
+    "scale": 0.5,
+    "delta_mcr": 0.046109510086455335,
+    "baseline_recall": 0.09968847352024922,
+    "proposed_recall": 0.048286604361370715,
+    "both_validation_target_reached": false,
+    "gamma": -0.014409221902017294
+  },
+  {
+    "fold": 1,
+    "seed": 123,
+    "scale": 0.25,
+    "delta_mcr": 0.011527377521613834,
+    "baseline_recall": 0.06697819314641744,
+    "proposed_recall": 0.021806853582554516,
+    "both_validation_target_reached": false,
+    "gamma": -0.048991354466858796
+  },
+  {
+    "fold": 1,
+    "seed": 2025,
+    "scale": 1.0,
+    "delta_mcr": -0.15561959654178675,
+    "baseline_recall": 0.09034267912772585,
+    "proposed_recall": 0.22585669781931464,
+    "both_validation_target_reached": false,
+    "gamma": 0.0
+  },
+  {
+    "fold": 1,
+    "seed": 2025,
+    "scale": 0.5,
+    "delta_mcr": -0.138328530259366,
+    "baseline_recall": 0.07320872274143302,
+    "proposed_recall": 0.1791277258566978,
+    "both_validation_target_reached": false,
+    "gamma": 0.017291066282420747
+  },
+  {
+    "fold": 1,
+    "seed": 2025,
+    "scale": 0.25,
+    "delta_mcr": -0.03170028818443804,
+    "baseline_recall": 0.03426791277258567,
+    "proposed_recall": 0.0529595015576324,
+    "both_validation_target_reached": false,
+    "gamma": 0.12391930835734871
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "fold": 1,
+    "seed": 42,
+    "classes": 3,
+    "scale": 1.0,
+    "train_sec": 553.720471357,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 20,
+      "fp": 2540,
+      "fn": 70,
+      "recall": 0.2222222222222222,
+      "precision": 0.0078125,
+      "mcr": 0.3119266055045872,
+      "manhole_confused": 34,
+      "manhole_eligible": 109,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 73,
+      "fp": 3340,
+      "fn": 569,
+      "recall": 0.11370716510903427,
+      "precision": 0.021388807500732493,
+      "mcr": 0.1440922190201729,
+      "manhole_confused": 50,
+      "manhole_eligible": 347
+    },
+    "ap": {
+      "pothole_ap50": 0.010582863412071335,
+      "pothole_ap": 0.0024335691488607493,
+      "crack_ap": 0.0009214949614781613
+    }
+  },
+  {
+    "fold": 1,
+    "seed": 42,
+    "classes": 3,
+    "scale": 0.5,
+    "train_sec": 553.720471357,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 13,
+      "fp": 2049,
+      "fn": 77,
+      "recall": 0.14444444444444443,
+      "precision": 0.006304558680892337,
+      "mcr": 0.2018348623853211,
+      "manhole_confused": 22,
+      "manhole_eligible": 109,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 52,
+      "fp": 2617,
+      "fn": 590,
+      "recall": 0.08099688473520249,
+      "precision": 0.019482952416635443,
+      "mcr": 0.08357348703170028,
+      "manhole_confused": 29,
+      "manhole_eligible": 347
+    },
+    "ap": {
+      "pothole_ap50": 0.018377696173671243,
+      "pothole_ap": 0.004006607975012491,
+      "crack_ap": 0.0004997348645137913
+    }
+  },
+  {
+    "fold": 1,
+    "seed": 42,
+    "classes": 3,
+    "scale": 0.25,
+    "train_sec": 553.720471357,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 15,
+      "fp": 1277,
+      "fn": 75,
+      "recall": 0.16666666666666666,
+      "precision": 0.011609907120743035,
+      "mcr": 0.1559633027522936,
+      "manhole_confused": 17,
+      "manhole_eligible": 109,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 36,
+      "fp": 2175,
+      "fn": 606,
+      "recall": 0.056074766355140186,
+      "precision": 0.016282225237449117,
+      "mcr": 0.03170028818443804,
+      "manhole_confused": 11,
+      "manhole_eligible": 347
+    },
+    "ap": {
+      "pothole_ap50": 0.012925466085862992,
+      "pothole_ap": 0.0026492993553869923,
+      "crack_ap": 0.0007000589008138163
+    }
+  }
+]
