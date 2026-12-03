@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+kaggle.json
+*.pth
+*.pt
+*.ckpt
+data_raw/
+.kaggle/

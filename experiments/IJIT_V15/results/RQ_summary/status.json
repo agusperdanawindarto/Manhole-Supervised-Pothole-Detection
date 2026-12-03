@@ -1,0 +1,41 @@
+{
+  "checked": "2026-12-03T11:29:13.406116+07:00",
+  "completed_folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "completed_fits": 24,
+  "expected_fits": 24,
+  "evaluation_records": 72,
+  "expected_records": 72,
+  "status": "COMPLETE",
+  "scope": "filename-date groups; no verified independent routes; do not claim operational generalization",
+  "rq1": "paired MCR and achieved test recall at native resolution",
+  "rq2": "paired gamma across three scales",
+  "rq3": "group- and seed-specific paired effects; no pseudoreplication",
+  "descriptive_by_scale": {
+    "1.0": {
+      "pairs": 12,
+      "delta_mean": 0.005226748373765347,
+      "gamma_mean": 0.0,
+      "both_target_reached": 0,
+      "mean_recall_gap": -0.029757332763973188
+    },
+    "0.5": {
+      "pairs": 12,
+      "delta_mean": -0.004558358776937317,
+      "gamma_mean": -0.009785107150702663,
+      "both_target_reached": 0,
+      "mean_recall_gap": -0.007213301445962533
+    },
+    "0.25": {
+      "pairs": 12,
+      "delta_mean": 0.012744438769889302,
+      "gamma_mean": 0.007517690396123955,
+      "both_target_reached": 0,
+      "mean_recall_gap": -0.03604754357336747
+    }
+  }
+}

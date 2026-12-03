@@ -1,0 +1,12 @@
+{
+  "sha256": "9de513de589ac98bb92d3bca53b5af7b9acfa9b0bacb831f7999d0f7afaee8f0",
+  "contract_sha256": "20d2e446b025c855916f7dfafe67b6e50f41262753176548c0b0043193cec0b2",
+  "license": {
+    "license": "Apache-2.0",
+    "upstream_model_zoo": "https://github.com/Megvii-BaseDetection/YOLOX/blob/main/docs/model_zoo.md",
+    "fine_tuning": "https://github.com/Megvii-BaseDetection/YOLOX/blob/main/docs/train_custom_data.md",
+    "model_license_confirmation": "https://github.com/openvinotoolkit/open_model_zoo/blob/master/models/public/yolox-tiny/README.md",
+    "checkpoint_release": "https://github.com/Megvii-BaseDetection/YOLOX/releases/tag/0.1.1rc0",
+    "scope": "private research fine-tuning; retain attribution, no public redistribution; COCO source rights/overlap not independently audited"
+  }
+}

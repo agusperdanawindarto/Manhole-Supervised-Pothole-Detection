@@ -1,0 +1,91 @@
+{
+  "checked": "2026-12-03T11:28:44.274071+07:00",
+  "contract_sha256": "20d2e446b025c855916f7dfafe67b6e50f41262753176548c0b0043193cec0b2",
+  "folds": {
+    "0": {
+      "selected": {
+        "threshold": 0.0001,
+        "tp": 279,
+        "fp": 4506,
+        "fn": 363,
+        "recall": 0.43457943925233644,
+        "precision": 0.058307210031347964,
+        "mcr": 0.3861671469740634,
+        "manhole_confused": 134,
+        "manhole_eligible": 347,
+        "target_reached": false,
+        "epoch": 40,
+        "ap": {
+          "pothole_ap50": 0.1390903427459015,
+          "pothole_ap": 0.043679703999895514,
+          "crack_ap": 0.030447399991095785
+        }
+      },
+      "max_recall": 0.5545171339563862,
+      "max_recall_epoch": 10,
+      "max_precision": 0.06385044913814032,
+      "gate": "FAIL",
+      "seconds": 809.451195674,
+      "v15_matched_validation": {
+        "threshold": 0.0001,
+        "tp": 148,
+        "fp": 22345,
+        "fn": 494,
+        "recall": 0.23052959501557632,
+        "precision": 0.0065798248343929226,
+        "mcr": 0.22478386167146974,
+        "manhole_confused": 78,
+        "manhole_eligible": 347,
+        "target_reached": false
+      },
+      "loss_start_end": [
+        17.8552222502859,
+        0.763502648002223
+      ]
+    },
+    "2": {
+      "selected": {
+        "threshold": 0.0001,
+        "tp": 26,
+        "fp": 1208,
+        "fn": 26,
+        "recall": 0.5,
+        "precision": 0.02106969205834684,
+        "mcr": 0.25,
+        "manhole_confused": 3,
+        "manhole_eligible": 12,
+        "target_reached": false,
+        "epoch": 10,
+        "ap": {
+          "pothole_ap50": 0.16277074989836401,
+          "pothole_ap": 0.04294169604352002,
+          "crack_ap": 0.01636446481868753
+        }
+      },
+      "max_recall": 0.5,
+      "max_recall_epoch": 10,
+      "max_precision": 0.05277777777777778,
+      "gate": "FAIL",
+      "seconds": 2332.9431285570004,
+      "v15_matched_validation": {
+        "threshold": 0.0001,
+        "tp": 2,
+        "fp": 323,
+        "fn": 50,
+        "recall": 0.038461538461538464,
+        "precision": 0.006153846153846154,
+        "mcr": 0.08333333333333333,
+        "manhole_confused": 1,
+        "manhole_eligible": 12,
+        "target_reached": false
+      },
+      "loss_start_end": [
+        11.170313345758538,
+        0.9814715801100982
+      ]
+    }
+  },
+  "gate": "FAIL",
+  "full_experiment_authorized": false,
+  "proposed_training_authorized": false
+}

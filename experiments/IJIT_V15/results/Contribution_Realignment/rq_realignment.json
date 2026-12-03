@@ -1,0 +1,500 @@
+{
+  "analysis": "post hoc descriptive secondary analysis; original gates not changed",
+  "source": "experiments\\IJIT_V15\\results\\RQ_summary\\actual_metrics.json",
+  "fold_test_images": {
+    "0": 492,
+    "1": 722,
+    "2": 205,
+    "3": 86
+  },
+  "all_thresholds": [
+    0.0001
+  ],
+  "validation_target_pass_count": 0,
+  "scales": [
+    {
+      "scale": 1.0,
+      "pairs": 12,
+      "total_fp_baseline": 93768,
+      "total_fp_proposed": 44065,
+      "metrics": {
+        "fp": {
+          "baseline_macro": 7814,
+          "proposed_macro": 3672.0833333333335,
+          "beneficial_delta": 4141.916666666667,
+          "wins": 10,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            13531.333333333334,
+            2153,
+            701.6666666666666,
+            181.66666666666666
+          ],
+          "exploratory_fold_t95": [
+            -5906.580268421486,
+            14190.413601754819
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "fp_per_image": {
+          "baseline_macro": 19.026239682893834,
+          "proposed_macro": 10.021271729055949,
+          "beneficial_delta": 9.004967953837884,
+          "wins": 10,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            27.50271002710027,
+            2.981994459833795,
+            3.422764227642277,
+            2.1124031007751936
+          ],
+          "exploratory_fold_t95": [
+            -10.636835238332264,
+            28.64677114600803
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "precision": {
+          "baseline_macro": 0.008989076036902502,
+          "proposed_macro": 0.011833300786861957,
+          "beneficial_delta": 0.002844224749959455,
+          "wins": 8,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            0.0004853992119142275,
+            0.009355550862003802,
+            0.0007673412358575668,
+            0.0007686076900622231
+          ],
+          "exploratory_fold_t95": [
+            -0.0040663419867498045,
+            0.009754791486668715
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "recall": {
+          "baseline_macro": 0.2198127542876682,
+          "proposed_macro": 0.190055421523695,
+          "beneficial_delta": -0.029757332763973188,
+          "wins": 3,
+          "ties": 2,
+          "fold_wins": 1,
+          "fold_deltas": [
+            -0.07518796992481203,
+            0.04205607476635515,
+            -0.06666666666666665,
+            -0.01923076923076923
+          ],
+          "exploratory_fold_t95": [
+            -0.11541883154482643,
+            0.05590416601688006
+          ],
+          "exact_signflip_p_sensitivity": 0.375
+        },
+        "f1": {
+          "baseline_macro": 0.01687941742063979,
+          "proposed_macro": 0.021701058989434845,
+          "beneficial_delta": 0.004821641568795057,
+          "wins": 8,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            0.0009282504229833806,
+            0.015863093311076434,
+            0.0013267783631135514,
+            0.0011684441780068628
+          ],
+          "exploratory_fold_t95": [
+            -0.00689420183995169,
+            0.016537484977541803
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "mcr": {
+          "baseline_macro": 0.2545969487781202,
+          "proposed_macro": 0.24937020040435487,
+          "beneficial_delta": 0.005226748373765347,
+          "wins": 6,
+          "ties": 0,
+          "fold_wins": 2,
+          "fold_deltas": [
+            0.08877721943048576,
+            -0.06532180595581172,
+            -0.05810397553516822,
+            0.05555555555555556
+          ],
+          "exploratory_fold_t95": [
+            -0.1197342564696748,
+            0.1301877532172055
+          ],
+          "exact_signflip_p_sensitivity": 1.0
+        },
+        "ap50": {
+          "baseline_macro": 0.017556001004458498,
+          "proposed_macro": 0.019966242247366168,
+          "beneficial_delta": 0.0024102412429076693,
+          "wins": 7,
+          "ties": 0,
+          "fold_wins": 2,
+          "fold_deltas": [
+            5.322265028978711e-05,
+            0.015275537587175285,
+            -0.005099860595861021,
+            -0.0005879346699733749
+          ],
+          "exploratory_fold_t95": [
+            -0.01171679990446205,
+            0.01653728239027739
+          ],
+          "exact_signflip_p_sensitivity": 0.875
+        },
+        "ap5095": {
+          "baseline_macro": 0.004372814635075637,
+          "proposed_macro": 0.00479410563752743,
+          "beneficial_delta": 0.00042129100245179275,
+          "wins": 6,
+          "ties": 0,
+          "fold_wins": 1,
+          "fold_deltas": [
+            -6.470401079523566e-05,
+            0.00390235681508875,
+            -0.0008432198624563214,
+            -0.0013092689320300219
+          ],
+          "exploratory_fold_t95": [
+            -0.0033607617766085304,
+            0.0042033437815121154
+          ],
+          "exact_signflip_p_sensitivity": 1.0
+        }
+      },
+      "fp_reduction_relative": 0.5300635611295965
+    },
+    {
+      "scale": 0.5,
+      "pairs": 12,
+      "total_fp_baseline": 94213,
+      "total_fp_proposed": 39376,
+      "metrics": {
+        "fp": {
+          "baseline_macro": 7851.083333333333,
+          "proposed_macro": 3281.3333333333335,
+          "beneficial_delta": 4569.75,
+          "wins": 11,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            15164.333333333334,
+            2505.3333333333335,
+            484,
+            125.33333333333333
+          ],
+          "exploratory_fold_t95": [
+            -6792.118338623408,
+            15931.618338623408
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "fp_per_image": {
+          "baseline_macro": 18.388568298513945,
+          "proposed_macro": 8.861031689666893,
+          "beneficial_delta": 9.527536608847052,
+          "wins": 11,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            30.82181571815718,
+            3.4699907663896585,
+            2.3609756097560974,
+            1.4573643410852712
+          ],
+          "exploratory_fold_t95": [
+            -13.09969879700065,
+            32.15477201469476
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "precision": {
+          "baseline_macro": 0.007725686040650126,
+          "proposed_macro": 0.011290445035491856,
+          "beneficial_delta": 0.0035647589948417284,
+          "wins": 9,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            0.0004682146462490173,
+            0.009248535931384555,
+            0.003012798628179728,
+            0.001529486773553613
+          ],
+          "exploratory_fold_t95": [
+            -0.0026891663977137046,
+            0.00981868438739716
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "recall": {
+          "baseline_macro": 0.17542248313891207,
+          "proposed_macro": 0.16820918169294952,
+          "beneficial_delta": -0.007213301445962533,
+          "wins": 6,
+          "ties": 0,
+          "fold_wins": 2,
+          "fold_deltas": [
+            -0.05764411027568922,
+            0.029075804776739354,
+            -0.025925925925925908,
+            0.025641025641025644
+          ],
+          "exploratory_fold_t95": [
+            -0.07403036920585679,
+            0.059603766313931716
+          ],
+          "exact_signflip_p_sensitivity": 0.75
+        },
+        "f1": {
+          "baseline_macro": 0.014531698362439203,
+          "proposed_macro": 0.020547117551583803,
+          "beneficial_delta": 0.006015419189144599,
+          "wins": 9,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            0.0008994115181821737,
+            0.01498490438105037,
+            0.005407930732006595,
+            0.002769430125339255
+          ],
+          "exploratory_fold_t95": [
+            -0.003944277162976687,
+            0.015975115541265884
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "mcr": {
+          "baseline_macro": 0.20629481785866352,
+          "proposed_macro": 0.21085317663560083,
+          "beneficial_delta": -0.004558358776937316,
+          "wins": 6,
+          "ties": 0,
+          "fold_wins": 1,
+          "fold_deltas": [
+            0.07872696817420435,
+            -0.04803073967339097,
+            -0.04892966360856266,
+            9.25185853854297e-18
+          ],
+          "exploratory_fold_t95": [
+            -0.10010193447559208,
+            0.09098521692171745
+          ],
+          "exact_signflip_p_sensitivity": 1.0
+        },
+        "ap50": {
+          "baseline_macro": 0.019854715462051975,
+          "proposed_macro": 0.02733573213634306,
+          "beneficial_delta": 0.007481016674291083,
+          "wins": 8,
+          "ties": 0,
+          "fold_wins": 3,
+          "fold_deltas": [
+            8.680746950768995e-05,
+            0.018461997467170567,
+            0.012135789175429186,
+            -0.000760527414943109
+          ],
+          "exploratory_fold_t95": [
+            -0.007469883969002703,
+            0.02243191731758487
+          ],
+          "exact_signflip_p_sensitivity": 0.375
+        },
+        "ap5095": {
+          "baseline_macro": 0.005963750637391957,
+          "proposed_macro": 0.006157821266812192,
+          "beneficial_delta": 0.00019407062942023456,
+          "wins": 6,
+          "ties": 0,
+          "fold_wins": 1,
+          "fold_deltas": [
+            -8.807040034213098e-05,
+            0.004625462857397107,
+            -0.0005119145794820768,
+            -0.0032491953598919607
+          ],
+          "exploratory_fold_t95": [
+            -0.005008631844244452,
+            0.005396773103084921
+          ],
+          "exact_signflip_p_sensitivity": 1.0
+        }
+      },
+      "fp_reduction_relative": 0.5820534321165869
+    },
+    {
+      "scale": 0.25,
+      "pairs": 12,
+      "total_fp_baseline": 100610,
+      "total_fp_proposed": 31919,
+      "metrics": {
+        "fp": {
+          "baseline_macro": 8384.166666666666,
+          "proposed_macro": 2659.9166666666665,
+          "beneficial_delta": 5724.25,
+          "wins": 11,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            19606,
+            2686.3333333333335,
+            522,
+            82.66666666666667
+          ],
+          "exploratory_fold_t95": [
+            -9112.65201575876,
+            20561.15201575876
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "fp_per_image": {
+          "baseline_macro": 19.00585726058736,
+          "proposed_macro": 7.2363926214392595,
+          "beneficial_delta": 11.769464639148097,
+          "wins": 11,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            39.849593495934954,
+            3.720683287165282,
+            2.546341463414634,
+            0.961240310077519
+          ],
+          "exploratory_fold_t95": [
+            -18.07265514432067,
+            41.611584422616865
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "precision": {
+          "baseline_macro": 0.006815405400931523,
+          "proposed_macro": 0.008559809271545262,
+          "beneficial_delta": 0.0017444038706137394,
+          "wins": 7,
+          "ties": 0,
+          "fold_wins": 4,
+          "fold_deltas": [
+            0.0006483931042936523,
+            0.005094080523546578,
+            2.6884008190578592e-05,
+            0.001208257846424149
+          ],
+          "exploratory_fold_t95": [
+            -0.0018909868270074633,
+            0.005379794568234942
+          ],
+          "exact_signflip_p_sensitivity": 0.125
+        },
+        "recall": {
+          "baseline_macro": 0.12285145876513313,
+          "proposed_macro": 0.08680391519176565,
+          "beneficial_delta": -0.03604754357336747,
+          "wins": 4,
+          "ties": 2,
+          "fold_wins": 0,
+          "fold_deltas": [
+            -0.022556390977443608,
+            -0.0031152647975077837,
+            -0.11851851851851851,
+            0.0
+          ],
+          "exploratory_fold_t95": [
+            -0.12496371743222548,
+            0.05286863028549054
+          ],
+          "exact_signflip_p_sensitivity": 0.25
+        },
+        "f1": {
+          "baseline_macro": 0.012735132747850934,
+          "proposed_macro": 0.015039288528259146,
+          "beneficial_delta": 0.002304155780408211,
+          "wins": 7,
+          "ties": 0,
+          "fold_wins": 3,
+          "fold_deltas": [
+            0.0012502009765422329,
+            0.007178784777686393,
+            -0.0011632714499120154,
+            0.001950908817316234
+          ],
+          "exploratory_fold_t95": [
+            -0.003285596496691598,
+            0.00789390805750802
+          ],
+          "exact_signflip_p_sensitivity": 0.25
+        },
+        "mcr": {
+          "baseline_macro": 0.12323433445240461,
+          "proposed_macro": 0.11048989568251531,
+          "beneficial_delta": 0.0127444387698893,
+          "wins": 5,
+          "ties": 2,
+          "fold_wins": 1,
+          "fold_deltas": [
+            0.11055276381909546,
+            -0.013448607108549471,
+            -0.01834862385321101,
+            -0.027777777777777776
+          ],
+          "exploratory_fold_t95": [
+            -0.09144270284305189,
+            0.1169315803828305
+          ],
+          "exact_signflip_p_sensitivity": 1.0
+        },
+        "ap50": {
+          "baseline_macro": 0.013434856770483743,
+          "proposed_macro": 0.010434445598906975,
+          "beneficial_delta": -0.0030004111715767673,
+          "wins": 5,
+          "ties": 0,
+          "fold_wins": 1,
+          "fold_deltas": [
+            -0.00020990600846358486,
+            0.008509395608120782,
+            -0.019422647242348812,
+            -0.0008784870436154536
+          ],
+          "exploratory_fold_t95": [
+            -0.021703319200168214,
+            0.015702496857014678
+          ],
+          "exact_signflip_p_sensitivity": 0.625
+        },
+        "ap5095": {
+          "baseline_macro": 0.0044785707468551665,
+          "proposed_macro": 0.0029358533235454725,
+          "beneficial_delta": -0.0015427174233096945,
+          "wins": 6,
+          "ties": 0,
+          "fold_wins": 1,
+          "fold_deltas": [
+            -6.926353471114162e-05,
+            0.0022543111405330645,
+            -0.008288176640478947,
+            -6.774065858175398e-05
+          ],
+          "exploratory_fold_t95": [
+            -0.008907477885148085,
+            0.0058220430385286966
+          ],
+          "exact_signflip_p_sensitivity": 0.625
+        }
+      },
+      "fp_reduction_relative": 0.6827452539508996
+    }
+  ],
+  "limitations": "Signflip and t intervals are exploratory sensitivity only: folds share training data; route independence unverified; no multiplicity-adjusted confirmatory inference. Lower FP at same score floor is not equal-recall benefit; no SOTA comparison. Macro averages equal weight fold-seed. Total FP summed over repeated seed evaluations, not unique events."
+}
