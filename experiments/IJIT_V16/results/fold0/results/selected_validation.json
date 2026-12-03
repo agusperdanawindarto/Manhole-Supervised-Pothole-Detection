@@ -1,0 +1,18 @@
+{
+  "threshold": 0.0001,
+  "tp": 279,
+  "fp": 4506,
+  "fn": 363,
+  "recall": 0.43457943925233644,
+  "precision": 0.058307210031347964,
+  "mcr": 0.3861671469740634,
+  "manhole_confused": 134,
+  "manhole_eligible": 347,
+  "target_reached": false,
+  "epoch": 40,
+  "ap": {
+    "pothole_ap50": 0.1390903427459015,
+    "pothole_ap": 0.043679703999895514,
+    "crack_ap": 0.030447399991095785
+  }
+}

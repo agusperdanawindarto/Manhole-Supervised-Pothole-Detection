@@ -1,0 +1,30 @@
+{
+  "status": "COMPLETE",
+  "fold": 2,
+  "seed": 42,
+  "classes": 2,
+  "epochs_completed": 80,
+  "validation_checks": 8,
+  "selected": {
+    "threshold": 0.0001,
+    "tp": 26,
+    "fp": 1208,
+    "fn": 26,
+    "recall": 0.5,
+    "precision": 0.02106969205834684,
+    "mcr": 0.25,
+    "manhole_confused": 3,
+    "manhole_eligible": 12,
+    "target_reached": false,
+    "epoch": 10,
+    "ap": {
+      "pothole_ap50": 0.16277074989836401,
+      "pothole_ap": 0.04294169604352002,
+      "crack_ap": 0.01636446481868753
+    }
+  },
+  "gate": "FAIL",
+  "test_inference": false,
+  "contract_sha256": "20d2e446b025c855916f7dfafe67b6e50f41262753176548c0b0043193cec0b2",
+  "seconds": 2332.9431285570004
+}

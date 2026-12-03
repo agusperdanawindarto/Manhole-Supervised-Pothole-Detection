@@ -1,0 +1,990 @@
+{
+  "framework": {
+    "nodes": {
+      "gap": {
+        "bounds": [
+          2,
+          1,
+          47,
+          12
+        ],
+        "title": "Research gap and aim",
+        "body": "Manhole supervision \u00d7 spatial detail:\ncompare false positives and sensitivity\nunder matched experimental conditions",
+        "role": "context"
+      },
+      "literature": {
+        "bounds": [
+          51,
+          1,
+          47,
+          12
+        ],
+        "title": "Scientific foundation only",
+        "body": "YOLOX [4]; manhole supervision [5];\ndataset [6]; resolution study [7]\nNot additional trained comparators",
+        "role": "context"
+      },
+      "dataset": {
+        "bounds": [
+          2,
+          16,
+          96,
+          10
+        ],
+        "title": "Dataset and integrity audit",
+        "body": "Road Damage Dataset [6] | 2,009 JPGs \u2192 1,505 retained | 640 \u00d7 360\nYOLO boxes: 917 pothole, 1,898 crack, 744 manhole; invalid / similarity filtering",
+        "role": "shared"
+      },
+      "split": {
+        "bounds": [
+          2,
+          29,
+          96,
+          12
+        ],
+        "title": "Frozen four-fold split (filename-date proxies)",
+        "body": "Train / validation / test: F0 291/722/492; F1 578/205/722\nF2 1,214/86/205; F3 927/492/86 | no within-fold overlap\nIndependent acquisition routes not established",
+        "role": "shared"
+      },
+      "trainprep": {
+        "bounds": [
+          2,
+          45,
+          59,
+          13
+        ],
+        "title": "Training-only preparation (native scale)",
+        "body": "JPEG BGR; YOLO \u2192 pixel center / size\nDeterministic horizontal flip + box transform\nBottom pad 114; CHW float32, 0\u2013255 (no rescale)",
+        "role": "shared"
+      },
+      "evalprep": {
+        "bounds": [
+          66,
+          45,
+          32,
+          13
+        ],
+        "title": "Held-out preparation",
+        "body": "No augmentation; scales 1,.5,.25\nAREA \u2193; LINEAR \u2191 to 640 \u00d7 360\nPad 114 \u2192 640 \u00d7 384; float32",
+        "role": "shared"
+      },
+      "B": {
+        "bounds": [
+          2,
+          62,
+          28,
+          12
+        ],
+        "title": "Existing baseline B",
+        "body": "YOLOX-Tiny, 2 classes\nPothole / crack\nManhole boxes omitted",
+        "role": "B"
+      },
+      "M": {
+        "bounds": [
+          33,
+          62,
+          28,
+          12
+        ],
+        "title": "Proposed policy M",
+        "body": "YOLOX-Tiny, 3 classes\nPothole / crack / manhole\nExplicit supervision",
+        "role": "new"
+      },
+      "val": {
+        "bounds": [
+          66,
+          62,
+          32,
+          12
+        ],
+        "title": "Validation only",
+        "body": "Recall target 0.80\n0/72 attained; fallback 0.0001\nNo test threshold tuning",
+        "role": "eval"
+      },
+      "train": {
+        "bounds": [
+          2,
+          78,
+          59,
+          13
+        ],
+        "title": "Matched training and frozen checkpoints",
+        "body": "4 folds \u00d7 3 seeds (42, 123, 2025) \u00d7 2 policies\n40 epochs; batch 16; SGD 0.0025; warmup 3 + cosine\nRandom shared initialization; 24 final checkpoints",
+        "role": "shared"
+      },
+      "test": {
+        "bounds": [
+          66,
+          78,
+          32,
+          13
+        ],
+        "title": "Held-out test",
+        "body": "Both policies \u00d7 3 scales\nClass-aware NMS 0.45; top 300\n72 evaluation records",
+        "role": "eval"
+      },
+      "rq1": {
+        "bounds": [
+          2,
+          97,
+          47,
+          11
+        ],
+        "title": "RQ1 \u2014 FP and precision",
+        "body": "Pothole TP / FP / FN; FP per image\nPrecision; aggregate FP reduction\nPaired policy comparison",
+        "role": "eval"
+      },
+      "rq2": {
+        "bounds": [
+          51,
+          97,
+          47,
+          11
+        ],
+        "title": "RQ2 \u2014 Trade-off and consistency",
+        "body": "Recall, F1, AP50, AP50:95, MCR\nAcross scales, folds and seeds\nNo matched-recall superiority claim",
+        "role": "eval"
+      },
+      "analysis": {
+        "bounds": [
+          2,
+          112,
+          96,
+          10
+        ],
+        "title": "Secondary analysis and qualitative evidence",
+        "body": "Fold-mean paired differences; exploratory intervals and sign-flip sensitivity\nSaved predictions and ground truth: four folds; visual comparison at three scales",
+        "role": "eval"
+      },
+      "pilot": {
+        "bounds": [
+          2,
+          126,
+          96,
+          8
+        ],
+        "title": "Separate V16 baseline recovery diagnostic (validation only)",
+        "body": "Folds 0 and 2; seed 42; pretrained, 80 epochs; two pilots; competency gate failed",
+        "role": "context"
+      }
+    },
+    "edges": [
+      {
+        "source": "dataset",
+        "destination": "split",
+        "points": [
+          [
+            50.0,
+            26
+          ],
+          [
+            50.0,
+            29
+          ]
+        ],
+        "role": "DATA",
+        "signal": null
+      },
+      {
+        "source": "split",
+        "destination": "trainprep",
+        "points": [
+          [
+            50.0,
+            43
+          ],
+          [
+            31.5,
+            43
+          ],
+          [
+            31.5,
+            45
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Separate train and held-out image keys"
+      },
+      {
+        "source": "split",
+        "destination": "evalprep",
+        "points": [
+          [
+            50.0,
+            43
+          ],
+          [
+            82.0,
+            43
+          ],
+          [
+            82.0,
+            45
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Separate train and held-out image keys"
+      },
+      {
+        "source": "trainprep",
+        "destination": "B",
+        "points": [
+          [
+            31.5,
+            60
+          ],
+          [
+            16.0,
+            60
+          ],
+          [
+            16.0,
+            62
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Native images and policy targets"
+      },
+      {
+        "source": "trainprep",
+        "destination": "M",
+        "points": [
+          [
+            31.5,
+            60
+          ],
+          [
+            47.0,
+            60
+          ],
+          [
+            47.0,
+            62
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Native images and policy targets"
+      },
+      {
+        "source": "B",
+        "destination": "train",
+        "points": [
+          [
+            16.0,
+            74
+          ],
+          [
+            16.0,
+            76
+          ],
+          [
+            16.75,
+            76
+          ],
+          [
+            16.75,
+            78
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Policy-specific fit"
+      },
+      {
+        "source": "M",
+        "destination": "train",
+        "points": [
+          [
+            47.0,
+            74
+          ],
+          [
+            47.0,
+            76
+          ],
+          [
+            46.25,
+            76
+          ],
+          [
+            46.25,
+            78
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Policy-specific fit"
+      },
+      {
+        "source": "evalprep",
+        "destination": "val",
+        "points": [
+          [
+            82.0,
+            58
+          ],
+          [
+            82.0,
+            62
+          ]
+        ],
+        "role": "DATA",
+        "signal": null
+      },
+      {
+        "source": "evalprep",
+        "destination": "test",
+        "points": [
+          [
+            98,
+            53.84
+          ],
+          [
+            99.45,
+            53.84
+          ],
+          [
+            99.45,
+            81.64
+          ],
+          [
+            98,
+            81.64
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Independent held-out test images"
+      },
+      {
+        "source": "train",
+        "destination": "val",
+        "points": [
+          [
+            61,
+            83.85
+          ],
+          [
+            63.5,
+            83.85
+          ],
+          [
+            63.5,
+            68.6
+          ],
+          [
+            66,
+            68.6
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Frozen checkpoint"
+      },
+      {
+        "source": "train",
+        "destination": "test",
+        "points": [
+          [
+            61,
+            83.85
+          ],
+          [
+            66,
+            83.85
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Same frozen checkpoint"
+      },
+      {
+        "source": "val",
+        "destination": "test",
+        "points": [
+          [
+            82.0,
+            74
+          ],
+          [
+            82.0,
+            78
+          ]
+        ],
+        "role": "CONTROL",
+        "signal": "Validation-selected fallback threshold"
+      },
+      {
+        "source": "test",
+        "destination": "rq1",
+        "points": [
+          [
+            82.0,
+            94
+          ],
+          [
+            25.5,
+            94
+          ],
+          [
+            25.5,
+            97
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Saved metrics/predictions"
+      },
+      {
+        "source": "test",
+        "destination": "rq2",
+        "points": [
+          [
+            82.0,
+            94
+          ],
+          [
+            74.5,
+            94
+          ],
+          [
+            74.5,
+            97
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Saved metrics/predictions"
+      },
+      {
+        "source": "rq1",
+        "destination": "analysis",
+        "points": [
+          [
+            25.5,
+            108
+          ],
+          [
+            25.5,
+            110
+          ],
+          [
+            26.0,
+            110
+          ],
+          [
+            26.0,
+            112
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Post hoc descriptive analysis"
+      },
+      {
+        "source": "rq2",
+        "destination": "analysis",
+        "points": [
+          [
+            74.5,
+            108
+          ],
+          [
+            74.5,
+            110
+          ],
+          [
+            74.0,
+            110
+          ],
+          [
+            74.0,
+            112
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Post hoc descriptive analysis"
+      }
+    ],
+    "text_fit": "PASS"
+  },
+  "proposed": {
+    "nodes": {
+      "input": {
+        "bounds": [
+          2,
+          1,
+          96,
+          10
+        ],
+        "title": "Shared input and image preprocessing",
+        "body": "Native training; evaluation at 1 / 0.5 / 0.25 scale; reconstruct 640 \u00d7 360\nBGR CHW float32 0\u2013255; bottom padding \u2192 3 \u00d7 384 \u00d7 640",
+        "role": "shared"
+      },
+      "Bback": {
+        "bounds": [
+          2,
+          17,
+          46,
+          12
+        ],
+        "title": "Baseline B \u2014 CSPDarknet [4]",
+        "body": "Depth 0.33; width 0.375\nExtract stride 8 / 16 / 32 features\nC3: 96, C4: 192, C5: 384 channels",
+        "role": "B"
+      },
+      "Bneck": {
+        "bounds": [
+          2,
+          32,
+          46,
+          13
+        ],
+        "title": "YOLOPAFPN feature integration",
+        "body": "Top-down upsample + lateral concat\nBottom-up stride-2 conv + concat\n96\u00d748\u00d780; 192\u00d724\u00d740; 384\u00d712\u00d720",
+        "role": "B"
+      },
+      "Bhead": {
+        "bounds": [
+          2,
+          48,
+          46,
+          12
+        ],
+        "title": "Decoupled head at each scale",
+        "body": "1\u00d71 stem \u2192 classification / regression convs\nBox (4), objectness (1), class logits (2)\n5,040 spatial positions across three scales",
+        "role": "B"
+      },
+      "Bout": {
+        "bounds": [
+          2,
+          63,
+          46,
+          9
+        ],
+        "title": "Prediction tensors",
+        "body": "$5040\\times(4+1+2)$\nBox coordinates, objectness, class logits",
+        "role": "B"
+      },
+      "Bgt": {
+        "bounds": [
+          11,
+          76,
+          37,
+          12
+        ],
+        "title": "Source GT \u2192 training target",
+        "body": "$C_B=\\{\\mathrm{pothole},\\mathrm{crack}\\}$\n$Y_i^B=\\{(b,c)\\in Y_i:c\\in C_B\\}$\nRetain images; omit manhole boxes",
+        "role": "B"
+      },
+      "Bassign": {
+        "bounds": [
+          2,
+          92,
+          46,
+          11
+        ],
+        "title": "SimOTA assignment (training only)",
+        "body": "Predictions + policy GT \u2192 matched foreground\n$t_{\\rm cls}=\\mathrm{onehot}(c)\\,\\mathrm{IoU}_{match}$\nBox and objectness targets from assignment",
+        "role": "B"
+      },
+      "Bloss": {
+        "bounds": [
+          2,
+          107,
+          46,
+          13
+        ],
+        "title": "Original YOLOX loss (training only)",
+        "body": "$L=5L_{\\rm IoU}+L_{\\rm obj}+L_{\\rm cls}$\n$L_{\\rm IoU}=\\sum_{\\rm FG}(1-\\mathrm{IoU}^2)/N$\nBCE logits: objectness (all), class (FG); / N",
+        "role": "B"
+      },
+      "Mback": {
+        "bounds": [
+          52,
+          17,
+          46,
+          12
+        ],
+        "title": "Proposed M \u2014 CSPDarknet [4]",
+        "body": "Depth 0.33; width 0.375\nExtract stride 8 / 16 / 32 features\nC3: 96, C4: 192, C5: 384 channels",
+        "role": "M"
+      },
+      "Mneck": {
+        "bounds": [
+          52,
+          32,
+          46,
+          13
+        ],
+        "title": "YOLOPAFPN feature integration",
+        "body": "Top-down upsample + lateral concat\nBottom-up stride-2 conv + concat\n96\u00d748\u00d780; 192\u00d724\u00d740; 384\u00d712\u00d720",
+        "role": "M"
+      },
+      "Mhead": {
+        "bounds": [
+          52,
+          48,
+          46,
+          12
+        ],
+        "title": "Decoupled head at each scale",
+        "body": "1\u00d71 stem \u2192 classification / regression convs\nBox (4), objectness (1), class logits (3)\n5,040 spatial positions across three scales",
+        "role": "M"
+      },
+      "Mout": {
+        "bounds": [
+          52,
+          63,
+          46,
+          9
+        ],
+        "title": "Prediction tensors",
+        "body": "$5040\\times(4+1+3)$\nBox coordinates, objectness, class logits",
+        "role": "M"
+      },
+      "Mgt": {
+        "bounds": [
+          61,
+          76,
+          37,
+          12
+        ],
+        "title": "Source GT \u2192 training target",
+        "body": "$C_M=\\{\\mathrm{pothole},\\mathrm{crack},\\mathrm{manhole}\\}$\n$Y_i^M=Y_i$\nRetain all three annotation classes",
+        "role": "new"
+      },
+      "Massign": {
+        "bounds": [
+          52,
+          92,
+          46,
+          11
+        ],
+        "title": "SimOTA assignment (training only)",
+        "body": "Predictions + policy GT \u2192 matched foreground\n$t_{\\rm cls}=\\mathrm{onehot}(c)\\,\\mathrm{IoU}_{match}$\nBox and objectness targets from assignment",
+        "role": "M"
+      },
+      "Mloss": {
+        "bounds": [
+          52,
+          107,
+          46,
+          13
+        ],
+        "title": "Original YOLOX loss (training only)",
+        "body": "$L=5L_{\\rm IoU}+L_{\\rm obj}+L_{\\rm cls}$\n$L_{\\rm IoU}=\\sum_{\\rm FG}(1-\\mathrm{IoU}^2)/N$\nBCE logits: objectness (all), class (FG); / N",
+        "role": "M"
+      },
+      "inference": {
+        "bounds": [
+          2,
+          125,
+          96,
+          10
+        ],
+        "title": "Shared inference and evaluation \u2014 no loss or target input",
+        "body": "Decode boxes; score = sigmoid(objectness) \u00d7 sigmoid(class); NMS 0.45; top 300\nPothole predictions \u2192 FP, precision (RQ1); recall, F1, AP, MCR (RQ2)",
+        "role": "eval"
+      }
+    },
+    "edges": [
+      {
+        "source": "Bback",
+        "destination": "Bneck",
+        "points": [
+          [
+            25.0,
+            29
+          ],
+          [
+            25.0,
+            32
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Feature tensor / predictions"
+      },
+      {
+        "source": "Bneck",
+        "destination": "Bhead",
+        "points": [
+          [
+            25.0,
+            45
+          ],
+          [
+            25.0,
+            48
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Feature tensor / predictions"
+      },
+      {
+        "source": "Bhead",
+        "destination": "Bout",
+        "points": [
+          [
+            25.0,
+            60
+          ],
+          [
+            25.0,
+            63
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Feature tensor / predictions"
+      },
+      {
+        "source": "Bout",
+        "destination": "Bassign",
+        "points": [
+          [
+            5.68,
+            72
+          ],
+          [
+            5.68,
+            92
+          ]
+        ],
+        "role": "TRAIN_ONLY",
+        "signal": "Predictions for SimOTA"
+      },
+      {
+        "source": "Bgt",
+        "destination": "Bassign",
+        "points": [
+          [
+            29.5,
+            88
+          ],
+          [
+            29.5,
+            90
+          ],
+          [
+            31.900000000000002,
+            90
+          ],
+          [
+            31.900000000000002,
+            92
+          ]
+        ],
+        "role": "TRAIN_ONLY",
+        "signal": "Policy-specific ground truth"
+      },
+      {
+        "source": "Bassign",
+        "destination": "Bloss",
+        "points": [
+          [
+            25.0,
+            103
+          ],
+          [
+            25.0,
+            107
+          ]
+        ],
+        "role": "TRAIN_ONLY",
+        "signal": "Assigned targets and foreground predictions"
+      },
+      {
+        "source": "Mback",
+        "destination": "Mneck",
+        "points": [
+          [
+            75.0,
+            29
+          ],
+          [
+            75.0,
+            32
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Feature tensor / predictions"
+      },
+      {
+        "source": "Mneck",
+        "destination": "Mhead",
+        "points": [
+          [
+            75.0,
+            45
+          ],
+          [
+            75.0,
+            48
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Feature tensor / predictions"
+      },
+      {
+        "source": "Mhead",
+        "destination": "Mout",
+        "points": [
+          [
+            75.0,
+            60
+          ],
+          [
+            75.0,
+            63
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Feature tensor / predictions"
+      },
+      {
+        "source": "Mout",
+        "destination": "Massign",
+        "points": [
+          [
+            55.68,
+            72
+          ],
+          [
+            55.68,
+            92
+          ]
+        ],
+        "role": "TRAIN_ONLY",
+        "signal": "Predictions for SimOTA"
+      },
+      {
+        "source": "Mgt",
+        "destination": "Massign",
+        "points": [
+          [
+            79.5,
+            88
+          ],
+          [
+            79.5,
+            90
+          ],
+          [
+            81.9,
+            90
+          ],
+          [
+            81.9,
+            92
+          ]
+        ],
+        "role": "TRAIN_ONLY",
+        "signal": "Policy-specific ground truth"
+      },
+      {
+        "source": "Massign",
+        "destination": "Mloss",
+        "points": [
+          [
+            75.0,
+            103
+          ],
+          [
+            75.0,
+            107
+          ]
+        ],
+        "role": "TRAIN_ONLY",
+        "signal": "Assigned targets and foreground predictions"
+      },
+      {
+        "source": "input",
+        "destination": "Bback",
+        "points": [
+          [
+            50.0,
+            12.5
+          ],
+          [
+            25.0,
+            12.5
+          ],
+          [
+            25.0,
+            17
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Identical image input; separate fits"
+      },
+      {
+        "source": "input",
+        "destination": "Mback",
+        "points": [
+          [
+            50.0,
+            12.5
+          ],
+          [
+            75.0,
+            12.5
+          ],
+          [
+            75.0,
+            17
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Identical image input; separate fits"
+      },
+      {
+        "source": "Bout",
+        "destination": "inference",
+        "points": [
+          [
+            2,
+            67.95
+          ],
+          [
+            0.55,
+            67.95
+          ],
+          [
+            0.55,
+            123
+          ],
+          [
+            17.36,
+            123
+          ],
+          [
+            17.36,
+            125
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Inference only; decoded prediction path"
+      },
+      {
+        "source": "Mout",
+        "destination": "inference",
+        "points": [
+          [
+            98,
+            67.95
+          ],
+          [
+            99.45,
+            67.95
+          ],
+          [
+            99.45,
+            123
+          ],
+          [
+            82.64,
+            123
+          ],
+          [
+            82.64,
+            125
+          ]
+        ],
+        "role": "DATA",
+        "signal": "Inference only; decoded prediction path"
+      }
+    ],
+    "text_fit": "PASS"
+  },
+  "scope": "Code-derived figures: V15 pinned YOLOX; no new model run; V16 separate diagnostic."
+}

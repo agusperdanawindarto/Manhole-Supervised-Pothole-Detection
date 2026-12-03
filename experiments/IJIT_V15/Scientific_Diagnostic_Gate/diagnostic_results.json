@@ -1,0 +1,4834 @@
+{
+  "scope": "read-only V15 diagnostic; no model fit or tuning",
+  "manifest_sha256": "4fbca8ec2da0448901c82c53706bdc8ca9a1a46276d0eb2aba6722e205f05522",
+  "archive_sha256": "67aa8129101ae926ab89fa8b981e292d95c433c4da65d8d6531f451daa31ff82",
+  "groups": {
+    "2025-02-18": {
+      "images": 492,
+      "boxes": {
+        "0": 133,
+        "1": 754,
+        "2": 200
+      }
+    },
+    "2025-02-19": {
+      "images": 722,
+      "boxes": {
+        "1": 709,
+        "0": 642,
+        "2": 419
+      }
+    },
+    "2025-02-26": {
+      "images": 205,
+      "boxes": {
+        "1": 278,
+        "0": 90,
+        "2": 111
+      }
+    },
+    "2025-03-16": {
+      "images": 86,
+      "boxes": {
+        "1": 157,
+        "0": 52,
+        "2": 14
+      }
+    }
+  },
+  "label_errors": [],
+  "folds": [
+    {
+      "fold": 0,
+      "split_counts": {
+        "train": 291,
+        "validation": 722,
+        "test": 492
+      },
+      "split_overlap": 0,
+      "loss_finite": true,
+      "histories": 6,
+      "epoch_counts": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "fold": 1,
+      "split_counts": {
+        "train": 578,
+        "validation": 205,
+        "test": 722
+      },
+      "split_overlap": 0,
+      "loss_finite": true,
+      "histories": 6,
+      "epoch_counts": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "fold": 2,
+      "split_counts": {
+        "train": 1214,
+        "validation": 86,
+        "test": 205
+      },
+      "split_overlap": 0,
+      "loss_finite": true,
+      "histories": 6,
+      "epoch_counts": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "fold": 3,
+      "split_counts": {
+        "train": 927,
+        "validation": 492,
+        "test": 86
+      },
+      "split_overlap": 0,
+      "loss_finite": true,
+      "histories": 6,
+      "epoch_counts": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 12,
+        "potholes": 642,
+        "pothole_localized_any_class": 91,
+        "pothole_localized_class0": 68,
+        "eligible": 347,
+        "fp": 35438,
+        "confused": 32,
+        "tp": 68
+      },
+      "class_counts": {
+        "1": 64811,
+        "0": 35506
+      },
+      "pothole_score_quantiles": [
+        0.00032498303335160017,
+        0.005785443354398012,
+        0.026469172816723476,
+        0.4754606783390045
+      ],
+      "median_best_iou": 0.15562473433422436
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 4,
+        "potholes": 133,
+        "pothole_localized_any_class": 13,
+        "pothole_localized_class0": 6,
+        "eligible": 199,
+        "fp": 21899,
+        "confused": 24,
+        "tp": 6
+      },
+      "class_counts": {
+        "1": 47656,
+        "0": 21905
+      },
+      "pothole_score_quantiles": [
+        0.00022818692377768457,
+        0.0026533407624810914,
+        0.01352577783167362,
+        0.3725868761539459
+      ],
+      "median_best_iou": 0.14709930922647682
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 5,
+        "potholes": 642,
+        "pothole_localized_any_class": 135,
+        "pothole_localized_class0": 107,
+        "eligible": 347,
+        "fp": 36247,
+        "confused": 45,
+        "tp": 107
+      },
+      "class_counts": {
+        "1": 56688,
+        "0": 36354
+      },
+      "pothole_score_quantiles": [
+        0.00030811158649157733,
+        0.006769736087881027,
+        0.047143408283591384,
+        0.664072573184967
+      ],
+      "median_best_iou": 0.2232484269116412
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 6,
+        "potholes": 133,
+        "pothole_localized_any_class": 22,
+        "pothole_localized_class0": 14,
+        "eligible": 199,
+        "fp": 19885,
+        "confused": 29,
+        "tp": 14
+      },
+      "class_counts": {
+        "1": 42495,
+        "0": 19899
+      },
+      "pothole_score_quantiles": [
+        0.00024846213636919856,
+        0.005153709882870298,
+        0.0302463673427702,
+        0.6209333539009094
+      ],
+      "median_best_iou": 0.2020193080072811
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 1,
+        "potholes": 642,
+        "pothole_localized_any_class": 151,
+        "pothole_localized_class0": 131,
+        "eligible": 347,
+        "fp": 32776,
+        "confused": 53,
+        "tp": 131
+      },
+      "class_counts": {
+        "1": 50379,
+        "0": 32907
+      },
+      "pothole_score_quantiles": [
+        0.00029009170248173177,
+        0.006104424595832819,
+        0.04529255218803882,
+        0.5844985842704773
+      ],
+      "median_best_iou": 0.26032989523008865
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 6,
+        "potholes": 133,
+        "pothole_localized_any_class": 27,
+        "pothole_localized_class0": 15,
+        "eligible": 199,
+        "fp": 19497,
+        "confused": 38,
+        "tp": 15
+      },
+      "class_counts": {
+        "1": 38666,
+        "0": 19512
+      },
+      "pothole_score_quantiles": [
+        0.00025708568864502013,
+        0.007097272179089491,
+        0.04611724413931354,
+        0.7379458546638489
+      ],
+      "median_best_iou": 0.2597925825953311
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 108,
+        "pothole_localized_class0": 46,
+        "eligible": 347,
+        "fp": 4986,
+        "confused": 19,
+        "tp": 46
+      },
+      "class_counts": {
+        "1": 51431,
+        "2": 16181,
+        "0": 5032
+      },
+      "pothole_score_quantiles": [
+        0.00022466092923423275,
+        0.00571671177167445,
+        0.0431291914731249,
+        0.30452314019203186
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 1,
+        "potholes": 133,
+        "pothole_localized_any_class": 25,
+        "pothole_localized_class0": 3,
+        "eligible": 199,
+        "fp": 3054,
+        "confused": 8,
+        "tp": 3
+      },
+      "class_counts": {
+        "1": 47616,
+        "2": 8816,
+        "0": 3057
+      },
+      "pothole_score_quantiles": [
+        0.00021779126836918294,
+        0.004969635885208839,
+        0.03458817958831789,
+        0.24633990228176117
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 166,
+        "pothole_localized_class0": 99,
+        "eligible": 347,
+        "fp": 8233,
+        "confused": 41,
+        "tp": 99
+      },
+      "class_counts": {
+        "1": 51375,
+        "2": 13846,
+        "0": 8332
+      },
+      "pothole_score_quantiles": [
+        0.00025710802583489567,
+        0.009895689459517597,
+        0.08945142261684068,
+        0.48481854796409607
+      ],
+      "median_best_iou": 0.041292200304730506
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 36,
+        "pothole_localized_class0": 13,
+        "eligible": 199,
+        "fp": 6670,
+        "confused": 27,
+        "tp": 13
+      },
+      "class_counts": {
+        "1": 45376,
+        "2": 6248,
+        "0": 6683
+      },
+      "pothole_score_quantiles": [
+        0.0002753942389972508,
+        0.011457197926938525,
+        0.08868915393948582,
+        0.44538241624832153
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 191,
+        "pothole_localized_class0": 127,
+        "eligible": 347,
+        "fp": 8979,
+        "confused": 49,
+        "tp": 127
+      },
+      "class_counts": {
+        "2": 12592,
+        "1": 49142,
+        "0": 9106
+      },
+      "pothole_score_quantiles": [
+        0.0002742347423918545,
+        0.011921247234568,
+        0.12744107991457138,
+        0.5574052333831787
+      ],
+      "median_best_iou": 0.15821476576002605
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 41,
+        "pothole_localized_class0": 15,
+        "eligible": 199,
+        "fp": 7404,
+        "confused": 27,
+        "tp": 15
+      },
+      "class_counts": {
+        "1": 43927,
+        "2": 4874,
+        "0": 7419
+      },
+      "pothole_score_quantiles": [
+        0.00028618876240216196,
+        0.01490165339782822,
+        0.118750838190317,
+        0.49669623374938965
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 11,
+        "potholes": 642,
+        "pothole_localized_any_class": 139,
+        "pothole_localized_class0": 113,
+        "eligible": 347,
+        "confused": 57,
+        "fp": 35389,
+        "tp": 113
+      },
+      "class_counts": {
+        "1": 44828,
+        "0": 35502
+      },
+      "pothole_score_quantiles": [
+        0.0002811375888995826,
+        0.006842680345289401,
+        0.03674058794975266,
+        0.6133429408073425
+      ],
+      "median_best_iou": 0.15406102381421638
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 43,
+        "potholes": 133,
+        "pothole_localized_any_class": 29,
+        "pothole_localized_class0": 14,
+        "eligible": 199,
+        "fp": 39523,
+        "confused": 50,
+        "tp": 14
+      },
+      "class_counts": {
+        "1": 58096,
+        "0": 39537
+      },
+      "pothole_score_quantiles": [
+        0.00035595174995251,
+        0.012764351628720756,
+        0.06519861996173858,
+        0.47486722469329834
+      ],
+      "median_best_iou": 0.1298736704313278
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 5,
+        "potholes": 642,
+        "pothole_localized_any_class": 180,
+        "pothole_localized_class0": 138,
+        "eligible": 347,
+        "confused": 57,
+        "fp": 30497,
+        "tp": 138
+      },
+      "class_counts": {
+        "1": 42387,
+        "0": 30635
+      },
+      "pothole_score_quantiles": [
+        0.00029221197473816574,
+        0.008130862098187197,
+        0.047633752971887586,
+        0.5958946347236633
+      ],
+      "median_best_iou": 0.23325046447650633
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 25,
+        "potholes": 133,
+        "pothole_localized_any_class": 34,
+        "pothole_localized_class0": 19,
+        "eligible": 199,
+        "fp": 33357,
+        "confused": 47,
+        "tp": 19
+      },
+      "class_counts": {
+        "1": 52785,
+        "0": 33376
+      },
+      "pothole_score_quantiles": [
+        0.00035099250089842826,
+        0.013099435484036803,
+        0.06600377149879932,
+        0.47503989934921265
+      ],
+      "median_best_iou": 0.218307496865165
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 7,
+        "potholes": 642,
+        "pothole_localized_any_class": 183,
+        "pothole_localized_class0": 140,
+        "eligible": 347,
+        "fp": 28209,
+        "confused": 51,
+        "tp": 140
+      },
+      "class_counts": {
+        "1": 41109,
+        "0": 28349
+      },
+      "pothole_score_quantiles": [
+        0.0003029340587090701,
+        0.009001606702804558,
+        0.04742351397871974,
+        0.34648460149765015
+      ],
+      "median_best_iou": 0.26777090386646213
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 11,
+        "potholes": 133,
+        "pothole_localized_any_class": 45,
+        "pothole_localized_class0": 28,
+        "eligible": 199,
+        "fp": 29531,
+        "tp": 28,
+        "confused": 42
+      },
+      "class_counts": {
+        "1": 50105,
+        "0": 29559
+      },
+      "pothole_score_quantiles": [
+        0.0003483987529762089,
+        0.01311585223302244,
+        0.0665184581279753,
+        0.4019007682800293
+      ],
+      "median_best_iou": 0.27914541388222414
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 5,
+        "potholes": 642,
+        "pothole_localized_any_class": 135,
+        "pothole_localized_class0": 66,
+        "eligible": 347,
+        "confused": 39,
+        "fp": 12577,
+        "tp": 66
+      },
+      "class_counts": {
+        "1": 59740,
+        "2": 15596,
+        "0": 12643
+      },
+      "pothole_score_quantiles": [
+        0.00026472160243429244,
+        0.00956418700516223,
+        0.06682861804962158,
+        0.2847699224948883
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 35,
+        "potholes": 133,
+        "pothole_localized_any_class": 26,
+        "pothole_localized_class0": 5,
+        "eligible": 199,
+        "fp": 7647,
+        "confused": 3,
+        "tp": 5
+      },
+      "class_counts": {
+        "1": 60499,
+        "0": 7652,
+        "2": 12321
+      },
+      "pothole_score_quantiles": [
+        0.00025966562679968774,
+        0.006080401246435939,
+        0.03680035494267918,
+        0.2760712802410126
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 4,
+        "potholes": 642,
+        "pothole_localized_any_class": 168,
+        "pothole_localized_class0": 100,
+        "eligible": 347,
+        "confused": 54,
+        "fp": 12794,
+        "tp": 100
+      },
+      "class_counts": {
+        "1": 56580,
+        "2": 14832,
+        "0": 12894
+      },
+      "pothole_score_quantiles": [
+        0.0002955958334496245,
+        0.014030097145587138,
+        0.08522797651588898,
+        0.3120252192020416
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 26,
+        "potholes": 133,
+        "pothole_localized_any_class": 34,
+        "pothole_localized_class0": 7,
+        "eligible": 199,
+        "fp": 7053,
+        "confused": 5,
+        "tp": 7
+      },
+      "class_counts": {
+        "1": 54930,
+        "0": 7060,
+        "2": 10471
+      },
+      "pothole_score_quantiles": [
+        0.00027011518250219524,
+        0.007065773429349046,
+        0.03838876940309989,
+        0.2343624383211136
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 1,
+        "potholes": 642,
+        "pothole_localized_any_class": 168,
+        "pothole_localized_class0": 101,
+        "eligible": 347,
+        "confused": 55,
+        "fp": 12208,
+        "tp": 101
+      },
+      "class_counts": {
+        "1": 54452,
+        "2": 13751,
+        "0": 12309
+      },
+      "pothole_score_quantiles": [
+        0.0003264984698034823,
+        0.015836614370346058,
+        0.08190160661935807,
+        0.2940322756767273
+      ],
+      "median_best_iou": 0.016098833809446586
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 12,
+        "potholes": 133,
+        "pothole_localized_any_class": 33,
+        "pothole_localized_class0": 12,
+        "eligible": 199,
+        "fp": 6589,
+        "confused": 5,
+        "tp": 12
+      },
+      "class_counts": {
+        "1": 51086,
+        "0": 6601,
+        "2": 9494
+      },
+      "pothole_score_quantiles": [
+        0.0002758358314167708,
+        0.0073982286266982555,
+        0.03286329656839371,
+        0.23623159527778625
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 4,
+        "potholes": 642,
+        "pothole_localized_any_class": 136,
+        "pothole_localized_class0": 89,
+        "eligible": 347,
+        "confused": 38,
+        "fp": 23278,
+        "tp": 89
+      },
+      "class_counts": {
+        "1": 52410,
+        "0": 23367
+      },
+      "pothole_score_quantiles": [
+        0.0003607496910262853,
+        0.017024208791554,
+        0.08474020853638649,
+        0.3708204925060272
+      ],
+      "median_best_iou": 0.027268796652376394
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 19,
+        "pothole_localized_class0": 8,
+        "eligible": 199,
+        "fp": 15681,
+        "confused": 8,
+        "tp": 8
+      },
+      "class_counts": {
+        "1": 37504,
+        "0": 15689
+      },
+      "pothole_score_quantiles": [
+        0.00031664528069086373,
+        0.014363390021026134,
+        0.09028065383434235,
+        0.34495165944099426
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 2,
+        "potholes": 642,
+        "pothole_localized_any_class": 167,
+        "pothole_localized_class0": 130,
+        "eligible": 347,
+        "confused": 56,
+        "fp": 22747,
+        "tp": 130
+      },
+      "class_counts": {
+        "1": 51022,
+        "0": 22877
+      },
+      "pothole_score_quantiles": [
+        0.00036804983392357826,
+        0.01842331625521186,
+        0.09478858023881925,
+        0.3615446388721466
+      ],
+      "median_best_iou": 0.21068857653942857
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 32,
+        "pothole_localized_class0": 18,
+        "eligible": 199,
+        "fp": 13269,
+        "confused": 11,
+        "tp": 18
+      },
+      "class_counts": {
+        "1": 35702,
+        "0": 13287
+      },
+      "pothole_score_quantiles": [
+        0.00031240942189469934,
+        0.013530993089079856,
+        0.0875804743170737,
+        0.36854496598243713
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 2,
+        "potholes": 642,
+        "pothole_localized_any_class": 188,
+        "pothole_localized_class0": 148,
+        "eligible": 347,
+        "confused": 78,
+        "fp": 22345,
+        "tp": 148
+      },
+      "class_counts": {
+        "1": 49567,
+        "0": 22493
+      },
+      "pothole_score_quantiles": [
+        0.0003861576260533184,
+        0.02124736309051502,
+        0.10543826133012746,
+        0.3709563910961151
+      ],
+      "median_best_iou": 0.24232882821232873
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 38,
+        "pothole_localized_class0": 21,
+        "eligible": 199,
+        "fp": 12331,
+        "confused": 11,
+        "tp": 21
+      },
+      "class_counts": {
+        "1": 34376,
+        "0": 12352
+      },
+      "pothole_score_quantiles": [
+        0.00031223840778693557,
+        0.013605911983177055,
+        0.09181383125483986,
+        0.3681398928165436
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 213,
+        "pothole_localized_class0": 78,
+        "eligible": 347,
+        "fp": 8521,
+        "confused": 33,
+        "tp": 78
+      },
+      "class_counts": {
+        "1": 76333,
+        "0": 8599,
+        "2": 9790
+      },
+      "pothole_score_quantiles": [
+        0.00024641078198328614,
+        0.011350965686142423,
+        0.09469891458749782,
+        0.7176403999328613
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 45,
+        "pothole_localized_class0": 11,
+        "eligible": 199,
+        "fp": 7584,
+        "tp": 11,
+        "confused": 5
+      },
+      "class_counts": {
+        "1": 50939,
+        "0": 7595,
+        "2": 5060
+      },
+      "pothole_score_quantiles": [
+        0.0001824257633415982,
+        0.0033567969221621717,
+        0.02471824251115262,
+        0.5354509949684143
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 237,
+        "pothole_localized_class0": 104,
+        "eligible": 347,
+        "fp": 9133,
+        "confused": 51,
+        "tp": 104
+      },
+      "class_counts": {
+        "1": 70662,
+        "0": 9237,
+        "2": 9074
+      },
+      "pothole_score_quantiles": [
+        0.0002648642985150218,
+        0.016234014555811836,
+        0.15554199516773187,
+        0.7465658783912659
+      ],
+      "median_best_iou": 0.064942092988931
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 40,
+        "pothole_localized_class0": 8,
+        "eligible": 199,
+        "fp": 7295,
+        "confused": 8,
+        "tp": 8
+      },
+      "class_counts": {
+        "1": 45684,
+        "0": 7303,
+        "2": 3771
+      },
+      "pothole_score_quantiles": [
+        0.0001962531532626599,
+        0.004399570776149626,
+        0.042370812296866886,
+        0.6517226696014404
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 233,
+        "pothole_localized_class0": 110,
+        "eligible": 347,
+        "fp": 9009,
+        "confused": 66,
+        "tp": 110
+      },
+      "class_counts": {
+        "1": 64919,
+        "0": 9119,
+        "2": 8346
+      },
+      "pothole_score_quantiles": [
+        0.0002878114755731076,
+        0.0190496012568474,
+        0.17597347199916788,
+        0.7340376973152161
+      ],
+      "median_best_iou": 0.12917192032257596
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 32,
+        "pothole_localized_class0": 7,
+        "eligible": 199,
+        "fp": 6772,
+        "confused": 6,
+        "tp": 7
+      },
+      "class_counts": {
+        "1": 40661,
+        "2": 2681,
+        "0": 6779
+      },
+      "pothole_score_quantiles": [
+        0.00021642276260536164,
+        0.004923201492056237,
+        0.04554345250129703,
+        0.7453181743621826
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 22,
+        "pothole_localized_class0": 17,
+        "eligible": 109,
+        "fp": 3910,
+        "confused": 9,
+        "tp": 17
+      },
+      "class_counts": {
+        "1": 8468,
+        "0": 3927
+      },
+      "pothole_score_quantiles": [
+        0.00022889752290211618,
+        0.006186893582344054,
+        0.03536037527024739,
+        0.37445348501205444
+      ],
+      "median_best_iou": 0.22158048615550646
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 85,
+        "pothole_localized_class0": 43,
+        "eligible": 347,
+        "fp": 6545,
+        "confused": 11,
+        "tp": 43
+      },
+      "class_counts": {
+        "1": 32886,
+        "0": 6588
+      },
+      "pothole_score_quantiles": [
+        0.00021847012249054387,
+        0.005191710544750086,
+        0.040182367525994786,
+        0.3664781451225281
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 22,
+        "pothole_localized_class0": 18,
+        "eligible": 109,
+        "fp": 6610,
+        "confused": 19,
+        "tp": 18
+      },
+      "class_counts": {
+        "1": 8850,
+        "0": 6628
+      },
+      "pothole_score_quantiles": [
+        0.00027107016649097204,
+        0.010096604889258716,
+        0.06399332970380779,
+        0.564942479133606
+      ],
+      "median_best_iou": 0.3047101785360748
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 114,
+        "pothole_localized_class0": 64,
+        "eligible": 347,
+        "confused": 24,
+        "fp": 8394,
+        "tp": 64
+      },
+      "class_counts": {
+        "1": 32823,
+        "0": 8458
+      },
+      "pothole_score_quantiles": [
+        0.000251852921792306,
+        0.007713687093928449,
+        0.048593038395047264,
+        0.41785067319869995
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 23,
+        "pothole_localized_class0": 19,
+        "eligible": 109,
+        "fp": 9916,
+        "confused": 26,
+        "tp": 19
+      },
+      "class_counts": {
+        "1": 9264,
+        "0": 9935
+      },
+      "pothole_score_quantiles": [
+        0.00038797472370788455,
+        0.033945857360958946,
+        0.17080140978097916,
+        0.6685806512832642
+      ],
+      "median_best_iou": 0.36355366657403976
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 144,
+        "pothole_localized_class0": 98,
+        "eligible": 347,
+        "confused": 59,
+        "fp": 10617,
+        "tp": 98
+      },
+      "class_counts": {
+        "1": 31491,
+        "0": 10715
+      },
+      "pothole_score_quantiles": [
+        0.0003071566461585462,
+        0.013817765656858673,
+        0.09689594209194215,
+        0.5257164239883423
+      ],
+      "median_best_iou": 0.03849115467178456
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 29,
+        "pothole_localized_class0": 18,
+        "eligible": 109,
+        "fp": 1388,
+        "confused": 6,
+        "tp": 18
+      },
+      "class_counts": {
+        "1": 12867,
+        "2": 2484,
+        "0": 1406
+      },
+      "pothole_score_quantiles": [
+        0.0002939685800811276,
+        0.012186221312731504,
+        0.10914171114563943,
+        0.6115497350692749
+      ],
+      "median_best_iou": 0.043836318251238966
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 101,
+        "pothole_localized_class0": 14,
+        "eligible": 347,
+        "confused": 7,
+        "fp": 3305,
+        "tp": 14
+      },
+      "class_counts": {
+        "1": 48910,
+        "2": 9813,
+        "0": 3319
+      },
+      "pothole_score_quantiles": [
+        0.0002894808421842754,
+        0.012117867451161144,
+        0.06918217420578027,
+        0.5847423076629639
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 30,
+        "pothole_localized_class0": 15,
+        "eligible": 109,
+        "fp": 2378,
+        "confused": 19,
+        "tp": 15
+      },
+      "class_counts": {
+        "1": 13829,
+        "0": 2393,
+        "2": 3016
+      },
+      "pothole_score_quantiles": [
+        0.0004245790187269449,
+        0.0348976664245129,
+        0.21681196033954564,
+        0.7900195121765137
+      ],
+      "median_best_iou": 0.31753598874071104
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 142,
+        "pothole_localized_class0": 31,
+        "eligible": 347,
+        "confused": 8,
+        "fp": 3458,
+        "tp": 31
+      },
+      "class_counts": {
+        "1": 45403,
+        "2": 10417,
+        "0": 3489
+      },
+      "pothole_score_quantiles": [
+        0.00029622833244502544,
+        0.015218844078481166,
+        0.1289331191778175,
+        0.5278496146202087
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 27,
+        "pothole_localized_class0": 17,
+        "eligible": 109,
+        "fp": 3211,
+        "confused": 23,
+        "tp": 17
+      },
+      "class_counts": {
+        "1": 13332,
+        "2": 3020,
+        "0": 3228
+      },
+      "pothole_score_quantiles": [
+        0.0005831879389006644,
+        0.06824995055794691,
+        0.2601346915960313,
+        0.8508833050727844
+      ],
+      "median_best_iou": 0.28966740642588046
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 176,
+        "pothole_localized_class0": 62,
+        "eligible": 347,
+        "fp": 3921,
+        "confused": 38,
+        "tp": 62
+      },
+      "class_counts": {
+        "1": 39655,
+        "0": 3983,
+        "2": 10287
+      },
+      "pothole_score_quantiles": [
+        0.0003810495836660266,
+        0.04592319577932357,
+        0.24138611346483216,
+        0.6241850256919861
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 26,
+        "pothole_localized_class0": 21,
+        "eligible": 109,
+        "confused": 10,
+        "fp": 5265,
+        "tp": 21
+      },
+      "class_counts": {
+        "1": 10440,
+        "0": 5286
+      },
+      "pothole_score_quantiles": [
+        0.00032351777190342546,
+        0.029442016035318375,
+        0.2009466707706444,
+        0.6743491888046265
+      ],
+      "median_best_iou": 0.3186024286049954
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 10,
+        "potholes": 642,
+        "pothole_localized_any_class": 68,
+        "pothole_localized_class0": 22,
+        "eligible": 347,
+        "fp": 6106,
+        "confused": 1,
+        "tp": 22
+      },
+      "class_counts": {
+        "1": 48683,
+        "0": 6128
+      },
+      "pothole_score_quantiles": [
+        0.0002834041224559769,
+        0.010681296093389378,
+        0.06749475114047525,
+        0.7470964193344116
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 31,
+        "pothole_localized_class0": 26,
+        "eligible": 109,
+        "fp": 6665,
+        "confused": 11,
+        "tp": 26
+      },
+      "class_counts": {
+        "1": 10156,
+        "0": 6691
+      },
+      "pothole_score_quantiles": [
+        0.00039732956793159246,
+        0.05419565923511982,
+        0.3462562263011938,
+        0.8595470786094666
+      ],
+      "median_best_iou": 0.369472406203299
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 99,
+        "pothole_localized_class0": 47,
+        "eligible": 347,
+        "confused": 12,
+        "fp": 6477,
+        "tp": 47
+      },
+      "class_counts": {
+        "1": 42157,
+        "0": 6524
+      },
+      "pothole_score_quantiles": [
+        0.0003142626374028623,
+        0.015855058934539493,
+        0.09802014060318429,
+        0.45655396580696106
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 28,
+        "pothole_localized_class0": 26,
+        "eligible": 109,
+        "fp": 7366,
+        "confused": 16,
+        "tp": 26
+      },
+      "class_counts": {
+        "1": 9988,
+        "0": 7392
+      },
+      "pothole_score_quantiles": [
+        0.0005466549191623926,
+        0.1306204080581665,
+        0.49892205566167835,
+        0.8856489062309265
+      ],
+      "median_best_iou": 0.36172940093241646
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 111,
+        "pothole_localized_class0": 58,
+        "eligible": 347,
+        "fp": 6118,
+        "confused": 30,
+        "tp": 58
+      },
+      "class_counts": {
+        "1": 35917,
+        "0": 6176
+      },
+      "pothole_score_quantiles": [
+        0.00042179529555141926,
+        0.0272158058360219,
+        0.15786588937044144,
+        0.7526828646659851
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 19,
+        "pothole_localized_class0": 14,
+        "eligible": 109,
+        "fp": 1083,
+        "confused": 4,
+        "tp": 14
+      },
+      "class_counts": {
+        "1": 5690,
+        "2": 2505,
+        "0": 1097
+      },
+      "pothole_score_quantiles": [
+        0.00021009088959544897,
+        0.007887054979801222,
+        0.10269922256469646,
+        0.42063838243484497
+      ],
+      "median_best_iou": 0.0415026437489149
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 116,
+        "pothole_localized_class0": 34,
+        "eligible": 347,
+        "fp": 2961,
+        "confused": 12,
+        "tp": 34
+      },
+      "class_counts": {
+        "1": 21266,
+        "0": 2995,
+        "2": 7849
+      },
+      "pothole_score_quantiles": [
+        0.00024138661683537066,
+        0.008350872155278913,
+        0.09819198459386809,
+        0.7528288960456848
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 36,
+        "pothole_localized_class0": 29,
+        "eligible": 109,
+        "fp": 2444,
+        "confused": 16,
+        "tp": 29
+      },
+      "class_counts": {
+        "1": 7095,
+        "2": 2502,
+        "0": 2473
+      },
+      "pothole_score_quantiles": [
+        0.00032509470474906266,
+        0.050342600792646505,
+        0.43036319613456786,
+        0.917404294013977
+      ],
+      "median_best_iou": 0.2905399877791731
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 202,
+        "pothole_localized_class0": 115,
+        "eligible": 347,
+        "fp": 5032,
+        "confused": 60,
+        "tp": 115
+      },
+      "class_counts": {
+        "1": 26918,
+        "2": 7869,
+        "0": 5147
+      },
+      "pothole_score_quantiles": [
+        0.00030901667196303606,
+        0.03772111758589741,
+        0.3388692569732664,
+        0.891935408115387
+      ],
+      "median_best_iou": 0.1248502293867601
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 26,
+        "pothole_localized_class0": 20,
+        "eligible": 109,
+        "fp": 3368,
+        "confused": 23,
+        "tp": 20
+      },
+      "class_counts": {
+        "1": 8368,
+        "2": 2710,
+        "0": 3388
+      },
+      "pothole_score_quantiles": [
+        0.000456169800600037,
+        0.07444965392351148,
+        0.3851849830150608,
+        0.9049848318099976
+      ],
+      "median_best_iou": 0.3026829010612564
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 229,
+        "pothole_localized_class0": 145,
+        "eligible": 347,
+        "fp": 6713,
+        "confused": 84,
+        "tp": 145
+      },
+      "class_counts": {
+        "1": 29069,
+        "0": 6858,
+        "2": 8969
+      },
+      "pothole_score_quantiles": [
+        0.0004189011378912255,
+        0.10472154021263111,
+        0.4089484634995466,
+        0.8405526280403137
+      ],
+      "median_best_iou": 0.20981122685435444
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 29,
+        "pothole_localized_class0": 17,
+        "eligible": 109,
+        "confused": 8,
+        "fp": 1476,
+        "tp": 17
+      },
+      "class_counts": {
+        "1": 10728,
+        "0": 1493
+      },
+      "pothole_score_quantiles": [
+        0.00039125981857068837,
+        0.07072171270847274,
+        0.32805270075798026,
+        0.645530641078949
+      ],
+      "median_best_iou": 0.14397117615105734
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 1,
+        "potholes": 642,
+        "pothole_localized_any_class": 110,
+        "pothole_localized_class0": 25,
+        "eligible": 347,
+        "confused": 4,
+        "fp": 3849,
+        "tp": 25
+      },
+      "class_counts": {
+        "1": 73229,
+        "0": 3874
+      },
+      "pothole_score_quantiles": [
+        0.00024231349379988387,
+        0.007972649531438931,
+        0.04748455740511416,
+        0.4865051507949829
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 26,
+        "pothole_localized_class0": 19,
+        "eligible": 109,
+        "confused": 11,
+        "fp": 1965,
+        "tp": 19
+      },
+      "class_counts": {
+        "1": 11259,
+        "0": 1984
+      },
+      "pothole_score_quantiles": [
+        0.0005487331072799861,
+        0.12676026374101634,
+        0.4772635269165049,
+        0.7921411991119385
+      ],
+      "median_best_iou": 0.26624221656479513
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 103,
+        "pothole_localized_class0": 31,
+        "eligible": 347,
+        "confused": 11,
+        "fp": 3752,
+        "tp": 31
+      },
+      "class_counts": {
+        "1": 70087,
+        "0": 3783
+      },
+      "pothole_score_quantiles": [
+        0.00027623746427707374,
+        0.010478789731860158,
+        0.06893708676099754,
+        0.5210558176040649
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 22,
+        "pothole_localized_class0": 18,
+        "eligible": 109,
+        "confused": 17,
+        "fp": 2823,
+        "tp": 18
+      },
+      "class_counts": {
+        "1": 11501,
+        "0": 2841
+      },
+      "pothole_score_quantiles": [
+        0.0007909006671980023,
+        0.16161195933818817,
+        0.4377707898616781,
+        0.7439995408058167
+      ],
+      "median_best_iou": 0.2928340763088916
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 109,
+        "pothole_localized_class0": 43,
+        "eligible": 347,
+        "confused": 15,
+        "fp": 3698,
+        "tp": 43
+      },
+      "class_counts": {
+        "1": 66099,
+        "0": 3741
+      },
+      "pothole_score_quantiles": [
+        0.00034142713411711156,
+        0.019886014983057976,
+        0.13350954055786096,
+        0.6120366454124451
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 29,
+        "pothole_localized_class0": 15,
+        "eligible": 109,
+        "confused": 17,
+        "fp": 1277,
+        "tp": 15
+      },
+      "class_counts": {
+        "1": 10860,
+        "2": 787,
+        "0": 1292
+      },
+      "pothole_score_quantiles": [
+        0.0003569197579054162,
+        0.05886908248066908,
+        0.4430107662081716,
+        0.8795868754386902
+      ],
+      "median_best_iou": 0.2156438255915173
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 121,
+        "pothole_localized_class0": 36,
+        "eligible": 347,
+        "confused": 11,
+        "fp": 2175,
+        "tp": 36
+      },
+      "class_counts": {
+        "1": 33704,
+        "0": 2211,
+        "2": 3824
+      },
+      "pothole_score_quantiles": [
+        0.0003721090906765312,
+        0.037107113748788834,
+        0.25445287525653926,
+        0.7611008286476135
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 26,
+        "pothole_localized_class0": 13,
+        "eligible": 109,
+        "confused": 22,
+        "fp": 2049,
+        "tp": 13
+      },
+      "class_counts": {
+        "1": 11599,
+        "0": 2062,
+        "2": 1228
+      },
+      "pothole_score_quantiles": [
+        0.0003815062082139775,
+        0.08741553686559149,
+        0.4276791277527804,
+        0.7753609418869019
+      ],
+      "median_best_iou": 0.28851358495664015
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 142,
+        "pothole_localized_class0": 52,
+        "eligible": 347,
+        "confused": 29,
+        "fp": 2617,
+        "tp": 52
+      },
+      "class_counts": {
+        "1": 34401,
+        "0": 2669,
+        "2": 4745
+      },
+      "pothole_score_quantiles": [
+        0.00036976649425923824,
+        0.043182887136936174,
+        0.2759846925735495,
+        0.7619507908821106
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 28,
+        "pothole_localized_class0": 20,
+        "eligible": 109,
+        "fp": 2540,
+        "confused": 34,
+        "tp": 20
+      },
+      "class_counts": {
+        "1": 10912,
+        "0": 2560,
+        "2": 2134
+      },
+      "pothole_score_quantiles": [
+        0.0004841390618821606,
+        0.08704282492399205,
+        0.43144556432962383,
+        0.8323735594749451
+      ],
+      "median_best_iou": 0.2920709271338321
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 722,
+        "cap300": 0,
+        "potholes": 642,
+        "pothole_localized_any_class": 177,
+        "pothole_localized_class0": 73,
+        "eligible": 347,
+        "confused": 50,
+        "fp": 3340,
+        "tp": 73
+      },
+      "class_counts": {
+        "1": 32628,
+        "0": 3413,
+        "2": 6043
+      },
+      "pothole_score_quantiles": [
+        0.0004538132925517857,
+        0.06463819891214356,
+        0.3198376858234409,
+        0.7626006007194519
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 1,
+        "pothole_localized_class0": 1,
+        "eligible": 12,
+        "fp": 346,
+        "confused": 0,
+        "tp": 1
+      },
+      "class_counts": {
+        "1": 1748,
+        "0": 347
+      },
+      "pothole_score_quantiles": [
+        0.00019859051099047065,
+        0.0028959569521248337,
+        0.014254258275032046,
+        0.509239673614502
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 32,
+        "pothole_localized_class0": 27,
+        "eligible": 109,
+        "fp": 1750,
+        "confused": 23,
+        "tp": 27
+      },
+      "class_counts": {
+        "1": 4536,
+        "0": 1777
+      },
+      "pothole_score_quantiles": [
+        0.00022721491404809058,
+        0.05779624134302066,
+        0.48764656543731694,
+        0.8727756142616272
+      ],
+      "median_best_iou": 0.3516804517367399
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 6,
+        "pothole_localized_class0": 2,
+        "eligible": 12,
+        "fp": 434,
+        "confused": 0,
+        "tp": 2
+      },
+      "class_counts": {
+        "1": 2111,
+        "0": 436
+      },
+      "pothole_score_quantiles": [
+        0.00024785521964076906,
+        0.00425068021286279,
+        0.06659948546439376,
+        0.42889392375946045
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 39,
+        "pothole_localized_class0": 31,
+        "eligible": 109,
+        "fp": 2407,
+        "confused": 47,
+        "tp": 31
+      },
+      "class_counts": {
+        "1": 6347,
+        "0": 2438
+      },
+      "pothole_score_quantiles": [
+        0.00035395722079556435,
+        0.16110638082027437,
+        0.6057194405794146,
+        0.8652787804603577
+      ],
+      "median_best_iou": 0.39082309026942097
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 7,
+        "pothole_localized_class0": 5,
+        "eligible": 12,
+        "fp": 720,
+        "confused": 1,
+        "tp": 5
+      },
+      "class_counts": {
+        "1": 2546,
+        "0": 725
+      },
+      "pothole_score_quantiles": [
+        0.00026740707107819617,
+        0.012892717868089666,
+        0.10832677364349351,
+        0.33169978857040405
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 51,
+        "pothole_localized_class0": 40,
+        "eligible": 109,
+        "fp": 3641,
+        "confused": 62,
+        "tp": 40
+      },
+      "class_counts": {
+        "0": 3681,
+        "1": 8343
+      },
+      "pothole_score_quantiles": [
+        0.00041413173312321305,
+        0.17924635112285614,
+        0.6479842662811279,
+        0.8683323264122009
+      ],
+      "median_best_iou": 0.4418252163709531
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 6,
+        "pothole_localized_class0": 1,
+        "eligible": 12,
+        "fp": 505,
+        "confused": 1,
+        "tp": 1
+      },
+      "class_counts": {
+        "2": 189,
+        "1": 2149,
+        "0": 506
+      },
+      "pothole_score_quantiles": [
+        0.0002153220702894032,
+        0.012845405843108892,
+        0.3078127011656759,
+        0.7647455334663391
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 31,
+        "pothole_localized_class0": 18,
+        "eligible": 109,
+        "fp": 1501,
+        "confused": 35,
+        "tp": 18
+      },
+      "class_counts": {
+        "1": 6155,
+        "2": 388,
+        "0": 1519
+      },
+      "pothole_score_quantiles": [
+        0.0003632603620644659,
+        0.22238549590110757,
+        0.7006248939037321,
+        0.8855959177017212
+      ],
+      "median_best_iou": 0.3074654608641184
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 13,
+        "pothole_localized_class0": 5,
+        "eligible": 12,
+        "fp": 626,
+        "confused": 1,
+        "tp": 5
+      },
+      "class_counts": {
+        "2": 278,
+        "1": 2405,
+        "0": 631
+      },
+      "pothole_score_quantiles": [
+        0.0002466223086230457,
+        0.01751040853559971,
+        0.14918969348073263,
+        0.6525309085845947
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 46,
+        "pothole_localized_class0": 42,
+        "eligible": 109,
+        "fp": 2177,
+        "confused": 65,
+        "tp": 42
+      },
+      "class_counts": {
+        "1": 6565,
+        "2": 401,
+        "0": 2219
+      },
+      "pothole_score_quantiles": [
+        0.0004767327045556158,
+        0.349432998895645,
+        0.771367214918137,
+        0.9030767679214478
+      ],
+      "median_best_iou": 0.47608326235087406
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 20,
+        "pothole_localized_class0": 13,
+        "eligible": 12,
+        "fp": 625,
+        "confused": 4,
+        "tp": 13
+      },
+      "class_counts": {
+        "1": 2627,
+        "2": 420,
+        "0": 638
+      },
+      "pothole_score_quantiles": [
+        0.0002885119756683707,
+        0.04051213581115,
+        0.32914990752935397,
+        0.61418616771698
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 38,
+        "pothole_localized_class0": 35,
+        "eligible": 109,
+        "fp": 2615,
+        "confused": 73,
+        "tp": 35
+      },
+      "class_counts": {
+        "2": 452,
+        "0": 2650,
+        "1": 6915
+      },
+      "pothole_score_quantiles": [
+        0.0005015619390178472,
+        0.3670072048902511,
+        0.7792867112159724,
+        0.9308880567550659
+      ],
+      "median_best_iou": 0.4453109976018952
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 4,
+        "pothole_localized_class0": 1,
+        "eligible": 12,
+        "fp": 336,
+        "confused": 1,
+        "tp": 1
+      },
+      "class_counts": {
+        "1": 1543,
+        "0": 337
+      },
+      "pothole_score_quantiles": [
+        0.00022251319023780525,
+        0.0217237044125795,
+        0.32282639682292763,
+        0.5371939539909363
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 43,
+        "pothole_localized_class0": 37,
+        "eligible": 109,
+        "fp": 1662,
+        "confused": 30,
+        "tp": 37
+      },
+      "class_counts": {
+        "0": 1699,
+        "1": 4733
+      },
+      "pothole_score_quantiles": [
+        0.00036970750079490244,
+        0.23111395835876425,
+        0.7245255982875823,
+        0.9224732518196106
+      ],
+      "median_best_iou": 0.4134926203796847
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 4,
+        "pothole_localized_class0": 2,
+        "eligible": 12,
+        "fp": 448,
+        "confused": 1,
+        "tp": 2
+      },
+      "class_counts": {
+        "1": 1529,
+        "0": 450
+      },
+      "pothole_score_quantiles": [
+        0.00029036952764727175,
+        0.020924564450979073,
+        0.1971156634390353,
+        0.745154082775116
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 52,
+        "pothole_localized_class0": 46,
+        "eligible": 109,
+        "fp": 2461,
+        "confused": 53,
+        "tp": 46
+      },
+      "class_counts": {
+        "1": 6577,
+        "0": 2507
+      },
+      "pothole_score_quantiles": [
+        0.0004842660273425281,
+        0.34060654342174207,
+        0.7825541090965271,
+        0.9248181581497192
+      ],
+      "median_best_iou": 0.5113405962686784
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 7,
+        "pothole_localized_class0": 5,
+        "eligible": 12,
+        "fp": 566,
+        "confused": 1,
+        "tp": 5
+      },
+      "class_counts": {
+        "0": 571,
+        "1": 1616
+      },
+      "pothole_score_quantiles": [
+        0.00028016764554195106,
+        0.017679667100310326,
+        0.09488237872719713,
+        0.7123092412948608
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 54,
+        "pothole_localized_class0": 40,
+        "eligible": 109,
+        "fp": 3464,
+        "confused": 65,
+        "tp": 40
+      },
+      "class_counts": {
+        "1": 8009,
+        "0": 3504
+      },
+      "pothole_score_quantiles": [
+        0.00047542400716338307,
+        0.22451050281524645,
+        0.7399115818738929,
+        0.9171650409698486
+      ],
+      "median_best_iou": 0.46768469689891606
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 10,
+        "pothole_localized_class0": 5,
+        "eligible": 12,
+        "fp": 411,
+        "confused": 2,
+        "tp": 5
+      },
+      "class_counts": {
+        "1": 1901,
+        "0": 416,
+        "2": 190
+      },
+      "pothole_score_quantiles": [
+        0.00022910843836143613,
+        0.011325686238706112,
+        0.22712814584374813,
+        0.48948386311531067
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 24,
+        "pothole_localized_class0": 14,
+        "eligible": 109,
+        "fp": 661,
+        "confused": 22,
+        "tp": 14
+      },
+      "class_counts": {
+        "0": 675,
+        "1": 4709,
+        "2": 270
+      },
+      "pothole_score_quantiles": [
+        0.0003923648037016392,
+        0.14613340497016883,
+        0.6271347415447222,
+        0.9487085938453674
+      ],
+      "median_best_iou": 0.007286982076072534
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 14,
+        "pothole_localized_class0": 11,
+        "eligible": 12,
+        "fp": 521,
+        "confused": 1,
+        "tp": 11
+      },
+      "class_counts": {
+        "2": 315,
+        "0": 532,
+        "1": 2249
+      },
+      "pothole_score_quantiles": [
+        0.00023785723897162825,
+        0.01721501229330897,
+        0.36983463317155807,
+        0.6502243876457214
+      ],
+      "median_best_iou": 0.03938748736872072
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 33,
+        "pothole_localized_class0": 25,
+        "eligible": 109,
+        "fp": 1511,
+        "confused": 50,
+        "tp": 25
+      },
+      "class_counts": {
+        "0": 1536,
+        "1": 5578,
+        "2": 373
+      },
+      "pothole_score_quantiles": [
+        0.0004942512896377593,
+        0.27709098160266876,
+        0.7209933161735537,
+        0.9141699075698853
+      ],
+      "median_best_iou": 0.30878919164327995
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 19,
+        "pothole_localized_class0": 12,
+        "eligible": 12,
+        "fp": 633,
+        "confused": 1,
+        "tp": 12
+      },
+      "class_counts": {
+        "2": 487,
+        "0": 645,
+        "1": 2960
+      },
+      "pothole_score_quantiles": [
+        0.0003094339044764638,
+        0.1302591562271117,
+        0.5285112643241873,
+        0.8335365056991577
+      ],
+      "median_best_iou": 0.17901370006321143
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 43,
+        "pothole_localized_class0": 32,
+        "eligible": 109,
+        "fp": 2600,
+        "confused": 72,
+        "tp": 32
+      },
+      "class_counts": {
+        "0": 2632,
+        "2": 323,
+        "1": 7354
+      },
+      "pothole_score_quantiles": [
+        0.0005861898243892938,
+        0.362721982598304,
+        0.821312761306763,
+        0.9168657064437866
+      ],
+      "median_best_iou": 0.33785605463396473
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 2,
+        "pothole_localized_class0": 0,
+        "eligible": 12,
+        "fp": 166,
+        "confused": 0
+      },
+      "class_counts": {
+        "1": 1276,
+        "0": 166
+      },
+      "pothole_score_quantiles": [
+        0.0003850363864330575,
+        0.1244357768446207,
+        0.355352276563643,
+        0.7870159149169922
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 32,
+        "pothole_localized_class0": 25,
+        "eligible": 109,
+        "fp": 1473,
+        "confused": 31,
+        "tp": 25
+      },
+      "class_counts": {
+        "1": 5624,
+        "0": 1498
+      },
+      "pothole_score_quantiles": [
+        0.0004844510112889111,
+        0.32593386769294724,
+        0.721438056230545,
+        0.94394850730896
+      ],
+      "median_best_iou": 0.37770185756483377
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 7,
+        "pothole_localized_class0": 4,
+        "eligible": 12,
+        "fp": 265,
+        "confused": 0,
+        "tp": 4
+      },
+      "class_counts": {
+        "1": 1475,
+        "0": 269
+      },
+      "pothole_score_quantiles": [
+        0.0002702102647162974,
+        0.03514083772897719,
+        0.2200344920158384,
+        0.5233284831047058
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 48,
+        "pothole_localized_class0": 39,
+        "eligible": 109,
+        "fp": 1930,
+        "confused": 62,
+        "tp": 39
+      },
+      "class_counts": {
+        "1": 7103,
+        "0": 1969
+      },
+      "pothole_score_quantiles": [
+        0.0005904349964112043,
+        0.39592273235320946,
+        0.7654817938804626,
+        0.8746776580810547
+      ],
+      "median_best_iou": 0.44808571024375965
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 7,
+        "pothole_localized_class0": 2,
+        "eligible": 12,
+        "fp": 323,
+        "confused": 1,
+        "tp": 2
+      },
+      "class_counts": {
+        "1": 1526,
+        "0": 325
+      },
+      "pothole_score_quantiles": [
+        0.00040308633469976485,
+        0.02811843715608126,
+        0.29778064846992436,
+        0.5781627297401428
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 47,
+        "pothole_localized_class0": 36,
+        "eligible": 109,
+        "fp": 2370,
+        "confused": 69,
+        "tp": 36
+      },
+      "class_counts": {
+        "1": 9788,
+        "0": 2406
+      },
+      "pothole_score_quantiles": [
+        0.000684386381180957,
+        0.4436011165380478,
+        0.7733576744794843,
+        0.9370532631874084
+      ],
+      "median_best_iou": 0.4326151259423705
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 7,
+        "pothole_localized_class0": 2,
+        "eligible": 12,
+        "fp": 332,
+        "confused": 1,
+        "tp": 2
+      },
+      "class_counts": {
+        "2": 506,
+        "0": 334,
+        "1": 2269
+      },
+      "pothole_score_quantiles": [
+        0.0002535536914365366,
+        0.020829421468079062,
+        0.22914997175335905,
+        0.5071629285812378
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 44,
+        "pothole_localized_class0": 25,
+        "eligible": 109,
+        "fp": 1157,
+        "confused": 33,
+        "tp": 25
+      },
+      "class_counts": {
+        "2": 650,
+        "1": 7845,
+        "0": 1182
+      },
+      "pothole_score_quantiles": [
+        0.0002984442107845098,
+        0.21006345599889792,
+        0.6813228446245196,
+        0.8717586398124695
+      ],
+      "median_best_iou": 0.2922211872486684
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 17,
+        "pothole_localized_class0": 9,
+        "eligible": 12,
+        "fp": 343,
+        "confused": 1,
+        "tp": 9
+      },
+      "class_counts": {
+        "2": 682,
+        "0": 352,
+        "1": 2891
+      },
+      "pothole_score_quantiles": [
+        0.00029182063008192927,
+        0.05029888227581971,
+        0.246251462101937,
+        0.7194604277610779
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 56,
+        "pothole_localized_class0": 42,
+        "eligible": 109,
+        "fp": 1658,
+        "confused": 63,
+        "tp": 42
+      },
+      "class_counts": {
+        "2": 770,
+        "0": 1700,
+        "1": 9531
+      },
+      "pothole_score_quantiles": [
+        0.0004613792843883857,
+        0.3233655020594592,
+        0.7384749954938888,
+        0.9085034728050232
+      ],
+      "median_best_iou": 0.47670585432141355
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 19,
+        "pothole_localized_class0": 4,
+        "eligible": 12,
+        "confused": 1,
+        "fp": 264,
+        "tp": 4
+      },
+      "class_counts": {
+        "1": 3127,
+        "2": 681,
+        "0": 268
+      },
+      "pothole_score_quantiles": [
+        0.00033951885416172445,
+        0.06854867413640003,
+        0.41819331616163163,
+        0.5194302201271057
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 205,
+        "cap300": 0,
+        "potholes": 90,
+        "pothole_localized_any_class": 45,
+        "pothole_localized_class0": 31,
+        "eligible": 109,
+        "fp": 2155,
+        "confused": 70,
+        "tp": 31
+      },
+      "class_counts": {
+        "2": 794,
+        "1": 10314,
+        "0": 2186
+      },
+      "pothole_score_quantiles": [
+        0.0005427749420050532,
+        0.29893283545970917,
+        0.723820123076439,
+        0.8863798379898071
+      ],
+      "median_best_iou": 0.39763707640148394
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 33,
+        "pothole_localized_class0": 16,
+        "eligible": 199,
+        "fp": 3421,
+        "confused": 14,
+        "tp": 16
+      },
+      "class_counts": {
+        "1": 12165,
+        "0": 3437
+      },
+      "pothole_score_quantiles": [
+        0.00026043844991363585,
+        0.023622601479291894,
+        0.331557290554046,
+        0.8351575136184692
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 4,
+        "pothole_localized_class0": 2,
+        "eligible": 12,
+        "fp": 591,
+        "confused": 2,
+        "tp": 2
+      },
+      "class_counts": {
+        "0": 593,
+        "1": 1538
+      },
+      "pothole_score_quantiles": [
+        0.00022064117365516722,
+        0.00970320031046865,
+        0.13192980945110547,
+        0.6155727505683899
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 42,
+        "pothole_localized_class0": 17,
+        "eligible": 199,
+        "fp": 4431,
+        "tp": 17,
+        "confused": 24
+      },
+      "class_counts": {
+        "0": 4448,
+        "1": 13818
+      },
+      "pothole_score_quantiles": [
+        0.0002753285807557404,
+        0.028060130774974795,
+        0.28211167186498565,
+        0.9177687764167786
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 10,
+        "pothole_localized_class0": 5,
+        "eligible": 12,
+        "fp": 588,
+        "confused": 1,
+        "tp": 5
+      },
+      "class_counts": {
+        "1": 2368,
+        "0": 593
+      },
+      "pothole_score_quantiles": [
+        0.0002785687684081495,
+        0.032104906812309986,
+        0.24368810236454191,
+        0.5961863398551941
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 39,
+        "pothole_localized_class0": 19,
+        "eligible": 199,
+        "tp": 19,
+        "fp": 4753,
+        "confused": 41
+      },
+      "class_counts": {
+        "1": 15776,
+        "0": 4772
+      },
+      "pothole_score_quantiles": [
+        0.0003071889514103532,
+        0.038498703017830746,
+        0.37620776772499026,
+        0.8698009848594666
+      ],
+      "median_best_iou": 0.035203727389389636
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 16,
+        "pothole_localized_class0": 10,
+        "eligible": 12,
+        "fp": 614,
+        "confused": 2,
+        "tp": 10
+      },
+      "class_counts": {
+        "1": 2773,
+        "0": 624
+      },
+      "pothole_score_quantiles": [
+        0.00026858905039262027,
+        0.02801184691488745,
+        0.2903895953297611,
+        0.838279664516449
+      ],
+      "median_best_iou": 0.005625853622448137
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 21,
+        "pothole_localized_class0": 6,
+        "eligible": 199,
+        "fp": 10173,
+        "confused": 27,
+        "tp": 6
+      },
+      "class_counts": {
+        "2": 1406,
+        "0": 10179,
+        "1": 15534
+      },
+      "pothole_score_quantiles": [
+        0.00027025406598113477,
+        0.025405173748731656,
+        0.32150911152362466,
+        0.9024377465248108
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 5,
+        "pothole_localized_class0": 2,
+        "eligible": 12,
+        "fp": 1066,
+        "confused": 2,
+        "tp": 2
+      },
+      "class_counts": {
+        "2": 335,
+        "0": 1068,
+        "1": 2443
+      },
+      "pothole_score_quantiles": [
+        0.0002155088950530626,
+        0.007018258841708302,
+        0.19454593151807636,
+        0.7425999641418457
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 37,
+        "pothole_localized_class0": 15,
+        "eligible": 199,
+        "tp": 15,
+        "fp": 11433,
+        "confused": 42
+      },
+      "class_counts": {
+        "2": 2058,
+        "0": 11448,
+        "1": 19156
+      },
+      "pothole_score_quantiles": [
+        0.00029897848435211927,
+        0.03526024110615253,
+        0.3847901049256328,
+        0.894026517868042
+      ],
+      "median_best_iou": 0.060263062311701567
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 13,
+        "pothole_localized_class0": 10,
+        "eligible": 12,
+        "fp": 1009,
+        "confused": 2,
+        "tp": 10
+      },
+      "class_counts": {
+        "2": 434,
+        "1": 2937,
+        "0": 1019
+      },
+      "pothole_score_quantiles": [
+        0.00023626752954442054,
+        0.019139483384787985,
+        0.2817902183532706,
+        0.9266617894172668
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 38,
+        "pothole_localized_class0": 15,
+        "eligible": 199,
+        "fp": 11508,
+        "tp": 15,
+        "confused": 52
+      },
+      "class_counts": {
+        "2": 2816,
+        "0": 11523,
+        "1": 24258
+      },
+      "pothole_score_quantiles": [
+        0.0003166189999319613,
+        0.05309524647891512,
+        0.4205231243371981,
+        0.9396319389343262
+      ],
+      "median_best_iou": 0.1303613448844446
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 16,
+        "pothole_localized_class0": 10,
+        "eligible": 12,
+        "fp": 792,
+        "confused": 1,
+        "tp": 10
+      },
+      "class_counts": {
+        "1": 3576,
+        "2": 499,
+        "0": 802
+      },
+      "pothole_score_quantiles": [
+        0.0002677506417967379,
+        0.04586265720427026,
+        0.3982898518443111,
+        0.9492173194885254
+      ],
+      "median_best_iou": 0.0004359316440223971
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 20,
+        "pothole_localized_class0": 7,
+        "eligible": 199,
+        "fp": 6647,
+        "confused": 17,
+        "tp": 7
+      },
+      "class_counts": {
+        "0": 6654,
+        "1": 18369
+      },
+      "pothole_score_quantiles": [
+        0.000261057706666179,
+        0.007921929098665709,
+        0.10788487084210013,
+        0.7926908135414124
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 4,
+        "pothole_localized_class0": 1,
+        "eligible": 12,
+        "fp": 854,
+        "confused": 0,
+        "tp": 1
+      },
+      "class_counts": {
+        "1": 2569,
+        "0": 855
+      },
+      "pothole_score_quantiles": [
+        0.00025050510885193944,
+        0.009024295024573765,
+        0.10662657260894987,
+        0.744856595993042
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 27,
+        "pothole_localized_class0": 11,
+        "eligible": 199,
+        "fp": 8109,
+        "confused": 30,
+        "tp": 11
+      },
+      "class_counts": {
+        "0": 8120,
+        "1": 20915
+      },
+      "pothole_score_quantiles": [
+        0.0002940153644885868,
+        0.016922918334603295,
+        0.29530196219682686,
+        0.8760630488395691
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 5,
+        "pothole_localized_class0": 0,
+        "eligible": 12,
+        "fp": 931,
+        "confused": 1
+      },
+      "class_counts": {
+        "0": 931,
+        "1": 3029
+      },
+      "pothole_score_quantiles": [
+        0.00025323606678284705,
+        0.01726582832634449,
+        0.18245940059423518,
+        0.5707618594169617
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 36,
+        "pothole_localized_class0": 17,
+        "eligible": 199,
+        "fp": 9514,
+        "confused": 49,
+        "tp": 17
+      },
+      "class_counts": {
+        "0": 9531,
+        "1": 24632
+      },
+      "pothole_score_quantiles": [
+        0.0003063595504499972,
+        0.023559252731502056,
+        0.31480210125446406,
+        0.9000594019889832
+      ],
+      "median_best_iou": 0.10417390634058822
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 9,
+        "pothole_localized_class0": 4,
+        "eligible": 12,
+        "fp": 1035,
+        "confused": 1,
+        "tp": 4
+      },
+      "class_counts": {
+        "1": 3208,
+        "0": 1039
+      },
+      "pothole_score_quantiles": [
+        0.0003145720111206174,
+        0.021922900155186595,
+        0.33464997053146145,
+        0.8414949178695679
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 25,
+        "pothole_localized_class0": 3,
+        "eligible": 199,
+        "fp": 13075,
+        "confused": 12,
+        "tp": 3
+      },
+      "class_counts": {
+        "0": 13078,
+        "1": 13024,
+        "2": 804
+      },
+      "pothole_score_quantiles": [
+        0.0002464720164425671,
+        0.00625340468250215,
+        0.08090431027114389,
+        0.7917158007621765
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 14,
+        "pothole_localized_class0": 4,
+        "eligible": 12,
+        "fp": 410,
+        "confused": 1,
+        "tp": 4
+      },
+      "class_counts": {
+        "2": 449,
+        "0": 414,
+        "1": 2159
+      },
+      "pothole_score_quantiles": [
+        0.00022099119814811274,
+        0.016641161357983807,
+        0.305751712024212,
+        0.6044319272041321
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 38,
+        "pothole_localized_class0": 9,
+        "eligible": 199,
+        "fp": 9998,
+        "confused": 25,
+        "tp": 9
+      },
+      "class_counts": {
+        "0": 10007,
+        "1": 13592,
+        "2": 1267
+      },
+      "pothole_score_quantiles": [
+        0.00023780488118063658,
+        0.008691992983222003,
+        0.13391382277011873,
+        0.782900333404541
+      ],
+      "median_best_iou": 0.006390267060519942
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 17,
+        "pothole_localized_class0": 4,
+        "eligible": 12,
+        "fp": 452,
+        "confused": 2,
+        "tp": 4
+      },
+      "class_counts": {
+        "2": 610,
+        "0": 456,
+        "1": 2462
+      },
+      "pothole_score_quantiles": [
+        0.00030813504417892545,
+        0.05190450884401798,
+        0.5423041552305214,
+        0.7983314394950867
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 44,
+        "pothole_localized_class0": 17,
+        "eligible": 199,
+        "fp": 8559,
+        "confused": 46,
+        "tp": 17
+      },
+      "class_counts": {
+        "0": 8576,
+        "2": 1945,
+        "1": 14895
+      },
+      "pothole_score_quantiles": [
+        0.00025157612981274724,
+        0.01596050849184394,
+        0.2519201263785362,
+        0.8281936049461365
+      ],
+      "median_best_iou": 0.04045020222286745
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 23,
+        "pothole_localized_class0": 7,
+        "eligible": 12,
+        "fp": 542,
+        "confused": 2,
+        "tp": 7
+      },
+      "class_counts": {
+        "2": 774,
+        "0": 549,
+        "1": 3198
+      },
+      "pothole_score_quantiles": [
+        0.00042714356095530093,
+        0.11006634235382093,
+        0.4557553923130034,
+        0.863323986530304
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 27,
+        "pothole_localized_class0": 11,
+        "eligible": 199,
+        "fp": 9682,
+        "confused": 32,
+        "tp": 11
+      },
+      "class_counts": {
+        "0": 9693,
+        "1": 11046
+      },
+      "pothole_score_quantiles": [
+        0.0002527066390030086,
+        0.00886822380125522,
+        0.12525114536285398,
+        0.8041754364967346
+      ],
+      "median_best_iou": 0.042168956178083576
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 7,
+        "pothole_localized_class0": 4,
+        "eligible": 12,
+        "fp": 677,
+        "confused": 1,
+        "tp": 4
+      },
+      "class_counts": {
+        "1": 2006,
+        "0": 681
+      },
+      "pothole_score_quantiles": [
+        0.00022800326405558735,
+        0.008819853886961937,
+        0.08052219748497107,
+        0.7707521915435791
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 34,
+        "pothole_localized_class0": 16,
+        "eligible": 199,
+        "fp": 10383,
+        "confused": 51,
+        "tp": 16
+      },
+      "class_counts": {
+        "0": 10399,
+        "1": 13308
+      },
+      "pothole_score_quantiles": [
+        0.0002667278458829969,
+        0.012897596508264542,
+        0.16191404789686223,
+        0.9030168056488037
+      ],
+      "median_best_iou": 0.05959070520274121
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 10,
+        "pothole_localized_class0": 6,
+        "eligible": 12,
+        "fp": 762,
+        "confused": 3,
+        "tp": 6
+      },
+      "class_counts": {
+        "1": 2895,
+        "0": 768
+      },
+      "pothole_score_quantiles": [
+        0.00029312218248378485,
+        0.029189050942659313,
+        0.15669843703508382,
+        0.325562447309494
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 38,
+        "pothole_localized_class0": 23,
+        "eligible": 199,
+        "tp": 23,
+        "fp": 10596,
+        "confused": 52
+      },
+      "class_counts": {
+        "1": 14416,
+        "0": 10619
+      },
+      "pothole_score_quantiles": [
+        0.00028656201902776957,
+        0.01760320551693443,
+        0.2436651802062975,
+        0.8884000778198242
+      ],
+      "median_best_iou": 0.1016999098089095
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 19,
+        "pothole_localized_class0": 15,
+        "eligible": 12,
+        "fp": 852,
+        "confused": 3,
+        "tp": 15
+      },
+      "class_counts": {
+        "1": 3406,
+        "0": 867
+      },
+      "pothole_score_quantiles": [
+        0.00030630099354311824,
+        0.039136578887700606,
+        0.3617081463336946,
+        0.6969125866889954
+      ],
+      "median_best_iou": 0.27137733175541984
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 35,
+        "pothole_localized_class0": 8,
+        "eligible": 199,
+        "fp": 4516,
+        "confused": 19,
+        "tp": 8
+      },
+      "class_counts": {
+        "1": 14420,
+        "2": 1544,
+        "0": 4524
+      },
+      "pothole_score_quantiles": [
+        0.00021906580514041707,
+        0.0180904659442602,
+        0.2015240618586538,
+        0.8307362794876099
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 3,
+        "pothole_localized_class0": 1,
+        "eligible": 12,
+        "fp": 398,
+        "confused": 1,
+        "tp": 1
+      },
+      "class_counts": {
+        "1": 2335,
+        "0": 399,
+        "2": 518
+      },
+      "pothole_score_quantiles": [
+        0.00022369000362232327,
+        0.008554824721068121,
+        0.0796601308882236,
+        0.7538667321205139
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 44,
+        "pothole_localized_class0": 18,
+        "eligible": 199,
+        "fp": 4786,
+        "confused": 35,
+        "tp": 18
+      },
+      "class_counts": {
+        "0": 4804,
+        "1": 17242,
+        "2": 2014
+      },
+      "pothole_score_quantiles": [
+        0.00026662240270525217,
+        0.044985817186533876,
+        0.32332701742649145,
+        0.871444821357727
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 5,
+        "pothole_localized_class0": 1,
+        "eligible": 12,
+        "fp": 444,
+        "confused": 1,
+        "tp": 1
+      },
+      "class_counts": {
+        "2": 640,
+        "1": 2731,
+        "0": 445
+      },
+      "pothole_score_quantiles": [
+        0.0002718220930546522,
+        0.027354087680578204,
+        0.1605297660827637,
+        0.6648485064506531
+      ],
+      "median_best_iou": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "validation",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 492,
+        "cap300": 0,
+        "potholes": 133,
+        "pothole_localized_any_class": 59,
+        "pothole_localized_class0": 32,
+        "eligible": 199,
+        "tp": 32,
+        "fp": 6368,
+        "confused": 71
+      },
+      "class_counts": {
+        "1": 24795,
+        "2": 2671,
+        "0": 6400
+      },
+      "pothole_score_quantiles": [
+        0.00030537592829205096,
+        0.0629037305712697,
+        0.43346312552690597,
+        0.8687549829483032
+      ],
+      "median_best_iou": 0.01895831816228756
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "split": "test",
+      "keys_ok": true,
+      "geometry_errors": 0,
+      "metric_match": true,
+      "stats": {
+        "images": 86,
+        "cap300": 0,
+        "potholes": 52,
+        "pothole_localized_any_class": 14,
+        "pothole_localized_class0": 9,
+        "eligible": 12,
+        "fp": 622,
+        "confused": 1,
+        "tp": 9
+      },
+      "class_counts": {
+        "0": 631,
+        "1": 3013,
+        "2": 827
+      },
+      "pothole_score_quantiles": [
+        0.0002927571185864508,
+        0.04014664515852928,
+        0.30007396638393413,
+        0.8457269072532654
+      ],
+      "median_best_iou": 0.0
+    }
+  ],
+  "duplicate_hashes": 0,
+  "class_geometry": {
+    "0": {
+      "count": 917,
+      "median_wh": [
+        43.00031999999999,
+        18.999720000000025
+      ],
+      "small_area_lt_32sq": 556,
+      "median_area": 800.0100000000032
+    },
+    "1": {
+      "count": 1898,
+      "median_wh": [
+        75.00032000000004,
+        41.000039999999956
+      ],
+      "small_area_lt_32sq": 264,
+      "median_area": 2939.9954400000006
+    },
+    "2": {
+      "count": 744,
+      "median_wh": [
+        54.000000000000014,
+        19.000079999999997
+      ],
+      "small_area_lt_32sq": 371,
+      "median_area": 1026.005039999999
+    }
+  },
+  "visual_sample_keys": [
+    "vlcsnap-2025-02-18-17h01m26s641",
+    "20250219_164738",
+    "vlcsnap-2025-02-26-20h31m32s020",
+    "vlcsnap_2025-03-16-15h24m09s426"
+  ]
+}

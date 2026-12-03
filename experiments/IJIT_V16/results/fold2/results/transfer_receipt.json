@@ -1,0 +1,14 @@
+{
+  "weights_sha256": "9de513de589ac98bb92d3bca53b5af7b9acfa9b0bacb831f7999d0f7afaee8f0",
+  "contract_sha256": "20d2e446b025c855916f7dfafe67b6e50f41262753176548c0b0043193cec0b2",
+  "loaded_tensors": 456,
+  "missing": [
+    "head.cls_preds.0.bias",
+    "head.cls_preds.0.weight",
+    "head.cls_preds.1.bias",
+    "head.cls_preds.1.weight",
+    "head.cls_preds.2.bias",
+    "head.cls_preds.2.weight"
+  ],
+  "gpu": "Tesla T4"
+}

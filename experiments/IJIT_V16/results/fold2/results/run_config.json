@@ -1,0 +1,42 @@
+{
+  "fold": {
+    "id": 2,
+    "test": "2025-02-26",
+    "val": "2025-03-16",
+    "train": [
+      "2025-02-18",
+      "2025-02-19"
+    ]
+  },
+  "counts": {
+    "train": 1214,
+    "val": 86,
+    "test": 205
+  },
+  "seeds": [
+    42
+  ],
+  "scales": [
+    1.0
+  ],
+  "epochs": 80,
+  "batch": 16,
+  "model": "YOLOX-tiny architecture (depth .33 width .375), COCO pretrained except classification outputs, official source pinned",
+  "commit": "6ddff4824372906469a7fae2dc3206c7aa4bbaee",
+  "manifest_sha256": "4fbca8ec2da0448901c82c53706bdc8ca9a1a46276d0eb2aba6722e205f05522",
+  "input": [
+    384,
+    640
+  ],
+  "normalization": "BGR float32 0..255, bottom padding 114",
+  "augmentation": "deterministic horizontal flip p=.5; no mosaic/mixup",
+  "optimizer": "SGD momentum .9, weight_decay .0005, lr .001, 3 epoch warmup then cosine, validation-only checkpoint selection",
+  "NMS": 0.45,
+  "score_floor": 0.0001,
+  "max_detections": 300,
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "gpu": "Tesla T4",
+  "evaluation_scope": "V16 exploratory validation-only pilot; no test inference",
+  "data_hash_verified": true
+}

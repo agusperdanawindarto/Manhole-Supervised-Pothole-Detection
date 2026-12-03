@@ -1,0 +1,632 @@
+[
+  {
+    "fold": 3,
+    "seed": 42,
+    "classes": 2,
+    "scale": 1.0,
+    "train_sec": 881.7725354510001,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 23,
+      "fp": 10596,
+      "fn": 110,
+      "recall": 0.17293233082706766,
+      "precision": 0.002165928995197288,
+      "mcr": 0.2613065326633166,
+      "manhole_confused": 52,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 15,
+      "fp": 852,
+      "fn": 37,
+      "recall": 0.28846153846153844,
+      "precision": 0.01730103806228374,
+      "mcr": 0.25,
+      "manhole_confused": 3,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.05644235463390131,
+      "pothole_ap": 0.013370319892890963,
+      "crack_ap": 0.0018538603843033144
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 42,
+    "classes": 2,
+    "scale": 0.5,
+    "train_sec": 881.7725354510001,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 16,
+      "fp": 10383,
+      "fn": 117,
+      "recall": 0.12030075187969924,
+      "precision": 0.0015386094816809308,
+      "mcr": 0.2562814070351759,
+      "manhole_confused": 51,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 6,
+      "fp": 762,
+      "fn": 46,
+      "recall": 0.11538461538461539,
+      "precision": 0.0078125,
+      "mcr": 0.25,
+      "manhole_confused": 3,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.012630501441101949,
+      "pothole_ap": 0.0017808957572782304,
+      "crack_ap": 0.0038505728892955786
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 42,
+    "classes": 2,
+    "scale": 0.25,
+    "train_sec": 881.7725354510001,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 11,
+      "fp": 9682,
+      "fn": 122,
+      "recall": 0.08270676691729323,
+      "precision": 0.0011348395749509956,
+      "mcr": 0.16080402010050251,
+      "manhole_confused": 32,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 4,
+      "fp": 677,
+      "fn": 48,
+      "recall": 0.07692307692307693,
+      "precision": 0.005873715124816446,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.0027911695077823973,
+      "pothole_ap": 0.00046248687594162134,
+      "crack_ap": 0.001100248313173186
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 42,
+    "classes": 3,
+    "scale": 1.0,
+    "train_sec": 891.9751154229998,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 32,
+      "fp": 6368,
+      "fn": 101,
+      "recall": 0.24060150375939848,
+      "precision": 0.005,
+      "mcr": 0.35678391959798994,
+      "manhole_confused": 71,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 9,
+      "fp": 622,
+      "fn": 43,
+      "recall": 0.17307692307692307,
+      "precision": 0.014263074484944533,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.01717819958890493,
+      "pothole_ap": 0.002420535319203687,
+      "crack_ap": 0.010123816253427866
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 42,
+    "classes": 3,
+    "scale": 0.5,
+    "train_sec": 891.9751154229998,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 18,
+      "fp": 4786,
+      "fn": 115,
+      "recall": 0.13533834586466165,
+      "precision": 0.003746877601998335,
+      "mcr": 0.17587939698492464,
+      "manhole_confused": 35,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 1,
+      "fp": 444,
+      "fn": 51,
+      "recall": 0.019230769230769232,
+      "precision": 0.0022471910112359553,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.0003474031613687684,
+      "pothole_ap": 6.948063227375369e-05,
+      "crack_ap": 0.0082135526488193
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 42,
+    "classes": 3,
+    "scale": 0.25,
+    "train_sec": 891.9751154229998,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 8,
+      "fp": 4516,
+      "fn": 125,
+      "recall": 0.06015037593984962,
+      "precision": 0.0017683465959328027,
+      "mcr": 0.09547738693467336,
+      "manhole_confused": 19,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 1,
+      "fp": 398,
+      "fn": 51,
+      "recall": 0.019230769230769232,
+      "precision": 0.002506265664160401,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 5.3088418761447194e-05,
+      "pothole_ap": 5.308841876144719e-06,
+      "crack_ap": 0.0005756641422991448
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 123,
+    "classes": 2,
+    "scale": 1.0,
+    "train_sec": 868.0201089360003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 19,
+      "fp": 4753,
+      "fn": 114,
+      "recall": 0.14285714285714285,
+      "precision": 0.003981559094719195,
+      "mcr": 0.20603015075376885,
+      "manhole_confused": 41,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 10,
+      "fp": 614,
+      "fn": 42,
+      "recall": 0.19230769230769232,
+      "precision": 0.016025641025641024,
+      "mcr": 0.16666666666666666,
+      "manhole_confused": 2,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.026220796511848745,
+      "pothole_ap": 0.010317019885724431,
+      "crack_ap": 0.00093234713794637
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 123,
+    "classes": 2,
+    "scale": 0.5,
+    "train_sec": 868.0201089360003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 17,
+      "fp": 4431,
+      "fn": 116,
+      "recall": 0.12781954887218044,
+      "precision": 0.0038219424460431656,
+      "mcr": 0.12060301507537688,
+      "manhole_confused": 24,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 5,
+      "fp": 588,
+      "fn": 47,
+      "recall": 0.09615384615384616,
+      "precision": 0.008431703204047217,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.022452649700716972,
+      "pothole_ap": 0.014557368978907019,
+      "crack_ap": 0.002026245251247536
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 123,
+    "classes": 2,
+    "scale": 0.25,
+    "train_sec": 868.0201089360003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 16,
+      "fp": 3421,
+      "fn": 117,
+      "recall": 0.12030075187969924,
+      "precision": 0.004655222577829503,
+      "mcr": 0.07035175879396985,
+      "manhole_confused": 14,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 2,
+      "fp": 591,
+      "fn": 50,
+      "recall": 0.038461538461538464,
+      "precision": 0.003372681281618887,
+      "mcr": 0.16666666666666666,
+      "manhole_confused": 2,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.0023177391923168574,
+      "pothole_ap": 0.00023764987774741865,
+      "crack_ap": 0.00042031235667757164
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 123,
+    "classes": 3,
+    "scale": 1.0,
+    "train_sec": 890.9825735090003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 15,
+      "fp": 11508,
+      "fn": 118,
+      "recall": 0.11278195488721804,
+      "precision": 0.0013017443374121322,
+      "mcr": 0.2613065326633166,
+      "manhole_confused": 52,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 10,
+      "fp": 792,
+      "fn": 42,
+      "recall": 0.19230769230769232,
+      "precision": 0.012468827930174564,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.05494104963955523,
+      "pothole_ap": 0.01617379146048774,
+      "crack_ap": 0.005658112082542572
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 123,
+    "classes": 3,
+    "scale": 0.5,
+    "train_sec": 890.9825735090003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 15,
+      "fp": 11433,
+      "fn": 118,
+      "recall": 0.11278195488721804,
+      "precision": 0.001310272536687631,
+      "mcr": 0.21105527638190955,
+      "manhole_confused": 42,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 10,
+      "fp": 1009,
+      "fn": 42,
+      "recall": 0.19230769230769232,
+      "precision": 0.009813542688910697,
+      "mcr": 0.16666666666666666,
+      "manhole_confused": 2,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.030104150176680687,
+      "pothole_ap": 0.005967879407433471,
+      "crack_ap": 0.0005834175815495007
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 123,
+    "classes": 3,
+    "scale": 0.25,
+    "train_sec": 890.9825735090003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 6,
+      "fp": 10173,
+      "fn": 127,
+      "recall": 0.045112781954887216,
+      "precision": 0.0005894488653109342,
+      "mcr": 0.135678391959799,
+      "manhole_confused": 27,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 2,
+      "fp": 1066,
+      "fn": 50,
+      "recall": 0.038461538461538464,
+      "precision": 0.0018726591760299626,
+      "mcr": 0.16666666666666666,
+      "manhole_confused": 2,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.0001092523045407989,
+      "pothole_ap": 2.185046090815978e-05,
+      "crack_ap": 0.00021857480269551796
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 2025,
+    "classes": 2,
+    "scale": 1.0,
+    "train_sec": 870.9902901610003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 17,
+      "fp": 9514,
+      "fn": 116,
+      "recall": 0.12781954887218044,
+      "precision": 0.0017836533417269962,
+      "mcr": 0.24623115577889448,
+      "manhole_confused": 49,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 4,
+      "fp": 1035,
+      "fn": 48,
+      "recall": 0.07692307692307693,
+      "precision": 0.0038498556304138597,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.0006164040528566475,
+      "pothole_ap": 0.00014571516285890056,
+      "crack_ap": 0.0015373541436324437
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 2025,
+    "classes": 2,
+    "scale": 0.5,
+    "train_sec": 870.9902901610003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 11,
+      "fp": 8109,
+      "fn": 122,
+      "recall": 0.08270676691729323,
+      "precision": 0.001354679802955665,
+      "mcr": 0.1507537688442211,
+      "manhole_confused": 30,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 0,
+      "fp": 931,
+      "fn": 52,
+      "recall": 0.0,
+      "precision": 0.0,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.0,
+      "pothole_ap": 0.0,
+      "crack_ap": 0.0005616954758577874
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 2025,
+    "classes": 2,
+    "scale": 0.25,
+    "train_sec": 870.9902901610003,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 7,
+      "fp": 6647,
+      "fn": 126,
+      "recall": 0.05263157894736842,
+      "precision": 0.0010519987977156598,
+      "mcr": 0.08542713567839195,
+      "manhole_confused": 17,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 1,
+      "fp": 854,
+      "fn": 51,
+      "recall": 0.019230769230769232,
+      "precision": 0.0011695906432748538,
+      "mcr": 0.0,
+      "manhole_confused": 0,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 4.2676681461249574e-05,
+      "pothole_ap": 4.267668146124957e-06,
+      "crack_ap": 0.0004437166768492025
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 2025,
+    "classes": 3,
+    "scale": 1.0,
+    "train_sec": 890.4953119930005,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 17,
+      "fp": 8559,
+      "fn": 116,
+      "recall": 0.12781954887218044,
+      "precision": 0.001982276119402985,
+      "mcr": 0.23115577889447236,
+      "manhole_confused": 46,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 7,
+      "fp": 542,
+      "fn": 45,
+      "recall": 0.1346153846153846,
+      "precision": 0.012750455373406194,
+      "mcr": 0.16666666666666666,
+      "manhole_confused": 2,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.009396501960226417,
+      "pothole_ap": 0.0013109213656928003,
+      "crack_ap": 0.0028875133243879444
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 2025,
+    "classes": 3,
+    "scale": 0.5,
+    "train_sec": 890.4953119930005,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 9,
+      "fp": 9998,
+      "fn": 124,
+      "recall": 0.06766917293233082,
+      "precision": 0.000899370440691516,
+      "mcr": 0.12562814070351758,
+      "manhole_confused": 25,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 4,
+      "fp": 452,
+      "fn": 48,
+      "recall": 0.07692307692307693,
+      "precision": 0.008771929824561403,
+      "mcr": 0.16666666666666666,
+      "manhole_confused": 2,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.002350015558940138,
+      "pothole_ap": 0.000553318616802142,
+      "crack_ap": 0.0010939293977958143
+    }
+  },
+  {
+    "fold": 3,
+    "seed": 2025,
+    "classes": 3,
+    "scale": 0.25,
+    "train_sec": 890.4953119930005,
+    "validation": {
+      "threshold": 0.0001,
+      "tp": 3,
+      "fp": 13075,
+      "fn": 130,
+      "recall": 0.022556390977443608,
+      "precision": 0.00022939287352806239,
+      "mcr": 0.06030150753768844,
+      "manhole_confused": 12,
+      "manhole_eligible": 199,
+      "target_reached": false
+    },
+    "test": {
+      "threshold": 0.0001,
+      "tp": 4,
+      "fp": 410,
+      "fn": 48,
+      "recall": 0.07692307692307693,
+      "precision": 0.00966183574879227,
+      "mcr": 0.08333333333333333,
+      "manhole_confused": 1,
+      "manhole_eligible": 12
+    },
+    "ap": {
+      "pothole_ap50": 0.002353783527411897,
+      "pothole_ap": 0.0004740231433055985,
+      "crack_ap": 0.0006146098129256903
+    }
+  }
+]
