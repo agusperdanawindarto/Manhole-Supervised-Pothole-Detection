@@ -1,0 +1,18 @@
+{
+  "id": "agusperdana/ijit-v16-baseline-fold-2",
+  "title": "IJIT V16 Baseline Fold 2",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "lorenzoarcioni/road-damage-dataset-potholes-cracks-and-manholes",
+    "agusperdana/ijit-v15-road-audit-input",
+    "agusperdana/ijit-v16-yolox-tiny-weights"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

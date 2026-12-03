@@ -1,0 +1,17 @@
+{
+  "id": "agusperdana/ijit-v15-road-fold-1",
+  "title": "IJIT V15 Road Fold 1",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "lorenzoarcioni/road-damage-dataset-potholes-cracks-and-manholes",
+    "agusperdana/ijit-v15-road-audit-input"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

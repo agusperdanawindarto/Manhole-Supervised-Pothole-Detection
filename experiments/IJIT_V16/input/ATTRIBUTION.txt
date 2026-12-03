@@ -1,0 +1,1 @@
+YOLOX-Tiny checkpoint by Megvii BaseDetection; Apache-2.0. Official model zoo release 0.1.1rc0. Private research. See weights_receipt.json and YOLOX_LICENSE.txt.
