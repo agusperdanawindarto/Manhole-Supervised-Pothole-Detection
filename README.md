@@ -56,14 +56,13 @@ Two validation-only baseline pilots (folds 0 and 2, seed 42, 80 epochs, COCO pre
 
 ## Repository contents
 
-The repository is being populated. See the actual tree for availability; files described below are part of the locally prepared research package.
-
 - [Exact executed V15 Kaggle scripts](experiments/IJIT_V15/kernels/) and [source template](experiments/IJIT_V15/source/train_eval_template.py)
 - [Frozen manifest and source provenance](experiments/IJIT_V15/input/)
 - [72 actual evaluation records](experiments/IJIT_V15/results/RQ_summary/actual_metrics.json), [original paired effects](experiments/IJIT_V15/results/RQ_summary/paired_effects.csv), [two-RQ secondary analysis](experiments/IJIT_V15/results/Contribution_Realignment/rq_realignment.json)
 - Per-fold/version run configurations, histories, metrics and curves under experiments/IJIT_V15/results/
 - [V16 pilot scripts](experiments/IJIT_V16/pilot/) and [pilot results](experiments/IJIT_V16/results/PI_PILOT_GATE_V16.json)
 - [Diagnostic audit](experiments/IJIT_V15/Scientific_Diagnostic_Gate/), [figure source](analysis/build_final_framework_proposed.py), [qualitative sample receipt](analysis/Visual_Evidence_Receipt.json)
+- [Full per-image records for the four fixed manuscript examples](analysis/sample_prediction_records.json): 24 saved fold/scale/policy prediction arrays, with ground truth, per-panel counts and source archive hashes.
 - [SHA-256 artifact inventory](provenance/artifact_inventory.json) and [prediction availability](provenance/PREDICTIONS.md)
 
 ## Reproduce the numerical analysis (CPU only)
@@ -78,3 +77,13 @@ This regenerates the paired summary from saved metrics without training or infer
 ## Limitations and rights
 
 Absolute precision and recall remain low. Route independence and full semantic annotation correctness are unverified; no independent external dataset, efficiency benchmark or confirmatory SOTA claim. YOLOX is pinned to commit 6ddff4824372906469a7fae2dc3206c7aa4bbaee, Apache-2.0; see [attribution](experiments/IJIT_V15/input/ATTRIBUTION.txt) and [upstream license](experiments/IJIT_V15/input/YOLOX_LICENSE.txt). The pretrained and trained weights are not redistributed. No separate license for study-authored code is asserted pending author confirmation. No unpublished manuscript or source photographs are redistributed.
+
+## References used in the framework
+
+[4] Ge et al. YOLOX: Exceeding YOLO Series in 2021. https://doi.org/10.48550/arXiv.2107.08430
+
+[5] Ren et al. YOLOv5s-M: A deep learning network model for road pavement damage detection from urban street-view imagery. https://doi.org/10.1016/j.jag.2023.103335
+
+[6] Giordani et al. Real-world road damage dataset with potholes, cracks, and maintenance holes. https://doi.org/10.1038/s41598-026-46679-4
+
+[7] Zhang et al. Robust variable resolution pixel-level detection of multiple distresses on rural roads. https://doi.org/10.1016/j.aei.2025.103976
