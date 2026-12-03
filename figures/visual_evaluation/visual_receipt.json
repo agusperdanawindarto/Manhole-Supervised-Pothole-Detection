@@ -1,0 +1,42 @@
+{
+  "source_dataset": "https://doi.org/10.5281/zenodo.17834373",
+  "source_authors": "Giordani et al.",
+  "source_license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+  "source_license_evidence": "https://github.com/large-road-damage-datalake/road-damage-dataset-object-detection",
+  "modifications": "resize/compression, GT and prediction overlays, FN annotations, panel layout",
+  "selection_rule": "first lexicographic held-out pothole image with manhole if available, otherwise first pothole image; no outcome-based selection",
+  "no_new_inference": true,
+  "score_floor": 0.0001,
+  "iou_threshold": 0.5,
+  "display": "In error panels: all matched TP boxes, up to six highest-confidence FP, all missed GT potholes. Counts include every retained prediction. Dataset annotation and simulation panels are compressed versions of manuscript figures.",
+  "files": {
+    "dataset_annotations.jpg": {
+      "bytes": 413932,
+      "sha256": "fe99231a5673fba0a33a798491e2c5a2aa3936c3e4337b0d0dad5523e33ed3f0"
+    },
+    "dataset_originals.jpg": {
+      "bytes": 264920,
+      "sha256": "a273d81751d7a125ccbaf520e8c0f3034863a65f169e1799a84416cf6c4dfc00"
+    },
+    "errors_folds_0_1.jpg": {
+      "bytes": 272801,
+      "sha256": "29f5ad2f8df09b5a48066221737910315d74dbaf12432f8d9ef6adc9e5f176ef"
+    },
+    "errors_folds_2_3.jpg": {
+      "bytes": 210609,
+      "sha256": "2b16dec3b56948416176a81aa6dd5f8b59d40a8f7da2d8b7e9349714f31dd1ba"
+    },
+    "errors_multiresolution.jpg": {
+      "bytes": 272557,
+      "sha256": "6a48c3c7f664a0c6fff7a1a4825d356ccce26926d015913793358ee8859a38b2"
+    },
+    "resolution_simulation.jpg": {
+      "bytes": 264300,
+      "sha256": "14409e1cde6d090981e5086dcb720e8b59f181eb1f7278643cc94dbadc2a6b98"
+    },
+    "sample_errors.csv": {
+      "bytes": 1334,
+      "sha256": "4e6c60b77119316a8abc9a516a87d46b7bfa381ad372f3347915f79b366c8ded"
+    }
+  }
+}

@@ -36,6 +36,22 @@ Filename-date groups are proxies, not verified independent acquisition routes. N
 
 V15: 4 folds × 3 seeds (42, 123, 2025) × 2 policies = **24 training runs**, 3 scales = **72 evaluation records**. YOLOX-Tiny depth 0.33, width 0.375, matched shared random initialization, 40 epochs, batch 16, SGD lr 0.0025, momentum 0.9, weight decay 0.0005, 3 warmup epochs then cosine decay. Class-aware NMS 0.45, top 300 detections/image; greedy pothole matching at IoU ≥ 0.5; COCO AP maxDets 100.
 
+## Actual dataset images and annotations
+
+Four fixed held-out examples (one per fold) from the original road dataset. These are **real photographs**, not AI-generated or synthetic roads.
+
+![Actual original road images from the four folds](figures/visual_evaluation/dataset_originals.jpg)
+
+![Ground-truth annotations: pothole, crack and manhole](figures/visual_evaluation/dataset_annotations.jpg)
+
+**Ground-truth colors:** green = pothole, cyan = crack, orange = manhole. Class counts refer to annotated bounding boxes, not unique images.
+
+### Spatial resolution simulation
+
+![Actual resolution simulation and bottom padding](figures/visual_evaluation/resolution_simulation.jpg)
+
+The same image is evaluated at native, half (320 × 180) and quarter (160 × 90) resolution, then reconstructed to 640 × 360 and padded to 640 × 384. This is an image-degradation simulation, not a driving simulator.
+
 ## Actual results — V15
 
 | Scale | FP B | FP M | FP reduction | Precision B | Precision M | Recall B | Recall M | F1 B | F1 M | AP50 B | AP50 M |
@@ -49,6 +65,43 @@ V15: 4 folds × 3 seeds (42, 123, 2025) × 2 policies = **24 training runs**, 3 
 ![Precision and recall](figures/Fig6_Precision_Recall.svg)
 
 FP counts sum repeated seed evaluations, not unique road events. Other metrics are equal-weight fold–seed macro averages. FP decreased in 32/36 matched comparisons; mean precision and F1 increased at all three scales. Mean recall decreased at every scale. MCR changed in mixed directions. Fold-level exploratory intervals include zero. Statistical significance, superiority at equal recall and external SOTA superiority are not established.
+
+## Qualitative evaluation and comparative error analysis
+
+The following panels use **actual saved test predictions** at seed 42. Each row compares the ground truth, baseline B and manhole-supervised policy M on the same held-out image. Samples were selected lexicographically within each fold using the same fixed rule as the paper, without selecting on model performance.
+
+**Prediction legend:** green solid = true positive (TP); red dashed = false positive (FP); yellow dotted = false negative (FN, missed ground-truth pothole). All matched TP and missed pothole boxes are shown; only the six highest-confidence FP boxes are displayed for readability. Panel counts include **all** retained pothole predictions, not just the displayed boxes. Greedy one-to-one IoU ≥ 0.5 matching and score floor 0.0001.
+
+### Native resolution: folds 0 and 1
+
+![Baseline versus proposed prediction errors in folds 0 and 1](figures/visual_evaluation/errors_folds_0_1.jpg)
+
+### Native resolution: folds 2 and 3
+
+![Baseline versus proposed prediction errors in folds 2 and 3](figures/visual_evaluation/errors_folds_2_3.jpg)
+
+| Fold | B: TP / FP / FN | M: TP / FP / FN | Interpretation |
+|---|---:|---:|---|
+| 0 | 0 / 25 / 1 | 0 / 33 / 1 | More FP under M; both miss the pothole |
+| 1 | 0 / 0 / 3 | 0 / 0 / 3 | Both miss all three potholes |
+| 2 | 1 / 11 / 0 | 1 / 11 / 0 | Equal counts |
+| 3 | 0 / 10 / 1 | 0 / 12 / 1 | More FP under M; both miss the pothole |
+
+### Same-image comparison under three resolution conditions
+
+![Actual comparative TP, FP and FN at 100, 50 and 25 percent resolution](figures/visual_evaluation/errors_multiresolution.jpg)
+
+| Fold 0 scale | Baseline TP / FP / FN | Proposed TP / FP / FN | Interpretation |
+|---|---:|---:|---|
+| 100% | 0 / 25 / 1 | 0 / 33 / 1 | Both miss the pothole; M has more FP |
+| 50% | 0 / 27 / 1 | 1 / 24 / 0 | M detects the pothole missed by B and has fewer FP |
+| 25% | 0 / 28 / 1 | 0 / 9 / 1 | M has fewer FP, but both miss the pothole |
+
+The examples show favorable and unfavorable outcomes. They do not demonstrate a universal per-image improvement or estimate error prevalence. Aggregate results above remain the main empirical evidence.
+
+[Per-image error counts (24 conditions)](figures/visual_evaluation/sample_errors.csv) · [Actual prediction arrays and ground truth](analysis/sample_prediction_records.json) · [Visual provenance and hashes](figures/visual_evaluation/visual_receipt.json) · [Python/Matplotlib error gallery script](analysis/build_error_gallery.py).
+
+**Image attribution:** Giordani et al., Road Damage Dataset: Potholes, Cracks and Manholes, [dataset DOI](https://doi.org/10.5281/zenodo.17834373), [official dataset repository](https://github.com/large-road-damage-datalake/road-damage-dataset-object-detection), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modified through resizing, compression, panel layout, simulated degradation, and ground-truth/prediction overlays. Only four source examples are illustrated; the full source image archive is not redistributed. The public gallery does not contain the publisher's article figures.
 
 ## V16 baseline competency diagnostic
 
@@ -76,7 +129,7 @@ This regenerates the paired summary from saved metrics without training or infer
 
 ## Limitations and rights
 
-Absolute precision and recall remain low. Route independence and full semantic annotation correctness are unverified; no independent external dataset, efficiency benchmark or confirmatory SOTA claim. YOLOX is pinned to commit 6ddff4824372906469a7fae2dc3206c7aa4bbaee, Apache-2.0; see [attribution](experiments/IJIT_V15/input/ATTRIBUTION.txt) and [upstream license](experiments/IJIT_V15/input/YOLOX_LICENSE.txt). The pretrained and trained weights are not redistributed. No separate license for study-authored code is asserted pending author confirmation. No unpublished manuscript or source photographs are redistributed.
+Absolute precision and recall remain low. Route independence and full semantic annotation correctness are unverified; no independent external dataset, efficiency benchmark or confirmatory SOTA claim. YOLOX is pinned to commit 6ddff4824372906469a7fae2dc3206c7aa4bbaee, Apache-2.0; see [attribution](experiments/IJIT_V15/input/ATTRIBUTION.txt) and [upstream license](experiments/IJIT_V15/input/YOLOX_LICENSE.txt). The pretrained and trained weights are not redistributed. No separate license for study-authored code is asserted pending author confirmation. No unpublished manuscript or full source image archive is redistributed. The four attributed CC BY 4.0 dataset examples are included in the visual gallery.
 
 ## References used in the framework
 
