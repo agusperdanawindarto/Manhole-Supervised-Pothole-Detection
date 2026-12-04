@@ -64,7 +64,57 @@ The same image is evaluated at native, half (320 × 180) and quarter (160 × 90)
 
 ![Precision and recall](figures/Fig6_Precision_Recall.svg)
 
-FP counts sum repeated seed evaluations, not unique road events. Other metrics are equal-weight fold–seed macro averages. FP decreased in 32/36 matched comparisons; mean precision and F1 increased at all three scales. Mean recall decreased at every scale. MCR changed in mixed directions. Fold-level exploratory intervals include zero. Statistical significance, superiority at equal recall and external SOTA superiority are not established.
+FP counts sum repeated seed evaluations, not unique road events. Other metrics are equal-weight fold–seed macro averages. FP decreased in 32/36 matched comparisons; mean precision and F1 increased at all three scales. Mean recall decreased at every scale. MCR changed in mixed directions. Fold-level exploratory intervals include zero. Statistical significance and overall superiority are not established. The exact matched-recall diagnostic below supports a conditional advantage at native scale and low recall.
+
+## Extended comparative analysis and validation
+
+### Pooled outcomes and fold sensitivity
+
+| Scale | B: TP / FP / FN | M: TP / FP / FN | Pooled recall B | Pooled recall M | FP reduction excluding Fold 0 | Fewer FP without TP loss |
+|---|---:|---:|---:|---:|---:|---:|
+| 100% | 408 / 93,768 / 2,343 | 438 / 44,065 / 2,313 | 14.83% | 15.92% | 28.11% | 3/12 |
+| 50% | 320 / 94,213 / 2,431 | 350 / 39,376 / 2,401 | 11.63% | 12.72% | 33.73% | 5/12 |
+| 25% | 214 / 100,610 / 2,537 | 167 / 31,919 / 2,584 | 7.78% | 6.07% | 42.00% | 5/12 |
+
+Pooled counts include repeated seed evaluations, not unique road events. Pooled TP increases at native and half scales, but macro recall decreases at all scales. Joint improvement occurs in 13/36 pairs (11/36 with strictly more TP). Fold 0 accounts for 81.67–85.63% of the aggregate FP reduction. The reduction persists after omitting it. MCR remains mixed; this is not proof of manhole-specific suppression.
+
+### Exact matched-recall diagnostic
+
+| Scale | Minimum recall 5% | Minimum recall 10% | Minimum recall 20% | Pair-mean FP wins | Mean favorable fraction |
+|---|---:|---:|---:|---:|---:|
+| 100% | 10/12 | 3/6 | 2/3 | 8/12 | 72.78% |
+| 50% | 6/8 | 2/3 | 1/3 | 7/11 | 60.60% |
+| 25% | 2/4 | 1/3 | 0/2 | 4/12 | 42.48% |
+
+Entries are FP wins / eligible pairs; every retained score and complete score tie is considered. At native scale and minimum recall 5%, aggregate FP decreases from 12,245 to 5,719 (53.30%) at identical TP within each pair. This is a post hoc test-curve diagnostic, not a deployable threshold; achieved recall differs across pairs. Higher-recall evidence is inconsistent. All 144 validation/test TP, FP and FN counts were reproduced from 72 archived predictions.
+
+### Paired effect size and statistical sensitivity
+
+| Scale | FP/image reduction | FP/image d_z | Precision d_z | F1 d_z | FP/image bootstrap sensitivity interval (95%) | Sign-flip p |
+|---|---:|---:|---:|---:|---:|---:|
+| 100% | 9.00 | 0.730 | 0.655 | 0.655 | [2.44, 21.37] | 0.125 |
+| 50% | 9.53 | 0.670 | 0.907 | 0.961 | [1.91, 23.71] | 0.125 |
+| 25% | 11.77 | 0.628 | 0.764 | 0.656 | [1.65, 30.52] | 0.125 |
+
+The four fold effects (seeds averaged within each fold) are the analysis units. All 256 ordered resamples of four observed fold effects were enumerated; the percentile intervals are descriptive sensitivity summaries, not population confidence intervals. All six FP/image and precision contrasts have two-sided sign-flip sensitivity p = 0.125, Holm-adjusted p = 0.750. The exploratory t intervals include zero. At native scale and minimum recall 5%, matched-recall FP/image effect size is d_z = 1.452 (four positive fold means). Fold independence and exchangeability are unverified; confirmatory statistical significance is not established.
+
+### Cost-sensitive diagnostic
+
+For the illustrative loss L = FP + lambda × FN, the pooled FP savings are 49,703 / 54,837 / 68,691 and FN savings are 30 / 30 / −47 at native / half / quarter scale. Pooled loss favors M at native and half scale for every nonnegative lambda; at quarter scale it reverses above approximately 1,462. With equal fold–seed weighting of per-image loss, break-even ratios are approximately 1,512 (native) and 773 (quarter); half scale favors M for every nonnegative lambda on average. These are mathematical scenarios, not measured safety or economic costs.
+
+### Independent AP validation
+
+| Scale | AP50 B | AP50 M | AP50:95 B | AP50:95 M | AP50 sign-flip p |
+|---|---:|---:|---:|---:|---:|
+| 100% | 1.76% | 2.00% | 0.44% | 0.48% | 0.875 |
+| 50% | 1.99% | 2.73% | 0.60% | 0.62% | 0.375 |
+| 25% | 1.34% | 1.04% | 0.45% | 0.29% | 0.625 |
+
+A separate CPU implementation of the COCO all-area bounding-box AP protocol (101 recall samples, per-class maxDets 100) reproduced 216 AP values across all 72 test evaluations. Maximum absolute discrepancy on the 0–1 scale: 3.47 × 10⁻¹⁸. This validates numerical reproducibility, not model superiority. AP improves descriptively at native and half scale but declines at quarter scale.
+
+**Conclusion:** conditional task-specific FP suppression and precision benefits are supported descriptively. Overall superiority, confirmatory statistical significance and operational reliability are not established. Both revised RQs remain exploratory. No new training or inference was performed.
+
+[Exact recall audit](analysis/validation/Exact_Recall_Superiority_Audit.json) · [Statistical gate JSON](analysis/validation/Statistical_Effect_Size_Gate.json) · [Effect size CSV](analysis/validation/Statistical_Effect_Size_Gate.csv) · [Independent AP validation](analysis/validation/Independent_AP_Validation_Gate.json) · [Reproduction notes](analysis/validation/README.md).
 
 ## Qualitative evaluation and comparative error analysis
 

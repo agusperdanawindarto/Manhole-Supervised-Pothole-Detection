@@ -1,0 +1,199 @@
+[
+  {
+    "scale": 1.0,
+    "fp_reduction_pct": 53.006356112959644,
+    "pooled": {
+      "2": {
+        "tp": 408,
+        "fp": 93768,
+        "fn": 2343,
+        "manhole_confused": 397,
+        "manhole_eligible": 2001,
+        "precision_pooled": 0.004332313965341488,
+        "recall_pooled": 0.14830970556161396,
+        "f1_pooled": 0.008418706861865115,
+        "mcr_pooled": 0.1984007996001999,
+        "macro_precision": 0.008989076036902502,
+        "macro_recall": 0.2198127542876682,
+        "macro_mcr": 0.2545969487781202
+      },
+      "3": {
+        "tp": 438,
+        "fp": 44065,
+        "fn": 2313,
+        "manhole_confused": 429,
+        "manhole_eligible": 2001,
+        "precision_pooled": 0.009842033121362604,
+        "recall_pooled": 0.15921483097055616,
+        "f1_pooled": 0.018538113175604182,
+        "mcr_pooled": 0.2143928035982009,
+        "macro_precision": 0.011833300786861957,
+        "macro_recall": 0.190055421523695,
+        "macro_mcr": 0.24937020040435487
+      }
+    },
+    "fold0_share_pct": 81.67313844234755,
+    "exclude_fold0_fp_reduction_pct": 28.106390200253017,
+    "dominance_pairs": 3,
+    "strict_both_pairs": 2,
+    "matched_grid": [
+      {
+        "target_min": 0.05,
+        "exact_common_tp_pairs": 11,
+        "feasible_but_grid_no_common_tp": [
+          [
+            0,
+            42
+          ]
+        ],
+        "fp_wins": 9,
+        "ties": 0,
+        "mcr_wins": 6
+      },
+      {
+        "target_min": 0.1,
+        "exact_common_tp_pairs": 6,
+        "feasible_but_grid_no_common_tp": [],
+        "fp_wins": 3,
+        "ties": 0,
+        "mcr_wins": 3
+      },
+      {
+        "target_min": 0.2,
+        "exact_common_tp_pairs": 3,
+        "feasible_but_grid_no_common_tp": [],
+        "fp_wins": 2,
+        "ties": 0,
+        "mcr_wins": 1
+      }
+    ]
+  },
+  {
+    "scale": 0.5,
+    "fp_reduction_pct": 58.205343211658686,
+    "pooled": {
+      "2": {
+        "tp": 320,
+        "fp": 94213,
+        "fn": 2431,
+        "manhole_confused": 301,
+        "manhole_eligible": 2001,
+        "precision_pooled": 0.003385061301344504,
+        "recall_pooled": 0.1163213376953835,
+        "f1_pooled": 0.006578676863615805,
+        "mcr_pooled": 0.1504247876061969,
+        "macro_precision": 0.007725686040650126,
+        "macro_recall": 0.17542248313891207,
+        "macro_mcr": 0.20629481785866352
+      },
+      "3": {
+        "tp": 350,
+        "fp": 39376,
+        "fn": 2401,
+        "manhole_confused": 320,
+        "manhole_eligible": 2001,
+        "precision_pooled": 0.008810350903690279,
+        "recall_pooled": 0.1272264631043257,
+        "f1_pooled": 0.016479506556489394,
+        "mcr_pooled": 0.15992003998001,
+        "macro_precision": 0.011290445035491856,
+        "macro_recall": 0.16820918169294952,
+        "macro_mcr": 0.21085317663560083
+      }
+    },
+    "fold0_share_pct": 82.96040994219231,
+    "exclude_fold0_fp_reduction_pct": 33.730416576420474,
+    "dominance_pairs": 5,
+    "strict_both_pairs": 5,
+    "matched_grid": [
+      {
+        "target_min": 0.05,
+        "exact_common_tp_pairs": 8,
+        "feasible_but_grid_no_common_tp": [],
+        "fp_wins": 5,
+        "ties": 0,
+        "mcr_wins": 5
+      },
+      {
+        "target_min": 0.1,
+        "exact_common_tp_pairs": 3,
+        "feasible_but_grid_no_common_tp": [],
+        "fp_wins": 1,
+        "ties": 0,
+        "mcr_wins": 2
+      },
+      {
+        "target_min": 0.2,
+        "exact_common_tp_pairs": 3,
+        "feasible_but_grid_no_common_tp": [],
+        "fp_wins": 1,
+        "ties": 0,
+        "mcr_wins": 0
+      }
+    ]
+  },
+  {
+    "scale": 0.25,
+    "fp_reduction_pct": 68.27452539508995,
+    "pooled": {
+      "2": {
+        "tp": 214,
+        "fp": 100610,
+        "fn": 2537,
+        "manhole_confused": 185,
+        "manhole_eligible": 2001,
+        "precision_pooled": 0.0021225105133698325,
+        "recall_pooled": 0.07778989458378771,
+        "f1_pooled": 0.004132271300989621,
+        "mcr_pooled": 0.09245377311344327,
+        "macro_precision": 0.006815405400931523,
+        "macro_recall": 0.12285145876513313,
+        "macro_mcr": 0.12323433445240461
+      },
+      "3": {
+        "tp": 167,
+        "fp": 31919,
+        "fn": 2584,
+        "manhole_confused": 140,
+        "manhole_eligible": 2001,
+        "precision_pooled": 0.005204762201583245,
+        "recall_pooled": 0.060705198109778265,
+        "f1_pooled": 0.009587507535092,
+        "mcr_pooled": 0.06996501749125437,
+        "macro_precision": 0.008559809271545262,
+        "macro_recall": 0.08680391519176565,
+        "macro_mcr": 0.11048989568251531
+      }
+    },
+    "fold0_share_pct": 85.62693802681574,
+    "exclude_fold0_fp_reduction_pct": 42.000255243119064,
+    "dominance_pairs": 5,
+    "strict_both_pairs": 4,
+    "matched_grid": [
+      {
+        "target_min": 0.05,
+        "exact_common_tp_pairs": 4,
+        "feasible_but_grid_no_common_tp": [],
+        "fp_wins": 2,
+        "ties": 0,
+        "mcr_wins": 2
+      },
+      {
+        "target_min": 0.1,
+        "exact_common_tp_pairs": 3,
+        "feasible_but_grid_no_common_tp": [],
+        "fp_wins": 0,
+        "ties": 0,
+        "mcr_wins": 0
+      },
+      {
+        "target_min": 0.2,
+        "exact_common_tp_pairs": 2,
+        "feasible_but_grid_no_common_tp": [],
+        "fp_wins": 0,
+        "ties": 0,
+        "mcr_wins": 0
+      }
+    ]
+  }
+]

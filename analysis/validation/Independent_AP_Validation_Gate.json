@@ -1,0 +1,1663 @@
+{
+  "scope": "Independent CPU reimplementation of COCO all-area bbox AP with per-class maxDets=100 and 101 recall samples, non-crowd labels; existing saved test predictions only. No training/inference. Exploratory fold comparisons, not confirmatory.",
+  "records": 72,
+  "max_absolute_error": 3.469446951953614e-18,
+  "within_tolerance_1e_10": true,
+  "summary": [
+    {
+      "scale": 1.0,
+      "metrics": {
+        "pothole_ap50": {
+          "baseline_macro_pct": 1.75560010044585,
+          "proposed_macro_pct": 1.9966242247366166,
+          "delta_pp": 0.24102412429076697,
+          "fold_deltas_pp": [
+            0.005322265028978715,
+            1.5275537587175285,
+            -0.509986059586102,
+            -0.05879346699733756
+          ],
+          "fold_wins": 2,
+          "pair_wins": 7,
+          "signflip_p_sensitivity": 0.875
+        },
+        "pothole_ap": {
+          "baseline_macro_pct": 0.43728146350756375,
+          "proposed_macro_pct": 0.479410563752743,
+          "delta_pp": 0.042129100245179234,
+          "fold_deltas_pp": [
+            -0.006470401079523567,
+            0.390235681508875,
+            -0.08432198624563225,
+            -0.13092689320300224
+          ],
+          "fold_wins": 1,
+          "pair_wins": 6,
+          "signflip_p_sensitivity": 1.0
+        },
+        "crack_ap": {
+          "baseline_macro_pct": 0.4217780120589365,
+          "proposed_macro_pct": 0.6430042050461063,
+          "delta_pp": 0.22122619298716983,
+          "fold_deltas_pp": [
+            0.051102240971467865,
+            0.02704113097058188,
+            0.3285654001907545,
+            0.4781959998158751
+          ],
+          "fold_wins": 4,
+          "pair_wins": 10,
+          "signflip_p_sensitivity": 0.125
+        }
+      }
+    },
+    {
+      "scale": 0.5,
+      "metrics": {
+        "pothole_ap50": {
+          "baseline_macro_pct": 1.9854715462051975,
+          "proposed_macro_pct": 2.7335732136343056,
+          "delta_pp": 0.7481016674291083,
+          "fold_deltas_pp": [
+            0.008680746950768996,
+            1.8461997467170568,
+            1.2135789175429184,
+            -0.07605274149431089
+          ],
+          "fold_wins": 3,
+          "pair_wins": 8,
+          "signflip_p_sensitivity": 0.375
+        },
+        "pothole_ap": {
+          "baseline_macro_pct": 0.5963750637391958,
+          "proposed_macro_pct": 0.6157821266812191,
+          "delta_pp": 0.01940706294202338,
+          "fold_deltas_pp": [
+            -0.0088070400342131,
+            0.4625462857397106,
+            -0.051191457948207786,
+            -0.3249195359891962
+          ],
+          "fold_wins": 1,
+          "pair_wins": 6,
+          "signflip_p_sensitivity": 1.0
+        },
+        "crack_ap": {
+          "baseline_macro_pct": 0.22408778847591865,
+          "proposed_macro_pct": 0.29865103980833935,
+          "delta_pp": 0.07456325133242069,
+          "fold_deltas_pp": [
+            0.016216029355023507,
+            0.023229440204508508,
+            0.1437280020446936,
+            0.11507953372545712
+          ],
+          "fold_wins": 4,
+          "pair_wins": 9,
+          "signflip_p_sensitivity": 0.125
+        }
+      }
+    },
+    {
+      "scale": 0.25,
+      "metrics": {
+        "pothole_ap50": {
+          "baseline_macro_pct": 1.3434856770483743,
+          "proposed_macro_pct": 1.0434445598906976,
+          "delta_pp": -0.30004111715767673,
+          "fold_deltas_pp": [
+            -0.020990600846358485,
+            0.8509395608120781,
+            -1.942264724234881,
+            -0.08784870436154536
+          ],
+          "fold_wins": 1,
+          "pair_wins": 5,
+          "signflip_p_sensitivity": 0.625
+        },
+        "pothole_ap": {
+          "baseline_macro_pct": 0.4478570746855167,
+          "proposed_macro_pct": 0.29358533235454726,
+          "delta_pp": -0.15427174233096952,
+          "fold_deltas_pp": [
+            -0.006926353471114163,
+            0.22543111405330654,
+            -0.828817664047895,
+            -0.006774065858175398
+          ],
+          "fold_wins": 1,
+          "pair_wins": 6,
+          "signflip_p_sensitivity": 0.625
+        },
+        "crack_ap": {
+          "baseline_macro_pct": 0.09803112342849458,
+          "proposed_macro_pct": 0.07906049121006539,
+          "delta_pp": -0.018970632218429196,
+          "fold_deltas_pp": [
+            0.0061421008337128455,
+            -0.010319350271397812,
+            -0.05319099314337825,
+            -0.01851428629265357
+          ],
+          "fold_wins": 1,
+          "pair_wins": 5,
+          "signflip_p_sensitivity": 0.25
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.0006489236329821747,
+        "pothole_ap": 0.00014742608120098285,
+        "crack_ap": 0.0004581278977114681
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0006489236329821747,
+        "pothole_ap": 0.00014742608120098288,
+        "crack_ap": 0.00045812789771146816
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 2.710505431213761e-20,
+        "crack_ap": 5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.00047694227632831386,
+        "pothole_ap": 0.00016466798692214087,
+        "crack_ap": 0.00032552534238355137
+      },
+      "recomputed": {
+        "pothole_ap50": 0.00047694227632831386,
+        "pothole_ap": 0.00016466798692214087,
+        "crack_ap": 0.00032552534238355137
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 6.779938691495786e-05,
+        "pothole_ap": 2.2164671470696668e-05,
+        "crack_ap": 0.00022708933169976876
+      },
+      "recomputed": {
+        "pothole_ap50": 6.779938691495786e-05,
+        "pothole_ap": 2.2164671470696668e-05,
+        "crack_ap": 0.00022708933169976876
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.0004797985483911943,
+        "pothole_ap": 5.9064446067249445e-05,
+        "crack_ap": 0.0017230078982220154
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0004797985483911943,
+        "pothole_ap": 5.906444606724943e-05,
+        "crack_ap": 0.0017230078982220156
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -1.3552527156068805e-20,
+        "crack_ap": 2.168404344971009e-19
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0003475628411476274,
+        "pothole_ap": 4.572490166335539e-05,
+        "crack_ap": 0.0006797444105400372
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0003475628411476274,
+        "pothole_ap": 4.572490166335539e-05,
+        "crack_ap": 0.0006797444105400372
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0003399933427300899,
+        "pothole_ap": 5.5614984366925604e-05,
+        "crack_ap": 0.0004320430103496684
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0003399933427300899,
+        "pothole_ap": 5.56149843669256e-05,
+        "crack_ap": 0.0004320430103496684
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -6.776263578034403e-21,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.000725084738906594,
+        "pothole_ap": 0.00015566397050826572,
+        "crack_ap": 0.000614173571803601
+      },
+      "recomputed": {
+        "pothole_ap50": 0.000725084738906594,
+        "pothole_ap": 0.00015566397050826574,
+        "crack_ap": 0.0006141735718036009
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 2.710505431213761e-20,
+        "crack_ap": -1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0002725029289574822,
+        "pothole_ap": 6.064614122688147e-05,
+        "crack_ap": 0.0005080263372576421
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0002725029289574822,
+        "pothole_ap": 6.0646141226881476e-05,
+        "crack_ap": 0.0005080263372576421
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 6.776263578034403e-21,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0005025522434583976,
+        "pothole_ap": 5.691344481535425e-05,
+        "crack_ap": 0.00024497276458634816
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0005025522434583976,
+        "pothole_ap": 5.691344481535424e-05,
+        "crack_ap": 0.00024497276458634816
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -1.3552527156068805e-20,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.0007221210473872423,
+        "pothole_ap": 0.00012443638679987383,
+        "crack_ap": 0.000986536175092068
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0007221210473872423,
+        "pothole_ap": 0.00012443638679987385,
+        "crack_ap": 0.0009865361750920677
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 2.710505431213761e-20,
+        "crack_ap": -2.168404344971009e-19
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.00025856775013736414,
+        "pothole_ap": 4.0673290040837845e-05,
+        "crack_ap": 0.000800092812044475
+      },
+      "recomputed": {
+        "pothole_ap50": 0.00025856775013736414,
+        "pothole_ap": 4.067329004083784e-05,
+        "crack_ap": 0.0008000928120444749
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -6.776263578034403e-21,
+        "crack_ap": -1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.00021032516500373147,
+        "pothole_ap": 2.269522306857733e-05,
+        "crack_ap": 0.0003515710897883096
+      },
+      "recomputed": {
+        "pothole_ap50": 0.00021032516500373147,
+        "pothole_ap": 2.2695223068577335e-05,
+        "crack_ap": 0.00035157108978830956
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 3.3881317890172014e-21,
+        "crack_ap": -5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.0007364959563600175,
+        "pothole_ap": 0.00020780476845901551,
+        "crack_ap": 0.0005291382988747944
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0007364959563600175,
+        "pothole_ap": 0.00020780476845901551,
+        "crack_ap": 0.0005291382988747943
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": -1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0009415156178251398,
+        "pothole_ap": 0.0002674311168478643,
+        "crack_ap": 0.000542360966242783
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0009415156178251398,
+        "pothole_ap": 0.00026743111684786433,
+        "crack_ap": 0.0005423609662427831
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 5.421010862427522e-20,
+        "crack_ap": 1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0013434443054375286,
+        "pothole_ap": 0.00035323300958124514,
+        "crack_ap": 0.0004366639927813233
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0013434443054375286,
+        "pothole_ap": 0.0003532330095812452,
+        "crack_ap": 0.00043666399278132325
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 5.421010862427522e-20,
+        "crack_ap": -5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.001068252683339711,
+        "pothole_ap": 0.00013328195491543385,
+        "crack_ap": 0.0004249629242198157
+      },
+      "recomputed": {
+        "pothole_ap50": 0.001068252683339711,
+        "pothole_ap": 0.00013328195491543385,
+        "crack_ap": 0.0004249629242198158
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0013452526403490142,
+        "pothole_ap": 0.00014213585226630044,
+        "crack_ap": 0.0003825563039501698
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0013452526403490142,
+        "pothole_ap": 0.00014213585226630041,
+        "crack_ap": 0.0003825563039501698
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -2.710505431213761e-20,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 0,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0007337594026863082,
+        "pothole_ap": 0.00014621031429836828,
+        "crack_ap": 0.00030937501394084763
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0007337594026863082,
+        "pothole_ap": 0.00014621031429836828,
+        "crack_ap": 0.0003093750139408476
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": -5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.0021118297893204475,
+        "pothole_ap": 0.00040661249159492264,
+        "crack_ap": 0.0004457303201015005
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0021118297893204475,
+        "pothole_ap": 0.00040661249159492264,
+        "crack_ap": 0.0004457303201015005
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0018254267307295142,
+        "pothole_ap": 0.00034289366661434265,
+        "crack_ap": 0.00032078175930639577
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0018254267307295142,
+        "pothole_ap": 0.0003428936666143427,
+        "crack_ap": 0.00032078175930639577
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 5.421010862427522e-20,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0019789179840912965,
+        "pothole_ap": 0.0004107203307422449,
+        "crack_ap": 0.0010943895328364664
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0019789179840912965,
+        "pothole_ap": 0.00041072033074224484,
+        "crack_ap": 0.0010943895328364664
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -5.421010862427522e-20,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.010582863412071335,
+        "pothole_ap": 0.0024335691488607493,
+        "crack_ap": 0.0009214949614781613
+      },
+      "recomputed": {
+        "pothole_ap50": 0.010582863412071335,
+        "pothole_ap": 0.0024335691488607493,
+        "crack_ap": 0.0009214949614781614
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.018377696173671243,
+        "pothole_ap": 0.004006607975012491,
+        "crack_ap": 0.0004997348645137913
+      },
+      "recomputed": {
+        "pothole_ap50": 0.018377696173671243,
+        "pothole_ap": 0.00400660797501249,
+        "crack_ap": 0.0004997348645137913
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -8.673617379884035e-19,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.012925466085862992,
+        "pothole_ap": 0.0026492993553869923,
+        "crack_ap": 0.0007000589008138163
+      },
+      "recomputed": {
+        "pothole_ap50": 0.012925466085862992,
+        "pothole_ap": 0.0026492993553869928,
+        "crack_ap": 0.0007000589008138164
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 4.336808689942018e-19,
+        "crack_ap": 1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.004177244772934797,
+        "pothole_ap": 0.0006461412116119512,
+        "crack_ap": 0.0006833677292184746
+      },
+      "recomputed": {
+        "pothole_ap50": 0.004177244772934797,
+        "pothole_ap": 0.0006461412116119513,
+        "crack_ap": 0.0006833677292184746
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 1.0842021724855044e-19,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.002070578512790123,
+        "pothole_ap": 0.00044195487064890474,
+        "crack_ap": 0.00043324443080460174
+      },
+      "recomputed": {
+        "pothole_ap50": 0.002070578512790123,
+        "pothole_ap": 0.00044195487064890474,
+        "crack_ap": 0.0004332444308046017
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": -5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0011815945992915714,
+        "pothole_ap": 0.000222122661962605,
+        "crack_ap": 0.00043881792379140864
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0011815945992915714,
+        "pothole_ap": 0.00022212266196260504,
+        "crack_ap": 0.0004388179237914087
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 2.710505431213761e-20,
+        "crack_ap": 5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.013907841257328397,
+        "pothole_ap": 0.003073850720004375,
+        "crack_ap": 0.0010618710790211315
+      },
+      "recomputed": {
+        "pothole_ap50": 0.013907841257328397,
+        "pothole_ap": 0.003073850720004375,
+        "crack_ap": 0.0010618710790211317
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 2.168404344971009e-19
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0071365286870778335,
+        "pothole_ap": 0.0022484882778194106,
+        "crack_ap": 0.0006918822281432092
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0071365286870778335,
+        "pothole_ap": 0.002248488277819411,
+        "crack_ap": 0.0006918822281432093
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 4.336808689942018e-19,
+        "crack_ap": 1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0010098596241198624,
+        "pothole_ap": 0.00037192135877538456,
+        "crack_ap": 0.0004314072215291265
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0010098596241198624,
+        "pothole_ap": 0.0003719213587753846,
+        "crack_ap": 0.00043140722152912645
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 5.421010862427522e-20,
+        "crack_ap": -5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.0021679726459170167,
+        "pothole_ap": 0.0004748668653723442,
+        "crack_ap": 0.0013258254782903547
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0021679726459170167,
+        "pothole_ap": 0.00047486686537234415,
+        "crack_ap": 0.0013258254782903547
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -5.421010862427522e-20,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0024065307579445826,
+        "pothole_ap": 0.0004904551137940134,
+        "crack_ap": 0.00044073405106537423
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0024065307579445826,
+        "pothole_ap": 0.0004904551137940134,
+        "crack_ap": 0.00044073405106537423
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0004339961178349599,
+        "pothole_ap": 6.97284863547262e-05,
+        "crack_ap": 0.0001495238226438803
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0004339961178349599,
+        "pothole_ap": 6.97284863547262e-05,
+        "crack_ap": 0.0001495238226438803
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.029792955300298383,
+        "pothole_ap": 0.007727271144980344,
+        "crack_ap": 0.001282791416228493
+      },
+      "recomputed": {
+        "pothole_ap50": 0.029792955300298383,
+        "pothole_ap": 0.0077272711449803445,
+        "crack_ap": 0.0012827914162284932
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 8.673617379884035e-19,
+        "crack_ap": 2.168404344971009e-19
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.036174303542226845,
+        "pothole_ap": 0.00889659597041668,
+        "crack_ap": 0.0007000263546546264
+      },
+      "recomputed": {
+        "pothole_ap50": 0.036174303542226845,
+        "pothole_ap": 0.00889659597041668,
+        "crack_ap": 0.0007000263546546264
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.015187369815597318,
+        "pothole_ap": 0.004444284186496394,
+        "crack_ap": 0.0002416846487868781
+      },
+      "recomputed": {
+        "pothole_ap50": 0.015187369815597318,
+        "pothole_ap": 0.0044442841864963945,
+        "crack_ap": 0.00024168464878687813
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 8.673617379884035e-19,
+        "crack_ap": 2.710505431213761e-20
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.05120668127967593,
+        "pothole_ap": 0.011734452099490844,
+        "crack_ap": 0.011943246273564046
+      },
+      "recomputed": {
+        "pothole_ap50": 0.05120668127967593,
+        "pothole_ap": 0.011734452099490844,
+        "crack_ap": 0.011943246273564046
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.07913965348069292,
+        "pothole_ap": 0.016528642496876113,
+        "crack_ap": 0.007094312379816848
+      },
+      "recomputed": {
+        "pothole_ap50": 0.07913965348069292,
+        "pothole_ap": 0.016528642496876116,
+        "crack_ap": 0.007094312379816847
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 3.469446951953614e-18,
+        "crack_ap": -8.673617379884035e-19
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.05546394077802786,
+        "pothole_ap": 0.02176459454614114,
+        "crack_ap": 0.0022459495523012405
+      },
+      "recomputed": {
+        "pothole_ap50": 0.05546394077802786,
+        "pothole_ap": 0.02176459454614114,
+        "crack_ap": 0.0022459495523012405
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.030823277369074545,
+        "pothole_ap": 0.007360014980370316,
+        "crack_ap": 0.018817491917175303
+      },
+      "recomputed": {
+        "pothole_ap50": 0.030823277369074545,
+        "pothole_ap": 0.007360014980370315,
+        "crack_ap": 0.018817491917175307
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -8.673617379884035e-19,
+        "crack_ap": 3.469446951953614e-18
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.12300896442753324,
+        "pothole_ap": 0.025970107542731154,
+        "crack_ap": 0.005483713250012248
+      },
+      "recomputed": {
+        "pothole_ap50": 0.12300896442753324,
+        "pothole_ap": 0.02597010754273115,
+        "crack_ap": 0.005483713250012248
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -3.469446951953614e-18,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.04377322083111656,
+        "pothole_ap": 0.014416531221704628,
+        "crack_ap": 0.0009373214538761326
+      },
+      "recomputed": {
+        "pothole_ap50": 0.04377322083111656,
+        "pothole_ap": 0.014416531221704628,
+        "crack_ap": 0.0009373214538761325
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": -1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.026381103609367337,
+        "pothole_ap": 0.005968578639170325,
+        "crack_ap": 0.02102839966017309
+      },
+      "recomputed": {
+        "pothole_ap50": 0.026381103609367337,
+        "pothole_ap": 0.005968578639170326,
+        "crack_ap": 0.021028399660173086
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 8.673617379884035e-19,
+        "crack_ap": -3.469446951953614e-18
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.02760035354571082,
+        "pothole_ap": 0.0073984812121684895,
+        "crack_ap": 0.006843124894873451
+      },
+      "recomputed": {
+        "pothole_ap50": 0.02760035354571082,
+        "pothole_ap": 0.007398481212168489,
+        "crack_ap": 0.00684312489487345
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -8.673617379884035e-19,
+        "crack_ap": -8.673617379884035e-19
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.031969210523009196,
+        "pothole_ap": 0.008720923283577799,
+        "crack_ap": 0.0013196019915576996
+      },
+      "recomputed": {
+        "pothole_ap50": 0.031969210523009196,
+        "pothole_ap": 0.008720923283577799,
+        "crack_ap": 0.0013196019915576993
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": -2.168404344971009e-19
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.03649564203917486,
+        "pothole_ap": 0.008894747037936229,
+        "crack_ap": 0.02335251397780463
+      },
+      "recomputed": {
+        "pothole_ap50": 0.03649564203917486,
+        "pothole_ap": 0.008894747037936229,
+        "crack_ap": 0.02335251397780463
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.07447507367922783,
+        "pothole_ap": 0.01833896696806126,
+        "crack_ap": 0.011717887919555301
+      },
+      "recomputed": {
+        "pothole_ap50": 0.07447507367922783,
+        "pothole_ap": 0.018338966968061265,
+        "crack_ap": 0.011717887919555303
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 3.469446951953614e-18,
+        "crack_ap": 1.734723475976807e-18
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.032032848439142794,
+        "pothole_ap": 0.009728558771522686,
+        "crack_ap": 0.0019343812392926402
+      },
+      "recomputed": {
+        "pothole_ap50": 0.032032848439142794,
+        "pothole_ap": 0.009728558771522684,
+        "crack_ap": 0.0019343812392926404
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -1.734723475976807e-18,
+        "crack_ap": 2.168404344971009e-19
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.03923712042943096,
+        "pothole_ap": 0.008899174552024703,
+        "crack_ap": 0.009261790551452926
+      },
+      "recomputed": {
+        "pothole_ap50": 0.03923712042943096,
+        "pothole_ap": 0.008899174552024703,
+        "crack_ap": 0.009261790551452927
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 1.734723475976807e-18
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.08843993055182589,
+        "pothole_ap": 0.02953157030741949,
+        "crack_ap": 0.00394391083895869
+      },
+      "recomputed": {
+        "pothole_ap50": 0.08843993055182589,
+        "pothole_ap": 0.02953157030741949,
+        "crack_ap": 0.003943910838958689
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": -8.673617379884035e-19
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.06312523992617863,
+        "pothole_ap": 0.021418044105781027,
+        "crack_ap": 0.0036424485525212557
+      },
+      "recomputed": {
+        "pothole_ap50": 0.06312523992617863,
+        "pothole_ap": 0.02141804410578103,
+        "crack_ap": 0.0036424485525212553
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 3.469446951953614e-18,
+        "crack_ap": -4.336808689942018e-19
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.03420640412264177,
+        "pothole_ap": 0.007817783685010363,
+        "crack_ap": 0.009920392595932755
+      },
+      "recomputed": {
+        "pothole_ap50": 0.03420640412264177,
+        "pothole_ap": 0.007817783685010363,
+        "crack_ap": 0.009920392595932756
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 1.734723475976807e-18
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.034103266997756114,
+        "pothole_ap": 0.007613875767225444,
+        "crack_ap": 0.004991587005422246
+      },
+      "recomputed": {
+        "pothole_ap50": 0.034103266997756114,
+        "pothole_ap": 0.007613875767225443,
+        "crack_ap": 0.004991587005422244
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -8.673617379884035e-19,
+        "crack_ap": -1.734723475976807e-18
+      }
+    },
+    {
+      "fold": 2,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.016484380229909907,
+        "pothole_ap": 0.002893942020835809,
+        "crack_ap": 0.0027405676089100744
+      },
+      "recomputed": {
+        "pothole_ap50": 0.016484380229909907,
+        "pothole_ap": 0.0028939420208358084,
+        "crack_ap": 0.0027405676089100744
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -4.336808689942018e-19,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.05644235463390131,
+        "pothole_ap": 0.013370319892890963,
+        "crack_ap": 0.0018538603843033144
+      },
+      "recomputed": {
+        "pothole_ap50": 0.05644235463390131,
+        "pothole_ap": 0.013370319892890963,
+        "crack_ap": 0.0018538603843033141
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": -2.168404344971009e-19
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.012630501441101949,
+        "pothole_ap": 0.0017808957572782304,
+        "crack_ap": 0.0038505728892955786
+      },
+      "recomputed": {
+        "pothole_ap50": 0.012630501441101949,
+        "pothole_ap": 0.0017808957572782306,
+        "crack_ap": 0.003850572889295579
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 2.168404344971009e-19,
+        "crack_ap": 4.336808689942018e-19
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0027911695077823973,
+        "pothole_ap": 0.00046248687594162134,
+        "crack_ap": 0.001100248313173186
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0027911695077823973,
+        "pothole_ap": 0.00046248687594162134,
+        "crack_ap": 0.001100248313173186
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.01717819958890493,
+        "pothole_ap": 0.002420535319203687,
+        "crack_ap": 0.010123816253427866
+      },
+      "recomputed": {
+        "pothole_ap50": 0.01717819958890493,
+        "pothole_ap": 0.0024205353192036866,
+        "crack_ap": 0.010123816253427865
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -4.336808689942018e-19,
+        "crack_ap": -1.734723475976807e-18
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0003474031613687684,
+        "pothole_ap": 6.948063227375369e-05,
+        "crack_ap": 0.0082135526488193
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0003474031613687684,
+        "pothole_ap": 6.948063227375369e-05,
+        "crack_ap": 0.008213552648819301
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 1.734723475976807e-18
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 5.3088418761447194e-05,
+        "pothole_ap": 5.308841876144719e-06,
+        "crack_ap": 0.0005756641422991448
+      },
+      "recomputed": {
+        "pothole_ap50": 5.3088418761447194e-05,
+        "pothole_ap": 5.3088418761447196e-06,
+        "crack_ap": 0.0005756641422991447
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 8.470329472543003e-22,
+        "crack_ap": -1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.026220796511848745,
+        "pothole_ap": 0.010317019885724431,
+        "crack_ap": 0.00093234713794637
+      },
+      "recomputed": {
+        "pothole_ap50": 0.026220796511848745,
+        "pothole_ap": 0.010317019885724433,
+        "crack_ap": 0.00093234713794637
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 1.734723475976807e-18,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.022452649700716972,
+        "pothole_ap": 0.014557368978907019,
+        "crack_ap": 0.002026245251247536
+      },
+      "recomputed": {
+        "pothole_ap50": 0.022452649700716972,
+        "pothole_ap": 0.01455736897890702,
+        "crack_ap": 0.002026245251247536
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 1.734723475976807e-18,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0023177391923168574,
+        "pothole_ap": 0.00023764987774741865,
+        "crack_ap": 0.00042031235667757164
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0023177391923168574,
+        "pothole_ap": 0.00023764987774741863,
+        "crack_ap": 0.00042031235667757164
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -2.710505431213761e-20,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.05494104963955523,
+        "pothole_ap": 0.01617379146048774,
+        "crack_ap": 0.005658112082542572
+      },
+      "recomputed": {
+        "pothole_ap50": 0.05494104963955523,
+        "pothole_ap": 0.01617379146048774,
+        "crack_ap": 0.005658112082542571
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": -8.673617379884035e-19
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.030104150176680687,
+        "pothole_ap": 0.005967879407433471,
+        "crack_ap": 0.0005834175815495007
+      },
+      "recomputed": {
+        "pothole_ap50": 0.030104150176680687,
+        "pothole_ap": 0.00596787940743347,
+        "crack_ap": 0.0005834175815495009
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -8.673617379884035e-19,
+        "crack_ap": 1.0842021724855044e-19
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 123,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.0001092523045407989,
+        "pothole_ap": 2.185046090815978e-05,
+        "crack_ap": 0.00021857480269551796
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0001092523045407989,
+        "pothole_ap": 2.185046090815978e-05,
+        "crack_ap": 0.00021857480269551796
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.0006164040528566475,
+        "pothole_ap": 0.00014571516285890056,
+        "crack_ap": 0.0015373541436324437
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0006164040528566475,
+        "pothole_ap": 0.00014571516285890058,
+        "crack_ap": 0.0015373541436324435
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 2.710505431213761e-20,
+        "crack_ap": -2.168404344971009e-19
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0005616954758577874
+      },
+      "recomputed": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0005616954758577874
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 2,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 4.2676681461249574e-05,
+        "pothole_ap": 4.267668146124957e-06,
+        "crack_ap": 0.0004437166768492025
+      },
+      "recomputed": {
+        "pothole_ap50": 4.2676681461249574e-05,
+        "pothole_ap": 4.267668146124958e-06,
+        "crack_ap": 0.00044371667684920253
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 8.470329472543003e-22,
+        "crack_ap": 5.421010862427522e-20
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 1.0,
+      "original": {
+        "pothole_ap50": 0.009396501960226417,
+        "pothole_ap": 0.0013109213656928003,
+        "crack_ap": 0.0028875133243879444
+      },
+      "recomputed": {
+        "pothole_ap50": 0.009396501960226417,
+        "pothole_ap": 0.0013109213656928003,
+        "crack_ap": 0.0028875133243879444
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": 0.0,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.5,
+      "original": {
+        "pothole_ap50": 0.002350015558940138,
+        "pothole_ap": 0.000553318616802142,
+        "crack_ap": 0.0010939293977958143
+      },
+      "recomputed": {
+        "pothole_ap50": 0.002350015558940138,
+        "pothole_ap": 0.0005533186168021419,
+        "crack_ap": 0.0010939293977958143
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -1.0842021724855044e-19,
+        "crack_ap": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "seed": 2025,
+      "classes": 3,
+      "scale": 0.25,
+      "original": {
+        "pothole_ap50": 0.002353783527411897,
+        "pothole_ap": 0.0004740231433055985,
+        "crack_ap": 0.0006146098129256903
+      },
+      "recomputed": {
+        "pothole_ap50": 0.002353783527411897,
+        "pothole_ap": 0.00047402314330559847,
+        "crack_ap": 0.0006146098129256904
+      },
+      "difference": {
+        "pothole_ap50": 0.0,
+        "pothole_ap": -5.421010862427522e-20,
+        "crack_ap": 1.0842021724855044e-19
+      }
+    }
+  ]
+}
