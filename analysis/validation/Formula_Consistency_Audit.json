@@ -1,0 +1,32 @@
+{
+  "scope": "Code-to-equation and rendered Word/PDF consistency review; 30 numbered native Office Math equations; 23 inline math objects; no data/model changes; independent specialist review not performed.",
+  "equations": {
+    "1-2": "YOLO normalized corners",
+    "3-5": "class policies and tensor count",
+    "6-8": "IoU, assignment targets, foreground normalization",
+    "9-13": "BCE and YOLOX objective; weighted IoU log distinction",
+    "14": "class argmax and confidence",
+    "15-17": "degradation, padding, validation threshold",
+    "18-24": "detection metrics, MCR, AP and macro/pooled",
+    "25-28": "matched TP, paired effect size and sign-flip",
+    "29-30": "illustrative cost and break-even"
+  },
+  "training_loss_records_checked": 960,
+  "max_training_total_minus_logged_components": 3.5762786509963007e-07,
+  "figure3_formats": [
+    "svg",
+    "pdf",
+    "eps",
+    "png"
+  ],
+  "original_other_figures_unchanged": 18,
+  "all_table_data_unchanged": true,
+  "table_A7_header_corrected": true,
+  "appendix_visual_diff_pages": [
+    7
+  ],
+  "docx_sha256": "4c229a8dfa4a9bde8c8dbd690c5467e940496c515fb835756e943b6b5305da87",
+  "pdf_sha256": "638218e53e31216218959dff0ebcf9826533b98fe4cbe39cbf1329aa109de960",
+  "training_or_inference": false,
+  "github_update": "not performed in this turn"
+}

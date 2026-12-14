@@ -91,12 +91,12 @@ def proposed():
   b(pre+'back',x,17,46,12,('Baseline B' if pre=='B' else 'Proposed M')+' — CSPDarknet [4]','Depth 0.33; width 0.375\nExtract stride 8 / 16 / 32 features\nC3: 96, C4: 192, C5: 384 channels',kind,10)
   b(pre+'neck',x,32,46,13,'YOLOPAFPN feature integration','Top-down upsample + lateral concat\nBottom-up stride-2 conv + concat\n96×48×80; 192×24×40; 384×12×20',kind,9.7)
   b(pre+'head',x,48,46,12,'Decoupled head at each scale','1×1 stem → classification / regression convs\nBox (4), objectness (1), class logits ('+str(n)+')\n5,040 spatial positions across three scales',kind,9.5)
-  b(pre+'out',x,63,46,9,'Prediction tensors',r'$5040\times(4+1+'+str(n)+r')$'+'\nBox coordinates, objectness, class logits',kind,10)
+  b(pre+'out',x,63,46,9,'Prediction tensors',r'$5040\times(4+1+'+str(n)+r')$'+'\nBox coordinates; raw objectness/class logits',kind,10)
   # Annotation stream is a separate supervised target, never a head output.
-  body=(r'$C_B=\{\mathrm{pothole},\mathrm{crack}\}$'+'\n'+r'$Y_i^B=\{(b,c)\in Y_i:c\in C_B\}$'+'\nRetain images; omit manhole boxes' if pre=='B' else r'$C_M=\{\mathrm{pothole},\mathrm{crack},\mathrm{manhole}\}$'+'\n'+r'$Y_i^M=Y_i$'+'\nRetain all three annotation classes')
+  body=(r'$C_B=\{0,1\}$'+'\n'+r'$Y_i^B=\{(b,c)\in Y_i:c\in C_B\}$'+'\nRetain images; omit manhole boxes' if pre=='B' else r'$C_M=\{0,1,2\}$'+'\n'+r'$Y_i^M=Y_i$'+'\nRetain all three annotation classes')
   b(pre+'gt',x+9,76,37,12,'Source GT → training target',body,'B' if pre=='B' else 'new',9.3)
-  b(pre+'assign',x,92,46,11,'SimOTA assignment (training only)','Predictions + policy GT → matched foreground\n'+r'$t_{\rm cls}=\mathrm{onehot}(c)\,\mathrm{IoU}_{match}$'+'\nBox and objectness targets from assignment',kind,9.4)
-  b(pre+'loss',x,107,46,13,'Original YOLOX loss (training only)',r'$L=5L_{\rm IoU}+L_{\rm obj}+L_{\rm cls}$'+'\n'+r'$L_{\rm IoU}=\sum_{\rm FG}(1-\mathrm{IoU}^2)/N$'+'\nBCE logits: objectness (all), class (FG); / N',kind,9.2)
+  b(pre+'assign',x,92,46,11,'SimOTA assignment (training only)','Predictions + policy GT → matched foreground\n'+r'$t_{j,c}=q_j\,\mathbf{1}(c=c_j)$'+'\nBox and objectness targets from assignment',kind,9.4)
+  b(pre+'loss',x,107,46,13,'Original YOLOX loss (training only)',r'$L_{\rm train}=5L_{\rm IoU}+L_{\rm obj}+L_{\rm cls}$'+'\n'+r'$L_{\rm IoU}=\frac{1}{N}\sum_{j\in F}(1-q_{j,\mathrm{loss}}^2)$'+'\nBCE logits: objectness (all), class (F); / N',kind,9.2)
   for a,c in [('back','neck'),('neck','head'),('head','out')]:g.direct(pre+a,pre+c,label='Feature tensor / predictions')
   # Branch from head output to assignment through left/right inner free space.
   pp=g.port(pre+'out','bottom',.08);qq=g.port(pre+'assign','top',.08)
@@ -104,14 +104,14 @@ def proposed():
   pp=g.port(pre+'gt','bottom');qq=g.port(pre+'assign','top',.65)
   g.edge(pre+'gt',pre+'assign',[pp,(pp[0],90),(qq[0],90),qq],'TRAIN_ONLY','Policy-specific ground truth')
   g.direct(pre+'assign',pre+'loss','TRAIN_ONLY','Assigned targets and foreground predictions')
- b('inference',2,125,96,10,'Shared inference and evaluation — no loss or target input','Decode boxes; score = sigmoid(objectness) × sigmoid(class); NMS 0.45; top 300\nPothole predictions → FP, precision (RQ1); recall, F1, AP, MCR (RQ2)','eval',9.8)
+ b('inference',2,125,96,10,'Shared inference and evaluation - no loss or target input',r'$c_j^*=\arg\max_{c\in C}\sigma(u_{j,c}),\quad s_j=\sigma(z_j)\sigma(u_{j,c_j^*})$'+'\nClass-aware NMS 0.45; top 300; RQ1/RQ2 metrics','eval',9.4)
  # Fork images with explicit junction in the gap.
  g.fork('input',['Bback','Mback'],12.5,label='Identical image input; separate fits')
  # External paths bypass loss: route around outer boundary, then into inference top.
  for pre,side,xout,f in [('B','left',.55,.16),('M','right',99.45,.84)]:
   p=g.port(pre+'out',side,.55);q=g.port('inference','top',f)
   g.edge(pre+'out','inference',[p,(xout,p[1]),(xout,123),(q[0],123),q],label='Inference only; decoded prediction path')
- g.ax.text(50,138,r'$N=\max(N_{\rm FG},1)$; L1 disabled. Dashed arrows: training only. No new backbone or loss.',ha='center',va='center',fontsize=9.3,color='#425466')
+ g.ax.text(50,138,r'$N=\max(|F|,1)$; L1 disabled. Dashed arrows: training only. No new backbone or loss.',ha='center',va='center',fontsize=9.3,color='#425466')
  return g.save('Fig3_Proposed_Method')
 if __name__=='__main__':
  receipt={'framework':framework(),'proposed':proposed(),'scope':'Code-derived figures: V15 pinned YOLOX; no new model run; V16 separate diagnostic.'}

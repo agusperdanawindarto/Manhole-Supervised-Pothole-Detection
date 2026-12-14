@@ -553,7 +553,7 @@
           9
         ],
         "title": "Prediction tensors",
-        "body": "$5040\\times(4+1+2)$\nBox coordinates, objectness, class logits",
+        "body": "$5040\\times(4+1+2)$\nBox coordinates; raw objectness/class logits",
         "role": "B"
       },
       "Bgt": {
@@ -564,7 +564,7 @@
           12
         ],
         "title": "Source GT \u2192 training target",
-        "body": "$C_B=\\{\\mathrm{pothole},\\mathrm{crack}\\}$\n$Y_i^B=\\{(b,c)\\in Y_i:c\\in C_B\\}$\nRetain images; omit manhole boxes",
+        "body": "$C_B=\\{0,1\\}$\n$Y_i^B=\\{(b,c)\\in Y_i:c\\in C_B\\}$\nRetain images; omit manhole boxes",
         "role": "B"
       },
       "Bassign": {
@@ -575,7 +575,7 @@
           11
         ],
         "title": "SimOTA assignment (training only)",
-        "body": "Predictions + policy GT \u2192 matched foreground\n$t_{\\rm cls}=\\mathrm{onehot}(c)\\,\\mathrm{IoU}_{match}$\nBox and objectness targets from assignment",
+        "body": "Predictions + policy GT \u2192 matched foreground\n$t_{j,c}=q_j\\,\\mathbf{1}(c=c_j)$\nBox and objectness targets from assignment",
         "role": "B"
       },
       "Bloss": {
@@ -586,7 +586,7 @@
           13
         ],
         "title": "Original YOLOX loss (training only)",
-        "body": "$L=5L_{\\rm IoU}+L_{\\rm obj}+L_{\\rm cls}$\n$L_{\\rm IoU}=\\sum_{\\rm FG}(1-\\mathrm{IoU}^2)/N$\nBCE logits: objectness (all), class (FG); / N",
+        "body": "$L_{\\rm train}=5L_{\\rm IoU}+L_{\\rm obj}+L_{\\rm cls}$\n$L_{\\rm IoU}=\\frac{1}{N}\\sum_{j\\in F}(1-q_{j,\\mathrm{loss}}^2)$\nBCE logits: objectness (all), class (F); / N",
         "role": "B"
       },
       "Mback": {
@@ -630,7 +630,7 @@
           9
         ],
         "title": "Prediction tensors",
-        "body": "$5040\\times(4+1+3)$\nBox coordinates, objectness, class logits",
+        "body": "$5040\\times(4+1+3)$\nBox coordinates; raw objectness/class logits",
         "role": "M"
       },
       "Mgt": {
@@ -641,7 +641,7 @@
           12
         ],
         "title": "Source GT \u2192 training target",
-        "body": "$C_M=\\{\\mathrm{pothole},\\mathrm{crack},\\mathrm{manhole}\\}$\n$Y_i^M=Y_i$\nRetain all three annotation classes",
+        "body": "$C_M=\\{0,1,2\\}$\n$Y_i^M=Y_i$\nRetain all three annotation classes",
         "role": "new"
       },
       "Massign": {
@@ -652,7 +652,7 @@
           11
         ],
         "title": "SimOTA assignment (training only)",
-        "body": "Predictions + policy GT \u2192 matched foreground\n$t_{\\rm cls}=\\mathrm{onehot}(c)\\,\\mathrm{IoU}_{match}$\nBox and objectness targets from assignment",
+        "body": "Predictions + policy GT \u2192 matched foreground\n$t_{j,c}=q_j\\,\\mathbf{1}(c=c_j)$\nBox and objectness targets from assignment",
         "role": "M"
       },
       "Mloss": {
@@ -663,7 +663,7 @@
           13
         ],
         "title": "Original YOLOX loss (training only)",
-        "body": "$L=5L_{\\rm IoU}+L_{\\rm obj}+L_{\\rm cls}$\n$L_{\\rm IoU}=\\sum_{\\rm FG}(1-\\mathrm{IoU}^2)/N$\nBCE logits: objectness (all), class (FG); / N",
+        "body": "$L_{\\rm train}=5L_{\\rm IoU}+L_{\\rm obj}+L_{\\rm cls}$\n$L_{\\rm IoU}=\\frac{1}{N}\\sum_{j\\in F}(1-q_{j,\\mathrm{loss}}^2)$\nBCE logits: objectness (all), class (F); / N",
         "role": "M"
       },
       "inference": {
@@ -673,8 +673,8 @@
           96,
           10
         ],
-        "title": "Shared inference and evaluation \u2014 no loss or target input",
-        "body": "Decode boxes; score = sigmoid(objectness) \u00d7 sigmoid(class); NMS 0.45; top 300\nPothole predictions \u2192 FP, precision (RQ1); recall, F1, AP, MCR (RQ2)",
+        "title": "Shared inference and evaluation - no loss or target input",
+        "body": "$c_j^*=\\arg\\max_{c\\in C}\\sigma(u_{j,c}),\\quad s_j=\\sigma(z_j)\\sigma(u_{j,c_j^*})$\nClass-aware NMS 0.45; top 300; RQ1/RQ2 metrics",
         "role": "eval"
       }
     },

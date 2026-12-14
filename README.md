@@ -2,7 +2,7 @@
 
 **Companion research repository:** *False-Positive Suppression through Explicit Manhole Supervision in Pothole Detection: A Multi-Resolution and Multi-Seed Empirical Study.*
 
-This controlled exploratory study compares two annotation policies using YOLOX-Tiny. Manuscript target: SN Computer Science. Publication or acceptance is not claimed. This is not a validated deployment or road-safety system.
+Aligned with the revised 39-page manuscript (30 numbered equations, 17 tables, 19 figures). This controlled exploratory study compares two annotation policies using YOLOX-Tiny. Manuscript target: SN Computer Science. Publication or acceptance is not claimed. This is not a validated deployment or road-safety system.
 
 ## Main contribution and research questions
 
@@ -21,6 +21,20 @@ The revised RQs are post hoc. The prespecified validation recall target of 80% w
 
 ![Baseline and proposed policy](figures/Fig3_Proposed_Method.svg)
 
+### Formula and architecture consistency
+
+Both policies inherit the original YOLOX objective; the weighted IoU component in training logs already includes the factor 5. The class selection is the maximum sigmoid class probability, followed by multiplication with sigmoid objectness. Class-aware NMS and the shared top-300 budget follow. These operations are not newly proposed modules.
+
+$
+L_{\mathrm{train}}=5L_{\mathrm{IoU}}+L_{\mathrm{obj}}+L_{\mathrm{cls}}
+$
+
+$
+c_j^*=\underset{c\in C}{\arg\max}\,\sigma(u_{j,c}),\qquad s_j=\sigma(z_j)\sigma(u_{j,c_j^*})
+$
+
+[All 30 numbered manuscript equations](docs/EQUATIONS.md) · [Structured equation source](docs/equations.json) · [Formula consistency audit](analysis/validation/Formula_Consistency_Audit.json).
+
 ## Dataset and experiment
 
 [Road Damage Dataset: Potholes, Cracks and Manholes](https://doi.org/10.5281/zenodo.17834373), Giordani et al.; [author dataset](https://www.kaggle.com/datasets/lorenzoarcioni/road-damage-dataset-potholes-cracks-and-manholes). 2,009 initial images, 1,505 retained, 640 × 360 pixels, 917 pothole, 1,898 crack and 744 manhole boxes. The source article reports CC BY 4.0; author Kaggle metadata lists MIT. Attribution is retained. No original image archive is redistributed. The frozen derived manifest includes group membership, labels and source hashes.
@@ -34,7 +48,7 @@ The revised RQs are post hoc. The prespecified validation recall target of 80% w
 
 Filename-date groups are proxies, not verified independent acquisition routes. No within-fold image-key overlap. YOLO boxes, BGR float32 0–255, bottom pad 114 to 640 × 384, deterministic horizontal flipping (training only), no mosaic or mixup. Evaluation uses native / half / quarter resolution, AREA downsampling and LINEAR reconstruction before padding.
 
-V15: 4 folds × 3 seeds (42, 123, 2025) × 2 policies = **24 training runs**, 3 scales = **72 evaluation records**. YOLOX-Tiny depth 0.33, width 0.375, matched shared random initialization, 40 epochs, batch 16, SGD lr 0.0025, momentum 0.9, weight decay 0.0005, 3 warmup epochs then cosine decay. Class-aware NMS 0.45, top 300 detections/image; greedy pothole matching at IoU ≥ 0.5; COCO AP maxDets 100.
+V15: 4 folds × 3 seeds (42, 123, 2025) × 2 policies = **24 training runs**, 3 scales = **72 evaluation records**. YOLOX-Tiny depth 0.33, width 0.375, matched shared random initialization, 40 epochs, batch 16, SGD lr 0.0025, momentum 0.9, weight decay 0.0005, 3 warmup epochs then cosine decay; gradient-norm clipping at 10. Class-aware NMS 0.45, top 300 detections/image; greedy pothole matching at IoU ≥ 0.5; COCO AP maxDets 100.
 
 ## Actual dataset images and annotations
 
@@ -157,6 +171,10 @@ The examples show favorable and unfavorable outcomes. They do not demonstrate a 
 
 Two validation-only baseline pilots (folds 0 and 2, seed 42, 80 epochs, COCO pretrained, lr 0.001) both failed the competency criteria. Selected recall was 43.46% and 50.00%, precision 5.83% and 2.11%, AP50 13.91% and 16.28%. Target recall was 80%. Multiple training factors changed; this is not a paired policy comparison. No new test inference was performed.
 
+## Complete manuscript tables
+
+The source manuscript contains 17 tables (seven main tables and ten Appendix A tables). [View the full tables directly transcribed from the current Word draft](docs/PAPER_TABLES.md), including all 72 test and 72 validation records, 24 training runs, 16 V16 validation checkpoints, additional per-image errors and fold-level effect sizes. No additional training or inference.
+
 ## Repository contents
 
 - [Exact executed V15 Kaggle scripts](experiments/IJIT_V15/kernels/) and [source template](experiments/IJIT_V15/source/train_eval_template.py)
@@ -179,7 +197,7 @@ This regenerates the paired summary from saved metrics without training or infer
 
 ## Limitations and rights
 
-Absolute precision and recall remain low. Route independence and full semantic annotation correctness are unverified; no independent external dataset, efficiency benchmark or confirmatory SOTA claim. YOLOX is pinned to commit 6ddff4824372906469a7fae2dc3206c7aa4bbaee, Apache-2.0; see [attribution](experiments/IJIT_V15/input/ATTRIBUTION.txt) and [upstream license](experiments/IJIT_V15/input/YOLOX_LICENSE.txt). The pretrained and trained weights are not redistributed. No separate license for study-authored code is asserted pending author confirmation. No unpublished manuscript or full source image archive is redistributed. The four attributed CC BY 4.0 dataset examples are included in the visual gallery.
+Absolute precision and recall remain low. Route independence and full semantic annotation correctness are unverified; no independent external dataset, efficiency benchmark or confirmatory SOTA claim. YOLOX is pinned to commit 6ddff4824372906469a7fae2dc3206c7aa4bbaee, Apache-2.0; see [attribution](experiments/IJIT_V15/input/ATTRIBUTION.txt) and [upstream license](experiments/IJIT_V15/input/YOLOX_LICENSE.txt). The pretrained and trained weights are not redistributed. No separate license for study-authored code is asserted pending author confirmation. No unpublished manuscript or full source image archive is redistributed. The attributed CC BY 4.0 dataset examples are included in the visual gallery.
 
 ## References used in the framework
 
@@ -190,3 +208,5 @@ Absolute precision and recall remain low. Route independence and full semantic a
 [6] Giordani et al. Real-world road damage dataset with potholes, cracks, and maintenance holes. https://doi.org/10.1038/s41598-026-46679-4
 
 [7] Zhang et al. Robust variable resolution pixel-level detection of multiple distresses on rural roads. https://doi.org/10.1016/j.aei.2025.103976
+
+[9] Lee and Han. Vehicle-Mounted Vision Sensing for Large-Scale Road Surface Monitoring: A Multi-Year Field Study of Acquisition Geometry and a Heterogeneous Detection–Classification Pipeline for Pothole Mapping. https://doi.org/10.3390/s26175573
