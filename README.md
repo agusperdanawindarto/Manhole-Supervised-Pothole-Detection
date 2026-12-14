@@ -165,7 +165,28 @@ The examples show favorable and unfavorable outcomes. They do not demonstrate a 
 
 [Per-image error counts (24 conditions)](figures/visual_evaluation/sample_errors.csv) · [Actual prediction arrays and ground truth](analysis/sample_prediction_records.json) · [Visual provenance and hashes](figures/visual_evaluation/visual_receipt.json) · [Python/Matplotlib error gallery script](analysis/build_error_gallery.py).
 
-**Image attribution:** Giordani et al., Road Damage Dataset: Potholes, Cracks and Manholes, [dataset DOI](https://doi.org/10.5281/zenodo.17834373), [official dataset repository](https://github.com/large-road-damage-datalake/road-damage-dataset-object-detection), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modified through resizing, compression, panel layout, simulated degradation, and ground-truth/prediction overlays. Only four source examples are illustrated; the full source image archive is not redistributed. The public gallery does not contain the publisher's article figures.
+**Image attribution:** Giordani et al., Road Damage Dataset: Potholes, Cracks and Manholes, [dataset DOI](https://doi.org/10.5281/zenodo.17834373), [official dataset repository](https://github.com/large-road-damage-datalake/road-damage-dataset-object-detection), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modified through resizing, compression, panel layout, simulated degradation, and ground-truth/prediction overlays. The main gallery illustrates four source examples; Appendix A adds four distinct held-out images. The full source image archive is not redistributed. The public gallery does not contain the publisher's article figures.
+
+## Appendix A — complete manuscript visual evidence
+
+The following repository assets complement the 17 manuscript tables and reproduce the appendix figure set. All experimental plots and error examples are based on stored evidence, not new training or inference.
+
+| Manuscript figure | Repository artifact |
+|---|---|
+| Fig. A1 | [Fold 0 training histories and PR trajectories](figures/Appendix_A1_Fold0_Training_PR.svg) |
+| Fig. A2 | [Fold 1 training histories and PR trajectories](figures/Appendix_A2_Fold1_Training_PR.svg) |
+| Fig. A3 | [Fold 2 training histories and PR trajectories](figures/Appendix_A3_Fold2_Training_PR.svg) |
+| Fig. A4 | [Fold 3 training histories and PR trajectories](figures/Appendix_A4_Fold3_Training_PR.svg) |
+| Fig. A5 | [Four additional held-out dataset photographs with ground truth](figures/paper/Appendix_A5_Additional_Dataset_Examples.jpg) |
+| Fig. A6 | [Additional Fold 0 comparative errors](figures/paper/Appendix_A6_Fold0_Additional_Errors.jpg) |
+| Fig. A7 | [Additional Fold 1 comparative errors](figures/paper/Appendix_A7_Fold1_Additional_Errors.jpg) |
+| Fig. A8 | [Additional Fold 2 comparative errors](figures/paper/Appendix_A8_Fold2_Additional_Errors.jpg) |
+| Fig. A9 | [Additional Fold 3 comparative errors](figures/paper/Appendix_A9_Fold3_Additional_Errors.jpg) |
+| Fig. A10 | [V16 baseline-only recovery histories and validation trajectories](figures/Appendix_A10_V16_Recovery.svg) |
+
+Figures A1–A4 each show six training histories and 18 stored test precision–recall curves; these score-grid diagnostics are not interpolated COCO AP. Figures A5–A9 use four additional held-out photographs, one per fold, selected by filename order before prediction inspection: the first image containing both pothole and manhole annotations, if available, otherwise the first pothole image, excluding the four original examples. Figures A6–A9 compare B and M at seed 42 over the three resolution scales. Counts include all retained pothole predictions; at most six highest-score false positives are drawn. See [Table A8](docs/PAPER_TABLES.md) for the complete additional-example counts. Figure A10 is validation-only: both V16 baseline recovery pilots failed the competency gate, and no V16 proposed fit or held-out test result exists.
+
+**Scientific interpretation:** neither the training losses nor individual qualitative examples establish population-level superiority. The overall and statistical conclusions remain unchanged.
 
 ## V16 baseline competency diagnostic
 
@@ -197,7 +218,7 @@ This regenerates the paired summary from saved metrics without training or infer
 
 ## Limitations and rights
 
-Absolute precision and recall remain low. Route independence and full semantic annotation correctness are unverified; no independent external dataset, efficiency benchmark or confirmatory SOTA claim. YOLOX is pinned to commit 6ddff4824372906469a7fae2dc3206c7aa4bbaee, Apache-2.0; see [attribution](experiments/IJIT_V15/input/ATTRIBUTION.txt) and [upstream license](experiments/IJIT_V15/input/YOLOX_LICENSE.txt). The pretrained and trained weights are not redistributed. No separate license for study-authored code is asserted pending author confirmation. No unpublished manuscript or full source image archive is redistributed. The attributed CC BY 4.0 dataset examples are included in the visual gallery.
+Absolute precision and recall remain low. Route independence and full semantic annotation correctness are unverified; no independent external dataset, efficiency benchmark or confirmatory SOTA claim. YOLOX is pinned to commit 6ddff4824372906469a7fae2dc3206c7aa4bbaee, Apache-2.0; see [attribution](experiments/IJIT_V15/input/ATTRIBUTION.txt) and [upstream license](experiments/IJIT_V15/input/YOLOX_LICENSE.txt). The pretrained and trained weights are not redistributed. No separate license for study-authored code is asserted pending author confirmation. No unpublished manuscript or full source image archive is redistributed. The attributed CC BY 4.0 dataset examples are included in the visual gallery and Appendix A.
 
 ## References used in the framework
 
