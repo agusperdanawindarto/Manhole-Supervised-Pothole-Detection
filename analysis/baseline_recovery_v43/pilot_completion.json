@@ -1,0 +1,56 @@
+{
+  "status": "COMPLETE",
+  "fold": 2,
+  "seed": 42,
+  "classes": 2,
+  "epochs_completed": 80,
+  "validation_checks": 20,
+  "selected": {
+    "threshold": 0.0061672404408454895,
+    "tp": 17,
+    "fp": 86,
+    "fn": 35,
+    "recall": 0.3269230769230769,
+    "precision": 0.1650485436893204,
+    "mcr": 0.16666666666666666,
+    "manhole_confused": 2,
+    "manhole_eligible": 12,
+    "target_reached": false,
+    "epoch": 10,
+    "variant": "ema",
+    "ap": {
+      "pothole_ap50": 0.15473124844829383,
+      "pothole_ap": 0.04348482110398651,
+      "crack_ap": 0.031060938164095102
+    },
+    "raw_diagnostic": {
+      "gt": 52,
+      "raw_all": 45,
+      "raw_pothole_argmax": 35,
+      "floor_all": 39,
+      "floor_pothole": 31,
+      "nms_all": 36,
+      "nms_pothole": 30,
+      "cap_all": 36,
+      "cap_pothole": 30
+    },
+    "floor_metrics": {
+      "threshold": 0.0001,
+      "tp": 30,
+      "fp": 1065,
+      "fn": 22,
+      "recall": 0.5769230769230769,
+      "precision": 0.0273972602739726,
+      "mcr": 0.3333333333333333,
+      "manhole_confused": 4,
+      "manhole_eligible": 12
+    },
+    "competent": false
+  },
+  "gate": "FAIL",
+  "test_inference": false,
+  "contract_sha256": "11999bc0e61dee28684a00d752e15659ebba8570ada60eb4833eddea10fb77f0",
+  "seconds": 2574.084894682,
+  "training_fits": 1,
+  "gcpm": false
+}
