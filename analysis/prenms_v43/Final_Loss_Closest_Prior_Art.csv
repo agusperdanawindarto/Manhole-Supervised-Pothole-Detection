@@ -1,0 +1,6 @@
+method,url,overlap,access_level,implication
+Generalized Focal Loss,https://doi.org/10.1109/TPAMI.2022.3180392,Joint localization quality and classification,PubMed abstract,Quality-aware confidence alone is not novel
+VarifocalNet,https://arxiv.org/abs/2008.13367,IoU-aware classification score and asymmetric loss,Abstract,Replacing BCE with VFL is an existing approach
+TOOD,https://arxiv.org/abs/2108.07755,Task-aligned assignment and loss,Abstract,Generic task alignment is not novel
+A stable and efficient dynamic ensemble method for pothole detection,https://www.sciencedirect.com/science/article/pii/S1574119224000981,Manhole covers and shadows as false-positive triggers,Publisher excerpt,Manhole confounding is a known problem
+Compact road-object detection with self-calibrated perspective alignment and quality-aware assignment,https://link.springer.com/article/10.1007/s10791-026-10796-5,Quality-aware assignment and class weighting,Publisher excerpt,Road-domain quality and assignment modifications need differentiation

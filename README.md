@@ -231,3 +231,8 @@ Absolute precision and recall remain low. Route independence and full semantic a
 [7] Zhang et al. Robust variable resolution pixel-level detection of multiple distresses on rural roads. https://doi.org/10.1016/j.aei.2025.103976
 
 [9] Lee and Han. Vehicle-Mounted Vision Sensing for Large-Scale Road Surface Monitoring: A Multi-Year Field Study of Acquisition Geometry and a Heterogeneous Detection–Classification Pipeline for Pothole Mapping. https://doi.org/10.3390/s26175573
+
+
+## Supplementary Pre-NMS diagnostic (December 2026)
+
+A separate retrospective extension of the existing V15 study was completed on Kaggle Tesla T4: **144/144 configurations, 54,180/54,180 image evaluations reconciled**. This does not change the SN Computer Science manuscript or establish a novel loss. The supplementary [report](analysis/prenms_v43/Final_PreNMS_Mathematical_Loss_Eligibility_Gate.md), [per-configuration results](analysis/prenms_v43/Full_PreNMS_Job_Validation.csv), [candidate class competition](analysis/prenms_v43/PreNMS_Class_Competition_Audit.csv), and [aggregate verification script](analysis/prenms_v43/verify_aggregate.py) document results, negative findings and limitations. Raw pre-NMS oracle recall remains below 80% at every individual resolution; loss design eligibility remains HOLD, and no new training was performed. Per-image records, underlying predictions and checkpoints remain in the local research archive pending redistribution-rights verification. The original paper and claims above are unchanged.

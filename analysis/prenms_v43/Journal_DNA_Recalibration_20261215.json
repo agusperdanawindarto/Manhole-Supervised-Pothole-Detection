@@ -1,0 +1,47 @@
+{
+  "schema": "4.3",
+  "date": "2026-12-15",
+  "search_queries": [
+    "site:sciencedirect.com Journal of Visual Communication and Image Representation object detection road damage robustness false positive 2024 2025 2026",
+    "Journal of Visual Communication and Image Representation Elsevier aims scope guide for authors",
+    "Image and Vision Computing Elsevier aims scope",
+    "Journal of Road Engineering aims scope guide authors"
+  ],
+  "profiles": [
+    {
+      "journal": "Journal of Visual Communication and Image Representation",
+      "role": "provisional primary",
+      "scope_source": "https://shop.elsevier.com/journals/journal-of-visual-communication-and-image-representation/1047-3203",
+      "scope_observation": "Publisher shop scope emphasizes novel technologies and theoretical work in visual communication and image representation.",
+      "official_full_policy": "NOT_VERIFIED: ScienceDirect aims/scope direct access failed",
+      "inference": "A diagnostic contribution could be relevant but generalizable evidence and novelty distinction currently inadequate. No architecture mandate inferred.",
+      "decision": "HOLD"
+    },
+    {
+      "journal": "Image and Vision Computing",
+      "role": "fallback comparator",
+      "scope_source": "https://shop.elsevier.com/journals/image-and-vision-computing/0262-8856",
+      "secondary_scope": "https://www.scimagojr.com/journalsearch.php?q=25549&tip=sid",
+      "scope_observation": "Computer vision methods and applications to real-world scenes; official complete policy inaccessible.",
+      "official_full_policy": "NOT_VERIFIED",
+      "inference": "General methodological insight needed; current weak detector and one dataset limit fit.",
+      "decision": "HOLD"
+    },
+    {
+      "journal": "Journal of Road Engineering",
+      "role": "application fallback candidate",
+      "scope_source": "https://www.keaipublishing.com/en/journals/journal-of-road-engineering/",
+      "guide": "https://www.keaipublishing.com/en/journals/journal-of-road-engineering/guide-for-authors/",
+      "scope_observation": "Road engineering theory and experiment, maintenance, infrastructure applications.",
+      "official_full_policy": "PARTIAL: official scope and author guide search excerpts",
+      "inference": "Needs road-maintenance significance, operational reliability and field relevance; no automatic fit.",
+      "decision": "HOLD"
+    }
+  ],
+  "benchmark_candidates": 10,
+  "full_text_inspected": 0,
+  "closest_full_text_verified": 0,
+  "requirements": "default 12 comparable, 6 full-text, 3 closest full-text; no PI exception",
+  "decision": "HOLD_NOT_VERIFIED",
+  "limitations": "No confirmed current APC, exact Scopus article coverage, full policy or complete benchmark. Search excerpts are not full-text evidence."
+}

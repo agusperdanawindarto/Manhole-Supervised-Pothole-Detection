@@ -1,0 +1,12 @@
+{
+  "Full_PreNMS_Record_Validation.json": "cf7cb6aaa0f0c75e1c64f8463155cdc74f23865f479e910f4f640b9932f867a1",
+  "Full_PreNMS_Job_Validation.csv": "cfbe82c7c1c3d52a6f215b4b1cf9eac2a6f41dbbf62ae006b23b2bb3c085f50f",
+  "PreNMS_Class_Competition_Audit.json": "655e1804977b20da8828047a93b5840924138a932ed5c0891be7f6d055d0b8c1",
+  "PreNMS_Class_Competition_Audit.csv": "f26257d43892381161fffff6f5102f5da7eb62b6e4d09ee2efd9a4b14193bebb",
+  "Final_Loss_Closest_Prior_Art.csv": "29b94d6fccd6ae9d9ec7fc5ed71232ee0de96e6c2bc51ddb523e1c0fa1889d1c",
+  "Final_PreNMS_Mathematical_Loss_Eligibility_Gate.json": "2a3a087fe5b3f0c59ac1548e1d020f16019196b0f9595cceb1085065fd2f96b1",
+  "Final_PreNMS_Mathematical_Loss_Eligibility_Gate.md": "c91bf9cbc8af76441f31f0e8274294f9c2789108f85c8bbe5e0d33b057c02a08",
+  "Journal_DNA_Recalibration_20261215.json": "18cab494962e642e300729619604fb59942126284f3ebf18d04d5115f4063584",
+  "Journal_DNA_Benchmark_Candidates_20261215.csv": "67d469594ced5e7c7a0f38f652bea124a9fe5ae6b3147cdf8c1c0c64bcb6d557",
+  "verify_aggregate.py": "43a16f0cc872fe5c15f738e72e20e0daf954d7a407fb56ff31aec6cf6cf27ed7"
+}

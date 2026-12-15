@@ -1,0 +1,137 @@
+{
+  "scope": "candidate-level argmax among raw valid boxes overlapping any pothole GT at IoU >= 0.5; many candidates per GT; not an independent object confusion matrix",
+  "records": [
+    {
+      "split": "test",
+      "classes": 2,
+      "scale": 0.25,
+      "good_candidates": 6060,
+      "winning_pothole": 3580,
+      "winning_crack": 2480,
+      "winning_manhole": 0,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "test",
+      "classes": 2,
+      "scale": 0.5,
+      "good_candidates": 6847,
+      "winning_pothole": 4116,
+      "winning_crack": 2731,
+      "winning_manhole": 0,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "test",
+      "classes": 2,
+      "scale": 1.0,
+      "good_candidates": 7226,
+      "winning_pothole": 4415,
+      "winning_crack": 2811,
+      "winning_manhole": 0,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "test",
+      "classes": 3,
+      "scale": 0.25,
+      "good_candidates": 8171,
+      "winning_pothole": 2549,
+      "winning_crack": 2157,
+      "winning_manhole": 3465,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "test",
+      "classes": 3,
+      "scale": 0.5,
+      "good_candidates": 10759,
+      "winning_pothole": 3909,
+      "winning_crack": 2379,
+      "winning_manhole": 4471,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "test",
+      "classes": 3,
+      "scale": 1.0,
+      "good_candidates": 11611,
+      "winning_pothole": 4333,
+      "winning_crack": 2498,
+      "winning_manhole": 4780,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "validation",
+      "classes": 2,
+      "scale": 0.25,
+      "good_candidates": 5247,
+      "winning_pothole": 3479,
+      "winning_crack": 1768,
+      "winning_manhole": 0,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "validation",
+      "classes": 2,
+      "scale": 0.5,
+      "good_candidates": 5973,
+      "winning_pothole": 4060,
+      "winning_crack": 1913,
+      "winning_manhole": 0,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "validation",
+      "classes": 2,
+      "scale": 1.0,
+      "good_candidates": 6151,
+      "winning_pothole": 4193,
+      "winning_crack": 1958,
+      "winning_manhole": 0,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "validation",
+      "classes": 3,
+      "scale": 0.25,
+      "good_candidates": 7403,
+      "winning_pothole": 3053,
+      "winning_crack": 2156,
+      "winning_manhole": 2194,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "validation",
+      "classes": 3,
+      "scale": 0.5,
+      "good_candidates": 8732,
+      "winning_pothole": 3945,
+      "winning_crack": 2253,
+      "winning_manhole": 2534,
+      "gt": 2751,
+      "images": 4515
+    },
+    {
+      "split": "validation",
+      "classes": 3,
+      "scale": 1.0,
+      "good_candidates": 9059,
+      "winning_pothole": 4283,
+      "winning_crack": 2248,
+      "winning_manhole": 2528,
+      "gt": 2751,
+      "images": 4515
+    }
+  ]
+}
