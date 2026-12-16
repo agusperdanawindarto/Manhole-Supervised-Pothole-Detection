@@ -1,0 +1,38 @@
+{
+  "additional_paired_fits": 24,
+  "selected_configurations": 72,
+  "paired_comparisons": 36,
+  "exact_shared_tp_points": 618,
+  "within_budget_points": 321,
+  "highest_tp_directions": {
+    "fasterrcnn": {
+      "M_better": 1,
+      "B_better": 8,
+      "tie": 0,
+      "no_common_positive_TP": 0
+    },
+    "retinanet": {
+      "M_better": 8,
+      "B_better": 1,
+      "tie": 0,
+      "no_common_positive_TP": 0
+    },
+    "yolov8n": {
+      "M_better": 8,
+      "B_better": 1,
+      "tie": 0,
+      "no_common_positive_TP": 0
+    },
+    "yolo11s": {
+      "M_better": 4,
+      "B_better": 4,
+      "tie": 0,
+      "no_common_positive_TP": 1
+    }
+  },
+  "competency_pass": 0,
+  "significance": "NOT_ESTABLISHED",
+  "overall_superiority": "NOT_ESTABLISHED",
+  "decision": "STOP_TRAINING_GO_BOUNDED_EMPIRICAL_INTEGRATION",
+  "scope": "One previously inspected development fold; seed-level sensitivity, n=3, no independent route-level inference. All seeds share validation images. No pooling of architectures or scales for p-values. Exact sign-flip test minimum two-sided p=0.25 at n=3, Holm across eight native endpoints; post hoc exploratory. Intermediate AP not independently recomputed. No new training or test inference."
+}

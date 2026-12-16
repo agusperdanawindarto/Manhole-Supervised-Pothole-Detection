@@ -240,3 +240,8 @@ A separate retrospective extension of the existing V15 study was completed on Ka
 ## Baseline competency recovery (V4.3)
 
 The separate [development-only recovery audit](analysis/baseline_recovery_v43/README.md) completed one 80-epoch baseline fit and 20 evaluation checks; none met the frozen competency gate. No GCPM fit or new test inference was performed. The original manuscript is unchanged; broader superiority is not established.
+
+
+## Multi-seed cross-detector development validation (V4.4)
+
+The final bounded comparison is complete: 24 detector fits and 72 independently reconciled selected configurations, using three seeds on the same development fold. At matched positive TP under the FP budget, EMS reduces FP in 21 of 35 assessable pairs; 14 favor baseline and one pair has no positive common TP. RetinaNet and YOLOv8n improve in 8/9 comparisons each. No selected configuration meets competency. Statistical significance and overall superiority remain NOT ESTABLISHED. See [aggregate tables, paired effects and vector figures](analysis/multiseed_v44/README.md). These are supplemental development-only results; no new held-out test inference, no new architecture claim, and no unpublished manuscript is distributed. Earlier paper tables refer to the historical draft.
